@@ -1,0 +1,792 @@
+/* The signed-in workspace and account pages share the walnut and ivory palette. */
+html:root body.walnut-ui {
+  --walnut: #2a2a2a;
+  --walnut-deep: #1f1f1f;
+  --linen: #ededed;
+  --paper: #fbfbfb;
+  --paper-muted: #e5e5e5;
+  --ink: #232323;
+  --copy: #454545;
+  --muted-ink: #595959;
+  --line-warm: #cbcbcb;
+  --bronze: #6b6b6b;
+  --bronze-deep: #3d3d3d;
+  --gold-light: #cdcdcd;
+  --radius-card: 12px;
+  --radius-control: 7px;
+  --radius-media: 9px;
+  --walnut-display: "Playfair Display", Georgia, serif;
+  --walnut-shadow: 0 8px 24px #3737370d;
+  margin: 0;
+  background: var(--linen);
+  color: var(--ink);
+}
+
+.walnut-ui :is(h1, .signed-out-brand) {
+  font-family: var(--walnut-display);
+  font-weight: 600;
+  letter-spacing: -.035em;
+}
+
+.walnut-ui main h1 {
+  font-size: clamp(2rem, 4vw, 3.35rem);
+  line-height: 1.13;
+  overflow-wrap: anywhere;
+}
+
+html:root body.walnut-ui :is(.ms-card, .pp-card, .room-card, .provider-card, .project-card, .stat-card, .billing-panel, .table-panel, .settings-card, .insight-panel, .insight-kpi, .panel) {
+  border-color: var(--line-warm) !important;
+  box-shadow: var(--walnut-shadow);
+}
+
+html:root body.walnut-ui :is(.ms-card, .stat-card, .insight-kpi) strong {
+  font-variant-numeric: tabular-nums;
+}
+
+html:root body.walnut-ui :is(.stat-card, .insight-kpi, .professional-metrics > .ms-card) strong {
+  font-family: var(--walnut-display);
+  color: var(--bronze-deep);
+}
+
+html:root body.walnut-ui :is(.stat-card, .insight-kpi, .professional-metrics > .ms-card) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border-block-start: 2px solid #9b9b9b !important;
+}
+
+html:root body.walnut-ui :is(.kpi-icon, .utility-monogram) {
+  color: var(--bronze-deep);
+  background: #e2e2e2;
+}
+
+html:root body.walnut-ui > :is(.navbar, .topbar, .site-header) {
+  background: var(--walnut-deep);
+  border-color: #5e5e5e;
+  color: var(--paper);
+}
+
+html:root body.walnut-ui > :is(.navbar, .topbar, .site-header) :is(.brand, .brand span, .nav-links a, .main-nav a, .workspace-account, .logout, .logout-btn, .notification-shortcut) {
+  color: #f5f5f5 !important;
+}
+
+html:root body.walnut-ui > :is(.navbar, .topbar, .site-header) :is(.workspace-account, .logout, .logout-btn, .notification-shortcut) {
+  background: var(--walnut);
+  border-color: #7b7b7b;
+}
+
+html:root body.walnut-ui > :is(.navbar, .topbar, .site-header) a.active {
+  box-shadow: inset 0 -2px var(--gold-light) !important;
+  background: var(--walnut);
+}
+
+html:root body.walnut-ui.msm .sidebar {
+  background: linear-gradient(165deg, #262626a8, #191919e6), none center / cover #202020 !important;
+}
+
+html:root body.walnut-ui.msm .main > .topbar {
+  padding: clamp(1rem, 2.8vw, 2rem);
+  border-radius: var(--radius-card);
+  border-inline-start: 3px solid #8f8f8f !important;
+}
+
+html:root body.walnut-ui .dashboard > .page-heading {
+  --workspace-photo: url("experience/assets/collection-living.jpg");
+}
+
+.walnut-ui .professional-intro {
+  --professional-photo: none;
+  position: relative;
+  isolation: isolate;
+  min-height: 13rem;
+  padding: clamp(1.25rem, 3vw, 2.6rem);
+  padding-inline-end: calc(38% + 1rem);
+  margin-block-end: 1.25rem;
+  border: 1px solid var(--line-warm);
+  border-radius: var(--radius-card);
+  background: var(--paper);
+  overflow: hidden;
+}
+
+.walnut-ui[data-professional-role="designer"] .professional-intro {
+  --professional-photo: url("experience/assets/detail-v2.jpg");
+}
+
+.walnut-ui .professional-intro::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 62%;
+  background: var(--professional-photo) center / cover;
+}
+
+.walnut-ui .professional-intro :is(h1, p) { margin-block: 0 .55rem; }
+.walnut-ui .professional-intro p:last-child { margin-block-end: 0; }
+
+html:root body.walnut-ui .professional-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.65rem, 1.5vw, 1.15rem);
+}
+
+html:root body.walnut-ui .professional-metrics > .ms-card {
+  padding: clamp(.9rem, 1.8vw, 1.5rem);
+  margin: 0;
+}
+
+html:root body.walnut-ui .professional-metrics > .ms-card :is(p, span, strong) { color: var(--ink); }
+html:root body.walnut-ui .professional-metrics > .ms-card strong { color: var(--bronze-deep); }
+.walnut-ui .professional-metrics > .ms-card span { display: block; }
+.walnut-ui #profileBanner { border-inline-start: 3px solid #8f8f8f !important; }
+.walnut-ui .ms-table { min-width: 36rem; }
+.walnut-ui .ms-table th { color: var(--bronze-deep); background: #e7e7e7; }
+
+html:root body.walnut-ui.walnut-auth {
+  --auth-photo: url("experience/assets/curated-living.jpg");
+}
+
+
+.walnut-auth .auth-page, .signed-out-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  width: min(100% - 2 * clamp(.75rem, 4vw, 4rem), 1320px);
+  min-height: min(46rem, 86vh);
+  margin: clamp(.75rem, 4vw, 4rem) auto;
+  border: 1px solid var(--line-warm);
+  border-radius: var(--radius-card);
+  background: var(--paper);
+  box-shadow: 0 18px 60px #33333321;
+  overflow: hidden;
+}
+
+html:root body.walnut-auth :is(.visual-panel, .signed-out-photo) {
+  background: var(--auth-photo) center / cover;
+  border-radius: 0 !important;
+}
+
+.walnut-auth .photo-overlay { background: linear-gradient(0deg, #1f1f1fd6, #1f1f1f00 65%); }
+.walnut-auth .visual-copy { padding: clamp(1.25rem, 3.5vw, 3rem); }
+
+html:root body.walnut-auth .form-panel {
+  padding: clamp(1.25rem, 4vw, 3rem);
+  background: var(--paper);
+  border-radius: 0 !important;
+  box-shadow: none;
+}
+
+.walnut-auth .form-content { max-width: 31rem; padding: 0; }
+.walnut-auth .form-heading { margin-block: 1.5rem; padding-block-end: 1rem; border-bottom: 1px solid #a7a7a7; }
+.walnut-auth .demo-account-form { padding: 1rem; border: 1px solid var(--line-warm); border-radius: var(--radius-card); background: var(--linen); }
+.walnut-auth .back-link { margin: 0; }
+.walnut-auth .form-panel :is(.remember-option, .account-note, .signup-note) { color: var(--copy); }
+
+.signed-out-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1rem;
+  padding: clamp(1.5rem, 6vw, 5rem);
+  font: 1rem/1.55 "Segoe UI", sans-serif;
+}
+
+.signed-out-card :is(h1, p) { margin: 0; }
+.signed-out-card a { color: var(--bronze-deep); text-underline-offset: .2em; }
+.signed-out-card .signed-out-brand { font-size: 1.5rem; margin-block-end: 1rem; }
+.signed-out-card .signed-out-primary { background: var(--walnut); color: var(--paper); border-radius: 7px; padding: .7rem 1.5rem; text-decoration: none; }
+.signed-out-card .signed-out-primary:hover { background: var(--bronze-deep); }
+.walnut-ui :focus-visible { outline: 2px solid var(--bronze); outline-offset: 3px; }
+
+@media (max-width: 700px) {
+  .walnut-auth .auth-page, .signed-out-layout { grid-template-columns: minmax(0, 1fr); }
+  html:root body.walnut-auth :is(.visual-panel, .signed-out-photo) { min-height: 11rem; }
+  .walnut-auth .visual-copy h2 { margin: 0; font-size: 1.55rem; }
+  .walnut-ui .professional-intro { padding-inline-end: clamp(1.25rem, 3vw, 2.6rem); padding-block-start: 9rem; }
+  .walnut-ui .professional-intro::after { inset: 0 0 auto; height: 8rem; }
+}
+
+@media (max-width: 540px) {
+  html:root body.walnut-ui .professional-metrics { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .walnut-ui :is(.professional-intro, .page-heading, .main > .topbar, .form-content, .signed-out-card) {
+    animation: walnut-appear 400ms ease-out both;
+  }
+
+  .walnut-ui :is(.stats-grid, .professional-metrics, .rooms-grid) > article {
+    animation: walnut-appear 430ms ease-out both;
+  }
+
+  .walnut-ui :is(.stats-grid, .professional-metrics, .rooms-grid) > article:nth-child(2) { animation-delay: 55ms; }
+  .walnut-ui :is(.stats-grid, .professional-metrics, .rooms-grid) > article:nth-child(3) { animation-delay: 110ms; }
+
+  .walnut-ui :is(.room-card, .provider-card, .project-card, .signed-out-primary, .submit-button) {
+    transition: translate .18s ease, box-shadow .18s ease, background-color .18s ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .walnut-ui :is(.room-card, .provider-card, .project-card, .signed-out-primary, .submit-button):hover {
+      translate: 0 -2px;
+      box-shadow: 0 10px 24px #37373722;
+    }
+  }
+
+  @keyframes walnut-appear {
+    from { opacity: 0; transform: translateY(7px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* Keep the professional links in their existing shell and present them as a top bar on wide screens. */
+@media (min-width: 1100px) {
+  html:root body.walnut-ui[data-professional-role] .admin-shell {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    column-gap: 0;
+    max-width: 1420px;
+    margin-inline: auto;
+  }
+
+  html:root body.walnut-ui[data-professional-role] .sidebar {
+    position: static;
+    grid-area: 1 / 1;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: .65rem .85rem;
+    border-radius: var(--radius-card);
+  }
+
+  html:root body.walnut-ui[data-professional-role] :is(.admin-utility, .admin-shell > .main) { grid-column: 1; }
+  html:root body.walnut-ui[data-professional-role] .admin-utility { grid-row: 2; }
+  html:root body.walnut-ui[data-professional-role] .admin-shell > .main { grid-row: 3; }
+  html:root body.walnut-ui[data-professional-role] .side-nav { flex-direction: row; flex-wrap: wrap; overflow: visible; }
+  html:root body.walnut-ui[data-professional-role] .sidebar .brand { padding-block-end: 0; }
+  html:root body.walnut-ui[data-professional-role] .side-nav :is(.nav-group-label, .msm-pill) { display: none; }
+  html:root body.walnut-ui[data-professional-role] .side-nav a.active { background: #525252; }
+  html:root body.walnut-ui[data-professional-role] .side-nav a:hover { background: #434343; }
+}
+
+html:root body.walnut-ui.msm .sidebar .side-bottom { background: #383838; border-color: #666666; }
+html:root body.walnut-ui.msm .sidebar .brand strong { font-family: var(--walnut-display); font-size: 1.4rem; }
+html:root body.walnut-ui.walnut-auth.walnut-signup { --auth-photo: url("experience/assets/collection-living.jpg"); }
+html:root body.walnut-ui.walnut-auth.walnut-admin-login { --auth-photo: url("experience/assets/classic-amber.jpg"); }
+
+@media (prefers-reduced-motion: reduce) {
+  html:root body.walnut-ui *, html:root body.walnut-ui *::before, html:root body.walnut-ui *::after {
+    animation-duration: .01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+
+/* Match the workspace header as a single, high-contrast walnut surface. */
+html:root body.walnut-ui > header:is(.navbar, .topbar, .site-header) {
+  background: var(--walnut-deep) !important;
+  color: #f3f3f3;
+  border-color: #555555;
+  backdrop-filter: none;
+}
+
+html:root body.walnut-ui > header :is(.brand-mark, .navigation-toggle) { color: #f3f3f3; }
+html:root body.walnut-ui > header .brand-mark { fill: currentColor; }
+html:root body.walnut-ui > header .brand { flex: 0 0 auto; }
+html:root body.walnut-ui > header .nav-actions { flex-shrink: 0; }
+
+html:root body.walnut-ui > header :is(.nav-links, .main-nav) a:is(:hover, .active, [aria-current="page"]) {
+  background: #3e3e3e !important;
+  color: #f3f3f3 !important;
+  box-shadow: inset 0 -2px #a0a0a0 !important;
+}
+
+html:root body.walnut-ui > header :is(.notification-shortcut, .navigation-toggle, .workspace-account) {
+  --glass-base: #3a3a3a;
+  --glass-hover: #4d4d4d;
+  --glass-ink: #f3f3f3;
+  background: #3a3a3a !important;
+  color: #f3f3f3 !important;
+  border-color: #6a6a6a;
+}
+
+html:root body.walnut-ui > header .workspace-account { padding-inline: .65rem; }
+html:root body.walnut-ui > header :focus-visible { outline-color: #cfcfcf; }
+
+.walnut-ui .walnut-line-icon { width: 1.65rem; height: 1.65rem; flex: none; color: var(--bronze-deep); }
+
+html:root body.walnut-ui :is(.owner-metrics > .stat-card, .professional-metrics > .ms-card) {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: .85rem;
+  border-block-start: 1px solid var(--line-warm) !important;
+  padding: clamp(.85rem, 2vw, 1.35rem);
+}
+
+.walnut-ui :is(.owner-metrics, .professional-metrics) :is(.stat-label, p) { display: block; margin: 0 0 .2rem; font-size: .9rem; font-weight: 650; }
+.walnut-ui :is(.owner-metrics, .professional-metrics) strong { display: block; font-size: clamp(1.45rem, 3vw, 2.15rem); line-height: 1.13; }
+
+html:root body.walnut-ui .walnut-owner-dashboard { width: min(100% - 2rem, 1260px); max-width: none; margin-inline: auto; }
+html:root body.walnut-ui .walnut-owner-dashboard > .page-heading { min-height: clamp(220px, 24vw, 345px); }
+.walnut-owner-dashboard .page-heading h1 { margin-block: 0 .6rem; }
+.walnut-owner-dashboard .page-heading p { margin: .4rem 0; }
+.walnut-owner-dashboard #homeSubtitle:empty { display: none; }
+.walnut-owner-dashboard .page-heading h1::after { content: ""; display: inline-block; width: clamp(1.8rem, 5vw, 5rem); margin-inline-start: .55em; border-top: 1px solid #8e8e8e; vertical-align: middle; }
+
+.walnut-ui .owner-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .7rem 1.5rem;
+  align-items: start;
+  padding: .8rem 1rem;
+  border: 1px solid var(--line-warm);
+  border-radius: var(--radius-card);
+  background: var(--paper);
+}
+.walnut-ui .owner-summary strong { margin-inline-start: .55rem; }
+.walnut-ui .owner-summary .progress-track { margin-top: .35rem; }
+html:root body.walnut-ui .walnut-owner-dashboard .rooms-grid:not(.list-view) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+html:root body.walnut-ui .walnut-owner-dashboard .rooms-grid:not(.list-view) > .room-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  min-height: 10rem;
+  border: 1px solid var(--line-warm);
+  padding: .3rem;
+}
+.walnut-ui .walnut-owner-dashboard .rooms-grid:not(.list-view) .room-image-wrap { height: 100%; min-height: 10rem; border-radius: var(--radius-media); }
+.walnut-ui .walnut-owner-dashboard .rooms-grid:not(.list-view) .room-info { align-self: center; padding: clamp(.65rem, 1.5vw, 1.3rem); }
+.walnut-ui .room-title { font: 600 clamp(1rem, 2vw, 1.3rem)/1.2 var(--walnut-display); overflow-wrap: anywhere; }
+.walnut-ui .room-card .room-status { background: #e8e8e8; color: #3d3d3d; }
+.walnut-ui .rooms-empty { grid-column: 1 / -1; }
+
+.walnut-ui .professional-work-grid { display: grid; grid-template-columns: minmax(13rem, .8fr) minmax(0, 2fr); gap: 1rem; align-items: start; }
+.walnut-ui .professional-records { min-width: 0; display: grid; gap: 1rem; }
+html:root body.walnut-ui .professional-work-grid .ms-card { margin: 0 !important; }
+.walnut-ui .professional-work-grid h2 { font: 600 clamp(1.15rem, 2vw, 1.5rem)/1.2 var(--walnut-display); padding-bottom: .7rem; border-bottom: 1px solid var(--line-warm); }
+.walnut-ui .professional-work-grid #profileBanner .walnut-line-icon { box-sizing: content-box; padding: .7rem; margin-block: .65rem; border-radius: 50%; background: #e6e6e6; }
+.walnut-ui .professional-work-grid .ms-table { min-width: 31rem; }
+
+html:root body.walnut-ui.msm-dash .insight-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+html:root body.walnut-ui.msm-dash .insight-kpi {
+  display: grid;
+  grid-template-columns: 2.55rem minmax(0, 1fr);
+  column-gap: .65rem;
+  align-items: start;
+  border-block-start: 1px solid var(--line-warm) !important;
+}
+.walnut-ui.msm-dash .insight-kpi .kpi-top { grid-row: 1 / span 3; margin: 0; }
+.walnut-ui.msm-dash .insight-kpi .kpi-label { grid-column: 2; grid-row: 1; margin: 0; font-weight: 650; }
+.walnut-ui.msm-dash .insight-kpi strong { grid-column: 2; grid-row: 2; margin-block: .25rem; }
+.walnut-ui.msm-dash .insight-kpi small { grid-column: 2; grid-row: 3; }
+.walnut-ui.msm-dash .insight-kpi :is(.kpi-rule, .kpi-arrow) { display: none; }
+html:root body.walnut-ui.msm-dash .insight-charts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+html:root body.walnut-ui.msm-dash .insight-charts .insight-chart { grid-column: auto; }
+html:root body.walnut-ui.msm-dash .insight-charts .distribution-chart { grid-column: 1 / -1; }
+html:root body.walnut-ui.msm-dash .insight-charts .walnut-recent-activity { margin: 0; }
+.walnut-ui.msm-dash .insight-charts h2 { font-family: var(--walnut-display); }
+.walnut-ui.msm-dash .volume-column small { text-transform: capitalize; overflow-wrap: anywhere; }
+
+@media (max-width: 850px) {
+  .walnut-ui .professional-work-grid { grid-template-columns: minmax(0, 1fr); }
+  html:root body.walnut-ui.msm-dash .insight-charts { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 650px) {
+  html:root body.walnut-ui .walnut-owner-dashboard .rooms-grid:not(.list-view) { grid-template-columns: minmax(0, 1fr); }
+  html:root body.walnut-ui.msm-dash .insight-kpis { grid-template-columns: minmax(0, 1fr); }
+  html:root body.walnut-ui > header .nav-actions { flex-wrap: wrap; }
+}
+
+/* Reference layout: quiet controls, ivory content, and one prominent action per area. */
+html:root body.walnut-ui > header #workspaceNavigation a {
+  display: inline-flex;
+  gap: .4rem;
+  align-items: center;
+  color: #f4f4f4 !important;
+}
+html:root body.walnut-ui > header #workspaceNavigation a:is(:hover, :focus-visible, [aria-current="page"]) {
+  color: #f4f4f4 !important;
+  background: #3c3c3c !important;
+  border-color: transparent !important;
+}
+.walnut-ui .walnut-nav-icon { width: 1rem; height: 1rem; flex: none; }
+html:root body.walnut-ui > header .notification-shortcut::after { border-color: #3a3a3a; }
+html:root body.walnut-ui > header .workspace-account {
+  max-width: 11rem;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  border-radius: var(--radius-control);
+}
+
+html:root body.walnut-ui .walnut-owner-dashboard {
+  width: min(calc(100% - 2rem), 1320px);
+  padding: .8rem 0 3rem;
+}
+html:root body.walnut-ui .walnut-owner-dashboard > .page-heading {
+  --workspace-focus: 55% 49%;
+  margin-block: 0 .8rem;
+  flex-direction: column;
+  gap: .75rem;
+}
+html:root body.walnut-ui .walnut-owner-dashboard :is(.owner-metrics, .rooms-section) { margin-block: 0 1rem; }
+html:root body.walnut-ui .walnut-owner-dashboard .owner-metrics > .stat-card { min-height: 0; }
+html:root body.walnut-ui .walnut-owner-dashboard .owner-summary { margin-top: 1.25rem; }
+html:root body.walnut-ui .walnut-owner-dashboard .rooms-heading { margin-block-end: .65rem; }
+.walnut-ui .walnut-owner-dashboard .rooms-heading h2 { font-family: var(--walnut-display); }
+
+html:root body.walnut-ui .professional-intro { margin-block-end: .8rem; min-height: clamp(12rem, 17vw, 16rem); }
+.walnut-ui .professional-intro h1::after { content: ""; display: inline-block; width: 2.2rem; margin-inline-start: .45em; border-top: 1px solid #8e8e8e; vertical-align: middle; }
+.walnut-ui .professional-lookup { margin-block: 1rem; color: var(--bronze-deep); }
+.walnut-ui .professional-lookup summary { cursor: pointer; min-height: 2rem; }
+.walnut-ui .professional-lookup .msm-search { width: min(100%, 20rem); }
+html:root body.walnut-ui .professional-work-grid .ms-card { padding: 1rem; }
+
+html:root body.walnut-ui.msm .sidebar {
+  border-radius: 0;
+  background: linear-gradient(150deg, #262626a8, #191919e6), none center / cover #202020 !important;
+}
+html:root body.walnut-ui.msm .sidebar .brand {
+  border-bottom: 1px solid #949494;
+  padding: .5rem .5rem 1.05rem;
+  margin-block-end: .55rem;
+}
+html:root body.walnut-ui.msm .sidebar .brand::before,
+html:root body.walnut-ui.msm .sidebar .brand span { display: none; }
+html:root body.walnut-ui.msm .sidebar .brand strong { font: 600 1.95rem/1 var(--walnut-display); }
+html:root body.walnut-ui.msm .sidebar .side-bottom {
+  background: #3a3a3a !important;
+  border-color: #5b5b5b !important;
+  color: #f3f3f3 !important;
+}
+.walnut-admin-primary { display: grid; gap: .28rem; }
+html:root body.walnut-ui.msm .walnut-admin-primary a { min-height: 2.75rem; }
+html:root body.walnut-ui.msm .side-nav a:is(:hover, :focus-visible) { background: #444444; }
+html:root body.walnut-ui.msm .walnut-admin-primary a[aria-current="page"] { background: #5f5f5f; }
+html:root body.walnut-ui.msm .side-nav:has(.walnut-admin-primary) .msm-pill { display: none; }
+.walnut-admin-more { color: #ececec; margin-block-start: .75rem; }
+.walnut-admin-more summary { cursor: pointer; padding: .75rem .6rem; border-top: 1px solid #5c5c5c; font-size: .9rem; }
+
+html:root body.walnut-ui.msm-dash .main > .topbar {
+  background: transparent !important;
+  border: 0 !important;
+  padding: .1rem 0 .9rem;
+  box-shadow: none;
+}
+html:root body.walnut-ui.msm-dash .main > .topbar h1 { font: 600 clamp(1.9rem, 3.7vw, 3.15rem)/1.12 var(--walnut-display); }
+html:root body.walnut-ui.msm-dash .main > .topbar h1::after { content: ""; display: inline-block; width: 3rem; margin-inline-start: .5em; border-top: 1px solid #8e8e8e; vertical-align: middle; }
+html:root body.walnut-ui.msm-dash .main > .topbar .eyebrow { display: none; }
+html:root body.walnut-ui.msm-dash .admin-header-actions { flex-wrap: wrap; }
+html:root body.walnut-ui.msm-dash .insight-charts { grid-column: 1 / -1; align-items: stretch; }
+html:root body.walnut-ui.msm-dash .insight-caption { display: none; }
+html:root body.walnut-ui.msm-dash .insight-kpi { min-height: 0; padding: 1rem; }
+html:root body.walnut-ui.msm-dash .insight-kpi :is(.kpi-label, small) { color: var(--copy); opacity: 1; }
+html:root body.walnut-ui.msm-dash .walnut-recent-activity p { border-bottom: 1px solid var(--line-warm); padding: .55rem 0; overflow-wrap: anywhere; }
+html:root body.walnut-ui.msm-dash .volume-bars { height: auto; min-height: 0; }
+html:root body.walnut-ui.msm-dash .insight-action :is(p, small, strong) { color: var(--ink) !important; }
+
+@media (min-width: 1100px) {
+  html:root body.walnut-ui.msm-dash .admin-shell { padding: 0 1.25rem 0 0; }
+  html:root body.walnut-ui.msm-dash .sidebar { top: 0; height: 100dvh; padding: 1.2rem .7rem; }
+  html:root body.walnut-ui.msm-dash .admin-utility { margin-top: .7rem; }
+  html:root body.walnut-ui[data-professional-role] .admin-shell {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto 1fr;
+    gap: .8rem 0;
+    padding: 0;
+  }
+  html:root body.walnut-ui[data-professional-role] .sidebar,
+  html:root body.walnut-ui[data-professional-role] .admin-utility { background: var(--walnut-deep) !important; border-radius: 0; box-shadow: none; }
+  html:root body.walnut-ui[data-professional-role] .sidebar { min-height: 3.9rem; border: 0; align-self: stretch; }
+  html:root body.walnut-ui[data-professional-role] .sidebar .brand { border: 0; padding: .35rem .6rem; margin: 0; }
+  html:root body.walnut-ui[data-professional-role] .sidebar .brand strong { font-size: 1.55rem; }
+  html:root body.walnut-ui[data-professional-role] .admin-utility { grid-area: 1 / 2; color: #f3f3f3; height: auto; align-self: stretch; border: 0; }
+  html:root body.walnut-ui[data-professional-role] .admin-utility :is(.utility-location, .msm-live) { display: none; }
+  html:root body.walnut-ui[data-professional-role] .admin-utility :is(.utility-icon, .utility-account) { color: #f3f3f3; background: #3a3a3a; border-color: #6a6a6a; }
+  html:root body.walnut-ui[data-professional-role] .admin-utility .utility-account small { color: #cdcdcd; }
+  html:root body.walnut-ui[data-professional-role] .sidebar .msm-queue { padding: .35rem .55rem; background: #3c3c3c; color: #f3f3f3; }
+  html:root body.walnut-ui[data-professional-role] .sidebar .msm-queue :is(b, span) { color: #f3f3f3; font-size: .82rem; display: inline; }
+  html:root body.walnut-ui[data-professional-role] .sidebar .msm-dots { display: none; }
+  html:root body.walnut-ui[data-professional-role] .admin-shell > .main { grid-area: 2 / 1 / 3 / 3; padding-inline: 1rem; }
+}
+
+@media (max-width: 700px) {
+  html:root body.walnut-ui > header .workspace-account { max-width: 7rem; }
+  html:root body.walnut-ui .walnut-owner-dashboard > .page-heading { min-height: 0; }
+  .walnut-ui .professional-intro h1::after { display: none; }
+}
+
+.walnut-ui .professional-record-list { list-style: none; margin: 0; padding: 0; }
+.walnut-ui .professional-record {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr) auto;
+  align-items: start;
+  gap: .85rem;
+  padding-block: .85rem;
+  border-bottom: 1px solid var(--line-warm);
+}
+.walnut-ui .professional-record:last-child { border-bottom: 0; padding-bottom: 0; }
+.walnut-ui .professional-record-photo { width: 5rem; height: 4rem; object-fit: cover; border-radius: var(--radius-media); }
+.walnut-ui .professional-record-copy :is(h3, p) { margin: 0 0 .25rem; overflow-wrap: anywhere; }
+.walnut-ui .professional-record-copy h3 { font-size: 1rem; }
+.walnut-ui .professional-record-copy :is(a, summary) { color: var(--bronze-deep); text-decoration: underline; text-underline-offset: .2em; }
+.walnut-ui .professional-record-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: .4rem; max-width: 15rem; }
+.walnut-ui .professional-record-actions .ms-btn { white-space: normal; }
+@media (max-width: 640px) {
+  .walnut-ui .professional-record { grid-template-columns: 3.5rem minmax(0, 1fr); gap: .55rem; }
+  .walnut-ui .professional-record-photo { width: 3.5rem; height: 3.5rem; }
+  .walnut-ui .professional-record-actions { grid-column: 1 / -1; justify-content: flex-start; max-width: none; }
+}
+
+html:root body.walnut-ui .walnut-owner-dashboard .rooms-grid:not(.list-view) .room-image-wrap {
+  height: clamp(10rem, 17vw, 13rem);
+}
+html:root body.walnut-ui .walnut-owner-dashboard .room-percent { color: var(--bronze-deep); }
+html:root body.walnut-ui.msm-dash .insight-kpi:nth-child(3) .kpi-icon { color: var(--bronze-deep); background: #e2e2e2; }
+
+html:root body.walnut-ui[data-professional-role] .sidebar .admin-utility {
+  position: static !important;
+  inset: auto !important;
+  width: auto;
+  margin: 0;
+  transform: none;
+  min-height: 0;
+  flex: 0 0 auto;
+}
+html:root body.walnut-ui[data-professional-role] .sidebar .admin-utility #msmLogout {
+  min-height: 2rem;
+  padding: .35rem .7rem;
+  background: #e4e4e4 !important;
+  color: #2b2b2b !important;
+  border: 1px solid #b4b4b4;
+}
+html:root body.walnut-ui[data-professional-role] .sidebar .side-bottom {
+  display: none;
+}
+html:root body.walnut-ui[data-professional-role] .sidebar .admin-utility .utility-account span:last-child {
+  color: #f3f3f3;
+}
+html:root body.walnut-ui[data-professional-role] .professional-work-grid h2 {
+  font-family: var(--walnut-display);
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+}
+html:root body.walnut-ui[data-professional-role] .subscription-banner { background: #e7e7e7; border-color: var(--line-warm); }
+html:root body.walnut-ui[data-professional-role] .subscription-banner :is(strong, p) { color: var(--copy); }
+
+@media (min-width: 1100px) {
+  html:root body.walnut-ui[data-professional-role] .admin-shell { grid-template-columns: minmax(0, 1fr); }
+  html:root body.walnut-ui[data-professional-role] .admin-shell > .main { grid-column: 1; }
+  html:root body.walnut-ui[data-professional-role] .sidebar .admin-utility { padding: .3rem; }
+}
+@media (max-width: 1099px) {
+  html:root body.walnut-ui[data-professional-role] .sidebar .admin-utility {
+    background: var(--walnut-deep);
+    color: #f3f3f3;
+    height: auto;
+    flex-wrap: wrap;
+    border-color: #6a6a6a;
+  }
+  html:root body.walnut-ui[data-professional-role] .sidebar .admin-utility :is(.utility-location, .msm-live) { display: none; }
+  html:root body.walnut-ui[data-professional-role] .sidebar .admin-utility .utility-account { background: #3a3a3a; }
+}
+
+html:root body.walnut-ui[data-professional-role] .professional-intro {
+  min-height: 0 !important;
+  padding-block: clamp(1.6rem, 4vw, 4rem);
+}
+html:root body.walnut-ui[data-professional-role] .sidebar .msm-queue b { margin-inline-end: .35rem; }
+@media (max-width: 700px) {
+  html:root body.walnut-ui[data-professional-role] .professional-intro { padding-block-start: 9rem; }
+}
+
+.walnut-ui .walnut-bar-track {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 112px;
+  width: 100%;
+  border-bottom: 1px solid var(--line-warm);
+  background: repeating-linear-gradient(to top, transparent 0 27px, #dfdfdf 27px 28px);
+}
+.walnut-ui .walnut-project-bar {
+  width: min(74%, 42px);
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(#9a9a9a, #4d4d4d);
+}
+
+/* Shared appearance for informational notes and empty messages in the workspace. */
+html:root body.walnut-ui:not(.site-experience) :is(.notice,.profile-review-feedback:not(:empty),.rq-empty,.rooms-empty) {
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  padding: .8rem 1rem;
+  border: 1px solid #c7c7c7;
+  border-inline-start: 3px solid #636363;
+  border-radius: 9px !important;
+  background: #ededed;
+  color: #2f2f2f;
+  font-size: .9rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+html:root body.walnut-ui:not(.site-experience) :is(.notice,.rq-empty,.rooms-empty) {
+  text-align: start;
+}
+
+html:root body.walnut-ui #roomDetailsForm > .form-card {
+  background: var(--paper) !important;
+  color: var(--ink);
+  border: 1px solid var(--line-warm);
+}
+html:root body.walnut-ui #roomDetailsForm .form-card :is(h2,h3,label,legend) { color: var(--ink) !important; }
+html:root body.walnut-ui #roomDetailsForm .upload-area :is(p,small) { color: var(--copy); }
+
+html:root body.walnut-ui :is(#workspaceNavigation,.side-nav,.nav-actions,.admin-utility) { font-family: var(--ms-font-body, "DM Sans", sans-serif); }
+
+
+/* Shared photo backdrop for sign-in and account creation. */
+html:root body.walnut-auth .auth-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100dvh;
+  min-height: 0;
+  margin: 0;
+  padding: clamp(.65rem, 2vh, 1.25rem) clamp(.75rem, 3vw, 2rem);
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(120deg, #26262622, #28282862),
+    url("assets/villa-hero-night.jpg") center / cover #2a2a2a;
+  box-shadow: none;
+}
+
+html:root body.walnut-auth .auth-page .visual-panel { display: none; }
+
+html:root body.walnut-auth .auth-page .form-panel {
+  box-sizing: border-box;
+  width: min(100%, 29rem);
+  min-width: 0;
+  min-height: 0;
+  max-height: 100%;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  padding: clamp(.9rem, 2.5vw, 1.7rem);
+  border: 1px solid #f8f8f8b0;
+  border-radius: 1.5rem !important;
+  background: #f7f7f766;
+  color: #2a2a2a;
+  backdrop-filter: blur(2px);
+  box-shadow: 0 18px 60px #1f1f1f4d;
+}
+
+.walnut-auth .auth-page .form-heading {
+  margin-block: .7rem;
+  padding-block-end: .55rem;
+  border-color: #8e8e8e55;
+}
+html:root body.walnut-admin-login #headingSubtitle { display: none; }
+html:root body.walnut-auth .auth-page .form-heading h1 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+html:root body.walnut-auth .auth-page .field { margin-bottom: .6rem; }
+html:root body.walnut-auth .auth-page .field :is(input:not([type=checkbox]),select) {
+  min-height: 2.5rem;
+  height: 2.5rem;
+}
+.walnut-auth .auth-page .form-options { margin-block: .65rem; }
+.walnut-auth .auth-page :is(.account-note,.signup-note) { margin-top: .65rem; }
+html:root body.walnut-auth .auth-page .demo-account-form { padding: .65rem; margin-bottom: .75rem; }
+html:root body.walnut-auth .auth-page .back-link {
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  color: #3d3d3d;
+  font-size: 1.5rem;
+  line-height: 1;
+  text-decoration: none;
+}
+html:root body.walnut-auth .auth-page .back-link:not([aria-label]) {
+  font-size: 0;
+  gap: 0;
+}
+html:root body.walnut-auth .auth-page .back-link:not([aria-label]) span {
+  font-size: 1.5rem;
+}
+.walnut-auth .auth-page .demo-account-form { background: #fbfbfb55; }
+html:root body.walnut-auth .auth-page .field :is(input:not([type=checkbox]),select) {
+  background: #fbfbfb59 !important;
+  color: #242424;
+  border-color: #5a5a5a;
+}
+html:root body.walnut-auth .auth-page :is(.field label,.switch-auth a,.remember-option,.terms-row) {
+  color: #e8e8e8e6 !important;
+  text-shadow: 0 1px 3px #1b1b1b;
+}
+html:root body.walnut-auth .auth-page .switch-auth a { text-decoration: none; }
+
+@media (forced-colors: none) {
+  .walnut-auth .auth-page input[type=checkbox] {
+    appearance: none;
+    display: inline-grid;
+    place-content: center;
+    flex: none;
+    width: 1rem;
+    height: 1rem;
+    vertical-align: middle;
+    border: 1px solid #ffffffbd;
+    border-radius: .2rem;
+    background: #ffffff55;
+  }
+
+  .walnut-auth .auth-page input[type=checkbox]:checked {
+    background: #f8f8f8e6;
+  }
+
+  .walnut-auth .auth-page input[type=checkbox]:checked::before {
+    content: "";
+    width: .48rem;
+    height: .25rem;
+    border: solid #404040;
+    border-width: 0 0 2px 2px;
+    transform: translateY(-1px) rotate(-45deg);
+  }
+}
+html:root body.walnut-auth .auth-page .toggle-password {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  color: #242424 !important;
+}
+html:root body.walnut-auth .auth-page .field input:autofill {
+  background-clip: text !important;
+  -webkit-text-fill-color: #242424;
+  caret-color: #242424;
+  box-shadow: inset 0 0 0 100px #fbfbfb59 !important;
+}
+html:root body.walnut-auth .auth-page .field :is(input,select):focus-visible {
+  outline: 2px solid #5a5a5a;
+  outline-offset: 2px;
+}
+html:root body.walnut-auth .auth-page .submit-button {
+  min-height: 2.5rem;
+  background: #404040;
+  color: #f9f9f9 !important;
+  border-color: #404040 !important;
+}
+html:root body.walnut-auth .auth-page .submit-button:hover { background: #555555; }
+
+@media (max-width: 760px) {
+  html:root body.walnut-auth .auth-page { background-position: 35% center; }
+}
+
+.walnut-signup #accountGuidance { display: none; }

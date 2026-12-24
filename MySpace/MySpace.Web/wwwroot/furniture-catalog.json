@@ -1,0 +1,109 @@
+[
+  {
+    "url": "https://www.aljadeedstores.com/shop/%D8%A7%D8%AB%D8%A7%D8%AB-%D8%AF%D8%A7%D8%AE%D9%84%D9%8A-%D9%83%D9%86%D8%A8-%D8%AF%D8%A7%D8%AE%D9%84%D9%8A-44/%D9%83%D8%B1%D8%B3%D9%8A-%D8%A7%D8%B3%D8%AA%D8%B1%D8%AE%D8%A7%D8%A1-%D8%AC%D9%84%D8%AF-%D9%85%D9%82%D9%84%D9%85-d47-%D9%83%D8%B1%D8%B3%D9%8A-%D8%A7%D8%B3%D8%AA%D8%B1%D8%AE%D8%A7%D8%A1-%D8%A8%D9%86%D9%8A-%D9%85%D9%88%D8%AF%D8%B1%D9%86-4492",
+    "price": 172.414,
+    "category": "chair",
+    "material": "fabric",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Al%20Jadeed%20Stores%20Al%20Jamaa%20Street%20Amman&query_place_id=ChIJlbap7l2hHBURLhmy5inS5hg",
+    "city": "Amman",
+    "store": "Al Jadeed Stores",
+    "sku": "AJ-D47",
+    "style": "rounded upholstered lounge armchair",
+    "shipsNationwide": true,
+    "name": "D47 Modern Brown Lounge Chair",
+    "color": "brown"
+  },
+  {
+    "store": "Midas Furniture",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Midas%20Furniture%20Khalda%20Wasfi%20Al%20Tal%20Street%20Amman",
+    "name": "Selaya Swivel Recliner",
+    "price": 325,
+    "material": "linen",
+    "city": "Amman",
+    "sku": "MIDAS-161198",
+    "url": "https://midasfurniture.com/jo_ar/selaya-swivel-recliner-light-brown-selaya-swivel-recliner-light-brown-midas-jordan.html",
+    "color": "light brown",
+    "category": "chair",
+    "style": "swivel lounge armchair"
+  },
+  {
+    "category": "chair",
+    "name": "SALTSJÖBADEN armchair, Tonerud red-brown",
+    "sku": "295.785.62",
+    "color": "red-brown",
+    "material": "textured polyester",
+    "style": "upholstered lounge armchair",
+    "price": 279,
+    "store": "IKEA Amman",
+    "city": "Amman",
+    "url": "https://www.ikea.com/jo/en/p/saltsjoebaden-armchair-tonerud-red-brown-s29578562/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=IKEA%20Amman%2C%20Airport%20Road%2C%20Jordan"
+  },
+  {
+    "category": "chair",
+    "name": "HAVBERG swivel easy chair, golden-brown",
+    "sku": "705.151.09",
+    "color": "golden-brown",
+    "material": "leather",
+    "style": "rounded swivel lounge armchair",
+    "price": 399,
+    "store": "IKEA Amman",
+    "city": "Amman",
+    "url": "https://www.ikea.com/jo/en/p/havberg-swivel-easy-chair-grann-bomstad-golden-brown-70515109/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=IKEA%20Amman%2C%20Airport%20Road%2C%20Jordan"
+  },
+  {
+    "category": "sofa",
+    "name": "EKTORP 2-seat sofa",
+    "sku": "495.090.25",
+    "color": "light beige",
+    "material": "fabric",
+    "width": 218,
+    "price": 399,
+    "dimensions": "218 cm wide",
+    "url": "https://www.ikea.com/jo/en/p/ektorp-2-seat-sofa-kilanda-light-beige-s49509025/",
+    "store": "IKEA Jordan"
+  },
+  {
+    "category": "rug",
+    "name": "STOENSE low-pile rug",
+    "sku": "106.076.68",
+    "color": "beige",
+    "width": 170,
+    "dimensions": "170 x 240 cm",
+    "url": "https://www.ikea.com/jo/en/p/stoense-rug-low-pile-beige-10607668/",
+    "store": "IKEA Jordan"
+  },
+  {
+    "category": "rug",
+    "name": "TIDTABELL flatwoven rug",
+    "sku": "505.618.52",
+    "color": "beige",
+    "width": 200,
+    "dimensions": "200 x 300 cm",
+    "url": "https://www.ikea.com/jo/en/p/tidtabell-rug-flatwoven-beige-50561852/",
+    "store": "IKEA Jordan"
+  },
+  {
+    "category": "lighting",
+    "name": "RODFLIK floor / reading lamp",
+    "sku": "605.619.36",
+    "color": "light beige",
+    "price": 34.99,
+    "url": "https://www.ikea.com/jo/en/p/roedflik-floor-reading-lamp-light-beige-60561936/",
+    "store": "IKEA Jordan"
+  },
+  {
+    "store": "Abdeen Home Center",
+    "location": "Irbid",
+    "url": "https://abdeenhomecenter.com/en/products/abdeen-dec03-1-grey-upholstered-lounge-chair-with-headrest-and-armrests",
+    "mapUrl": "https://www.google.com/maps?cid=6816320148190445904",
+    "city": "Irbid",
+    "name": "Grey Upholstered Lounge Chair",
+    "category": "chair",
+    "price": 199.95,
+    "color": "grey",
+    "style": "rounded upholstered lounge chair reading chair",
+    "shipsNationwide": true
+  }
+]

@@ -1,0 +1,1280 @@
+{
+  "questions": [
+    {
+      "question": "شو فكرة MySpace باختصار؟",
+      "topic": 0,
+      "aliases": [
+        "What does MySpace do?",
+        "What is the purpose of MySpace?",
+        "شو بقدر أعمل على ماي سبيس",
+        "كيف بساعدني الموقع بتصميم بيتي"
+      ]
+    },
+    {
+      "question": "إذا بدي أغيّر غرفة وحدة ببيتي، شو بفيدني الموقع؟",
+      "topic": 0
+    },
+    {
+      "question": "ما المشكلة التي تعالجها المنصّة في رحلة التصميم الداخلي؟",
+      "topic": 0,
+      "answer": {
+        "ar": "بتقدري تضيفي غرف، تخططي وتحفظي التصاميم، تبحثي عن أثاث، وتتابعي المصاريف أو تعرضي قطع لإعادة الاستخدام.",
+        "en": "You can add rooms, plan and save designs, discover furniture, manage expenses, and browse or post furniture for reuse."
+      }
+    },
+    {
+      "question": "How does MySpace take a homeowner from an idea to an actual design plan?",
+      "topic": 0,
+      "answer": {
+        "ar": "الأونر بخطّط غرفه وبطلب خدمات. المصمّم بجهّز التصميم. البروفايدر بقدّم خدمة مثل النجارة أو الإضاءة. والأدمن براجع الملفات وبيدير سجلات الموقع.",
+        "en": "Homeowners manage rooms and request services; designers plan interiors; providers offer services such as carpentry or lighting; administrators review profiles and manage platform records."
+      }
+    },
+    {
+      "question": "شو بقدر أعمل بالموقع إذا ما عندي مصمّم؟",
+      "topic": 0
+    },
+    {
+      "question": "شو الفرق بين Room Collections وAI Design؟",
+      "topic": 0,
+      "answer": {
+        "ar": "افتحي Account settings من السايدبار أو من زر الحساب فوق.",
+        "en": "Open Account settings from the sidebar or account controls."
+      }
+    },
+    {
+      "question": "وين بشوف أمثلة غرف قبل ما أبلّش تخطيط؟",
+      "topic": 0
+    },
+    {
+      "question": "كيف بختار بين تصفّح أثاث والبدء بتخطيط الغرفة؟",
+      "topic": 0
+    },
+    {
+      "question": "What makes the platform useful specifically for homeowners in Jordan?",
+      "topic": 0
+    },
+    {
+      "question": "لو بدي أشرح فكرة المشروع للجنة بثلاث جمل، شو أهم ثلاث نقاط؟",
+      "topic": 0
+    },
+    {
+      "question": "كيف بعمل حساب أونر جديد؟",
+      "topic": 1
+    },
+    {
+      "question": "شو الفرق بين حساب صاحب بيت وحساب مصمّم وحساب بروفايدر؟",
+      "topic": 1
+    },
+    {
+      "question": "إذا سجّلت كمصمّم، بقدر أدخل فورًا ولا لازم موافقة الأدمن حتى أسجّل دخول؟",
+      "topic": 1,
+      "answer": {
+        "ar": "بتقدري تسجّلي دخول بعد التسجيل. عشان تظهري بدليل المهنيين، كمّلي My Profile وابعتيه لمراجعة الأدمن.",
+        "en": "You can sign in after registration. To appear in the professional directory, complete My Profile and submit it for administrator review."
+      }
+    },
+    {
+      "question": "مين بحاجة لموافقة الأدمن، الحساب ولا الملف المهني؟",
+      "topic": 1
+    },
+    {
+      "question": "Where do I sign in as an administrator?",
+      "topic": 1,
+      "answer": {
+        "ar": "من نافبار الموقع العام اضغطي Admin حتى تفتحي دخول الإدارة.",
+        "en": "Select Admin from the public navbar to open the separate administrator sign-in."
+      }
+    },
+    {
+      "question": "ما قدرت أدخل على حسابي، شو أول إشي أتأكد منه؟",
+      "topic": 1
+    },
+    {
+      "question": "شو يعني حسابي Suspended؟",
+      "topic": 1,
+      "answer": {
+        "ar": "Suspended يعني الحساب موقوف. تواصلي مع الدعم أو أدمن المنصّة.",
+        "en": "Suspended means the account has been paused by the platform. Contact Support or the administrator for assistance."
+      }
+    },
+    {
+      "question": "وين أقدر أجرّب حساب ديمو بدل ما أعمل حساب جديد؟",
+      "topic": 1
+    },
+    {
+      "question": "I already have a homeowner account. Can I assume I have access to professional tools?",
+      "topic": 1,
+      "answer": {
+        "ar": "حساب الأونر إله أدوات صاحب المنزل. أدوات المهني بتعتمد على الدور والخطة أو الاعتماد المطلوب.",
+        "en": "A homeowner account uses homeowner tools. Professional access depends on the registered role and applicable plan or approval requirements."
+      }
+    },
+    {
+      "question": "إذا نسيت كلمة المرور، وين بلاقي خيار استعادتها؟",
+      "topic": 1
+    },
+    {
+      "question": "وين بلاقي Account settings؟",
+      "topic": 2
+    },
+    {
+      "question": "كيف بغيّر اسمي أو صورة حسابي؟",
+      "topic": 2
+    },
+    {
+      "question": "كيف أبدّل لعربي وأنا بصفحة المشروع؟",
+      "topic": 2,
+      "answer": {
+        "ar": "اضغطي أيقونة الكرة الأرضية فوق. اختيار العربي بغيّر اتجاه الواجهة لليمين لليسار.",
+        "en": "Select the globe in the top controls. Arabic also switches the interface to right-to-left."
+      }
+    },
+    {
+      "question": "Does my language preference stay when I navigate to another page?",
+      "topic": 2,
+      "answer": {
+        "ar": "آه، الموقع بحفظ اختيار اللغة بنفس المتصفح لما تنتقلي بين الصفحات.",
+        "en": "Yes. MySpace saves the language preference in your browser as you navigate."
+      }
+    },
+    {
+      "question": "ليش اتجاه السايدبار ممكن يختلف لما أغيّر للعربي؟",
+      "topic": 2
+    },
+    {
+      "question": "وين زر الدارك مود وكيف أرجع للوضع الفاتح؟",
+      "topic": 2
+    },
+    {
+      "question": "هل أقدر أغيّر العملة الافتراضية للغرف الجديدة؟",
+      "topic": 2,
+      "answer": {
+        "ar": "افتحي Account settings، ومن Preferences دوري على العملة الافتراضية للغرف الجديدة.",
+        "en": "Open Account settings and look for Default currency for new rooms in Preferences."
+      }
+    },
+    {
+      "question": "كيف بغيّر كلمة المرور من الإعدادات؟",
+      "topic": 2
+    },
+    {
+      "question": "وين بلاقي إعدادات الخصوصية والإشعارات؟",
+      "topic": 2
+    },
+    {
+      "question": "إذا اختفى اسم القائمة وبقيت الأيقونات، كيف بوسّع السايدبار؟",
+      "topic": 2
+    },
+    {
+      "question": "وين أضيف غرفة جديدة؟",
+      "topic": 3,
+      "aliases": [
+        "How do I create a new room?",
+        "Where do I add a room?",
+        "كيف أضيف غرفة ع حسابي",
+        "بدي أعمل غرفة جديدة وين أروح"
+      ]
+    },
+    {
+      "question": "كيف أرفع صورة الغرفة وأكتب أبعادها؟",
+      "topic": 3
+    },
+    {
+      "question": "شو بعبّي إذا بعرف الطول والعرض بس ما بعرف الارتفاع؟",
+      "topic": 3
+    },
+    {
+      "question": "I already own a sofa. Where do I record that I want to keep it?",
+      "topic": 3
+    },
+    {
+      "question": "كيف أسجّل غرفتين بميزانيتين مختلفتين؟",
+      "topic": 3
+    },
+    {
+      "question": "وين أعدّل اسم الغرفة بعد ما حفظتها؟",
+      "topic": 3,
+      "answer": {
+        "ar": "افتحي الغرفة من My Home، عدّلي Room Name بالتفاصيل، واحفظي.",
+        "en": "Open the room from My Home, edit Room Name in its details, then save."
+      }
+    },
+    {
+      "question": "شو الفرق بين Room Photo وRoom Details؟",
+      "topic": 3
+    },
+    {
+      "question": "بدي أضيف غرفة لأول مرة، احكيلي شو أكبس خطوة وحدة.",
+      "topic": 3,
+      "answer": {
+        "ar": "افتحي My Home واضغطي Add a room.",
+        "en": "Open My Home and select Add a room."
+      }
+    },
+    {
+      "question": "هل في مكان أكتب فيه نوع الغرفة والنمط اللي بحبه؟",
+      "topic": 3
+    },
+    {
+      "question": "كيف أعرف إذا أنا عم بشتغل على الغرفة الصح قبل ما أحفظ التصميم؟",
+      "topic": 3
+    },
+    {
+      "question": "شو بتعمل صفحة AI Design؟",
+      "topic": 4
+    },
+    {
+      "question": "كيف أجرّب توزيع أثاث مختلف لنفس الغرفة؟",
+      "topic": 4
+    },
+    {
+      "question": "بدي التصميم يخلي الشباك والحيطان زي ما هم، وين أكتب هالمعلومة؟",
+      "topic": 4
+    },
+    {
+      "question": "How do I explore three design options for my room?",
+      "topic": 4
+    },
+    {
+      "question": "كيف أطلب اقتراح جديد بدل الاقتراح اللي طلع؟",
+      "topic": 4,
+      "aliases": [
+        "How do I get another AI design suggestion?",
+        "Can I regenerate the room design?",
+        "بدي تصميم غير اللي طلعلي",
+        "كيف أخلي الذكاء الاصطناعي يقترح فكرة ثانية"
+      ]
+    },
+    {
+      "question": "شو الفرق بين صورة الغرفة المرجعية وصورة التصميم المولّدة؟",
+      "topic": 4,
+      "answer": {
+        "ar": "الصورة المرجعية هي صورة الغرفة الأصلية، وصورة الاقتراح المولّدة بتورجي كيف ممكن يصير شكلها بعد التعديل.",
+        "en": "The reference is your starting room photo. A generated concept shows a possible redesign of that space."
+      }
+    },
+    {
+      "question": "لو الغرفة فاضية، كيف أوصف المطلوب للمودل؟",
+      "topic": 4
+    },
+    {
+      "question": "Can the AI guarantee that a sofa fits my room?",
+      "topic": 4,
+      "answer": {
+        "ar": "لا. قيسي القطعة والمساحة والممرات فعليًا قبل الشراء.",
+        "en": "No. Check actual furniture dimensions, doors and walking clearance before buying."
+      }
+    },
+    {
+      "question": "كيف بغيّر التفضيلات زي اللون والإضاءة قبل أطلب التصميم؟",
+      "topic": 4
+    },
+    {
+      "question": "إذا رفع الصورة اشتغل بس التوليد ما طلع صورة، شو الفرق بين مرحلة الاقتراح ومرحلة الإخراج؟",
+      "topic": 4
+    },
+    {
+      "question": "وين أضغط Save Design بعد ما يطلع التصميم؟",
+      "topic": 5,
+      "aliases": [
+        "How do I save an AI-generated design?",
+        "Where do I store an AI room concept?",
+        "كيف أحفظ الصورة اللي ولدها الذكاء الاصطناعي",
+        "كيف بخلي التصميم يطلع بالمشاريع المحفوظة"
+      ]
+    },
+    {
+      "question": "هل التصميم المحفوظ بيرتبط بالغرفة ولا بالحساب بس؟",
+      "topic": 5,
+      "answer": {
+        "ar": "التصميم بينربط بالغرفة المختارة، وبيظهر مع كارد نفس الغرفة في My Projects.",
+        "en": "The saved concept is attached to the selected room and appears with that room in My Projects."
+      }
+    },
+    {
+      "question": "وين بلاقي Saved Designs من My Projects؟",
+      "topic": 5
+    },
+    {
+      "question": "Where can I reopen a design I saved for my kitchen?",
+      "topic": 5
+    },
+    {
+      "question": "ليش بعض الغرف فيها Saved Designs وبعضها لأ؟",
+      "topic": 5,
+      "answer": {
+        "ar": "Saved Designs بيظهر للغرف اللي فيها تصميم محفوظ. ممكن يكون للغرفة مشروع حتى لو ما فيها تصميم AI محفوظ.",
+        "en": "Saved Designs appears for rooms with a saved AI or planner concept. A room can have a project without a saved concept."
+      }
+    },
+    {
+      "question": "وين بشوف التصميم النهائي اللي بعته المصمّم؟",
+      "topic": 5
+    },
+    {
+      "question": "شو الفرق بين Saved Designs وDesign Files بالمختصر؟",
+      "topic": 5
+    },
+    {
+      "question": "كيف بفتح ملف المخطط أو بنزّله؟",
+      "topic": 5
+    },
+    {
+      "question": "إذا ظهر Completed بس ما في ملفات مشاركة، وين أشيك؟",
+      "topic": 5
+    },
+    {
+      "question": "Does saving an AI concept automatically send it to my designer?",
+      "topic": 5,
+      "answer": {
+        "ar": "الحفظ بيخلّي الفكرة مع الغرفة. لمشاركة ملف مع المهني، استخدمي خيارات المشاركة بمشروع الغرفة إذا كانت متاحة.",
+        "en": "Saving keeps the concept with the room. To share a file with a professional, use the matching project's sharing controls where available."
+      }
+    },
+    {
+      "question": "شو بعمل زر Find Furniture؟",
+      "topic": 6,
+      "aliases": [
+        "How do I search for furniture from a photo?",
+        "Can I find a piece using an image?",
+        "كيف أبحث عن قطعة من صورة",
+        "معي صورة كرسي كيف ألاقي زيه بالموقع"
+      ]
+    },
+    {
+      "question": "كيف أحدد قطعة من صورة التصميم؟",
+      "topic": 6
+    },
+    {
+      "question": "وين بقدر أرفع صورة من الجهاز؟",
+      "topic": 6
+    },
+    {
+      "question": "ليش فتح الفورم وفيه صورة القطعة جاهزة؟",
+      "topic": 6
+    },
+    {
+      "question": "بقدر أبحث بوصف إذا ما عندي صورة؟",
+      "topic": 6,
+      "answer": {
+        "ar": "آه. وصفي القطعة بملاحظات Find Furniture وحدّدي اللون والمدينة والميزانية.",
+        "en": "Yes. In Find Furniture, describe the item in the notes and set your preferred color, city and budget."
+      }
+    },
+    {
+      "question": "What does cropping the reference image change?",
+      "topic": 6
+    },
+    {
+      "question": "شو الفرق بين Where can I buy this piece? وWhat is a comparable price?",
+      "topic": 6,
+      "answer": {
+        "ar": "الخيار الأول بدوّر على قطع بمحلات أو متاجر. الخيار الثاني بقارن أسعار قطع مشابهة منشورة.",
+        "en": "Where can I buy this piece searches matching retailer listings. What is a comparable price compares published prices of similar pieces."
+      }
+    },
+    {
+      "question": "وين أحط ملاحظات عن خامة القماش أو شكل القطعة؟",
+      "topic": 6
+    },
+    {
+      "question": "إذا الصورة فيها كنبة وأباجورة، كيف أخلي البحث عن الأباجورة لحالها؟",
+      "topic": 6
+    },
+    {
+      "question": "كيف أفتح Find Furniture من MySpace Assistant؟",
+      "topic": 6
+    },
+    {
+      "question": "بدي أباجورة سودا بعمّان بسقف ٢٥٠ دينار، شو أعبّي؟",
+      "topic": 7,
+      "answer": {
+        "en": "In Find Furniture, choose Table lamp or describe the piece, set Preferred color to Black, City to Amman and Max price to 250 JOD. Add a reference photo if you have one, then press Prepare.",
+        "ar": "في Find Furniture اذكري إنك بدك أباجورة، واختاري أسود للون وعمّان للمدينة و250 دينار للسعر الأقصى. أضيفي صورة إذا عندك وبعدين اكبسِي Prepare."
+      }
+    },
+    {
+      "question": "الصورة لونها عاجي، كيف أطلب كرسي بني بنفس الشكل؟",
+      "topic": 7,
+      "answer": {
+        "ar": "خلي الصورة الأصلية مرجع للشكل، واكتبي Brown في Preferred color. اللون اللي طلبتيه إله الأولوية.",
+        "en": "Leave the original image as a shape reference and set Preferred color to Brown. The requested color overrides the photo color."
+      }
+    },
+    {
+      "question": "Find a similar rounded chair in Irbid within 150 JOD.",
+      "topic": 7
+    },
+    {
+      "question": "شو يعني Above your budget؟",
+      "topic": 7,
+      "answer": {
+        "ar": "Above your budget بعرض قطع مشابهة سعرها المنشور أعلى من الحد اللي حطيتيه.",
+        "en": "Above your budget lists similar items whose published price exceeds your maximum."
+      }
+    },
+    {
+      "question": "شو يعني Similar pieces in other colors؟",
+      "topic": 7,
+      "answer": {
+        "ar": "هاي قطع مشابهة بالشكل أو النوع، بس لونها مختلف عن اللون اللي طلبتيه.",
+        "en": "These are similar pieces in a different color from your requested color."
+      }
+    },
+    {
+      "question": "إذا الجدول كتب Listed price، هل هاد السعر المحسوب مع التوصيل؟",
+      "topic": 7
+    },
+    {
+      "question": "ليش ممكن يطلع اقتراح AI بدون اسم محل؟",
+      "topic": 7
+    },
+    {
+      "question": "هل رابط Google Maps للمحل ولا لصفحة المنتج؟",
+      "topic": 7,
+      "answer": {
+        "ar": "رابط Google Maps بيفتح موقع المحل أو الفرع. اسم القطعة نفسه بيفتح صفحة المنتج.",
+        "en": "The Google Maps link opens the store or branch location. Click the product name to open the product page."
+      }
+    },
+    {
+      "question": "كيف أعرف إذا البحث لقى شيء في المتاجر المربوطة؟",
+      "topic": 7
+    },
+    {
+      "question": "إذا ما في نتيجة مطابقة، هل الموقع بيقدر يخترع سعر متوقع لقطعة معيّنة؟",
+      "topic": 7
+    },
+    {
+      "question": "اعرضلي كل المصممين المنشورين.",
+      "topic": 8,
+      "directory": true,
+      "aliases": [
+        "List all published interior designers",
+        "Who are the designers on MySpace?",
+        "اعطيني قائمة المصممين المنشورين",
+        "فرجيني كل الديزاينرز الموجودين"
+      ]
+    },
+    {
+      "question": "مين الديزاينرز بعمان؟",
+      "topic": 8,
+      "directory": true
+    },
+    {
+      "question": "في مصمم ستايله كلاسيك بإربد؟",
+      "topic": 8,
+      "directory": true
+    },
+    {
+      "question": "Show me interior designers in Amman and their profile links.",
+      "topic": 8,
+      "directory": true
+    },
+    {
+      "question": "شو خدمات Rana Odeh بالدليل؟",
+      "topic": 8,
+      "directory": true
+    },
+    {
+      "question": "كيف أشوف معرض أعمال المصمم قبل ما أطلبه؟",
+      "topic": 8
+    },
+    {
+      "question": "شو الفرق بين تقييم المصمم وسعر خدمته؟",
+      "topic": 8
+    },
+    {
+      "question": "وين أكبس حتى أفتح البروفايل من نتيجة الشات؟",
+      "topic": 8
+    },
+    {
+      "question": "كيف أعرف إذا المصمم بقدّم تصميم عن بعد؟",
+      "topic": 8,
+      "answer": {
+        "en": "Open the designer’s profile and check whether Remote design is listed under their service formats.",
+        "ar": "افتحي بروفايل المصمّم وشوفي إذا «تصميم عن بُعد» موجود ضمن طرق تقديم الخدمة."
+      }
+    },
+    {
+      "question": "إذا اسم مصمم مش موجود بالنتائج، شو الأشياء اللي بقدر أشيّكها؟",
+      "topic": 8
+    },
+    {
+      "question": "مين بفصل اثاث باربد؟",
+      "topic": 9,
+      "directory": true,
+      "aliases": [
+        "Who builds made-to-measure furniture in Irbid?",
+        "Find a custom furniture maker in Irbid",
+        "وين بلاقي حدا يفصل أثاث بإربد",
+        "مين بعمل أثاث تفصيل باربد"
+      ]
+    },
+    {
+      "question": "مين بعمل تفصيل أثاث حسب المقاس في إربد؟",
+      "topic": 9,
+      "directory": true
+    },
+    {
+      "question": "Who makes custom furniture in Irbid?",
+      "topic": 9,
+      "directory": true
+    },
+    {
+      "question": "في حدا بقدّم استشارة إضاءة بعمّان؟",
+      "topic": 9,
+      "directory": true
+    },
+    {
+      "question": "مين بعمل تركيب ستائر أو تفصيلها؟",
+      "topic": 9,
+      "directory": true
+    },
+    {
+      "question": "بدي نجّار لرفوف أو خزانة مدمجة، مين بدوّر عليه؟",
+      "topic": 9,
+      "directory": true
+    },
+    {
+      "question": "اعرضلي البروفايدرز وروابط بروفايلاتهم.",
+      "topic": 9,
+      "directory": true
+    },
+    {
+      "question": "شو الخدمات المنشورة عند Craft & Care؟",
+      "topic": 9,
+      "directory": true
+    },
+    {
+      "question": "Where can I find a provider for furniture repair?",
+      "topic": 9,
+      "directory": true
+    },
+    {
+      "question": "إذا عندي ميزانية، هل السعر المبدئي للبروفايدر هو نفس سعر عرض المشروع؟",
+      "topic": 9,
+      "answer": {
+        "en": "The starting price is a guide. Check the quote for the price and scope of your specific project.",
+        "ar": "السعر المبدئي بيعطيك فكرة. السعر ونطاق الشغل لمشروعك بتلاقيهم بعرض السعر اللي ببعتلك إياه البروفايدر."
+      }
+    },
+    {
+      "question": "كيف أرسل طلب لمصمّم معيّن؟",
+      "topic": 10,
+      "aliases": [
+        "How can I book a professional?",
+        "Where do I send a service request?",
+        "كيف أطلب خدمة من مصمم",
+        "بدي أقدم طلب للمصمم شو أعمل"
+      ]
+    },
+    {
+      "question": "وين بربط الطلب بالغرفة اللي سجلتها؟",
+      "topic": 10
+    },
+    {
+      "question": "شو الفرق بين Remote Design وOn-site Visit؟",
+      "topic": 10
+    },
+    {
+      "question": "بدي زيارة ميدانية، وين بكتب المنطقة والموعد؟",
+      "topic": 10,
+      "answer": {
+        "en": "Choose On-site visit in the service request and add the area and preferred date in the request details.",
+        "ar": "اختاري «زيارة ميدانية» بطلب الخدمة، وحددي الموعد المفضّل واكتبي المنطقة ضمن تفاصيل الطلب."
+      }
+    },
+    {
+      "question": "How do I check whether a professional accepted my request?",
+      "topic": 10
+    },
+    {
+      "question": "إذا حالة الطلب Pending شو بعمل؟",
+      "topic": 10
+    },
+    {
+      "question": "مين بقبل أو برفض طلب الخدمة؟",
+      "topic": 10
+    },
+    {
+      "question": "هل إرسال الطلب يعني إنه لسه في مشروع أو إنه بلّش؟",
+      "topic": 10
+    },
+    {
+      "question": "كيف أرجع لتفاصيل الطلب من My Requests؟",
+      "topic": 10
+    },
+    {
+      "question": "إذا ألغيت الطلب، شو الفرق بين Cancelled وRejected؟",
+      "topic": 10
+    },
+    {
+      "question": "أنا مصمّم جديد، كيف أكمّل ملفي؟",
+      "topic": 11,
+      "aliases": [
+        "How do designers complete their professional profile?",
+        "Where do I submit my designer profile for approval?",
+        "وين أرفع بروفايل المصمم للمراجعه",
+        "سجلت كمصممة كيف أكمل البروفايل"
+      ]
+    },
+    {
+      "question": "وين أضيف صور أعمالي وتخصصاتي؟",
+      "topic": 11,
+      "answer": {
+        "ar": "من My Profile أضيفي الخدمات والأسعار والتوفر والتخصص ومعرض الأعمال قبل ما تبعتي الملف للمراجعة.",
+        "en": "Open My Profile and add services, prices, availability, specialties and portfolio before submitting for review."
+      }
+    },
+    {
+      "question": "متى أضغط Submit for review؟",
+      "topic": 11,
+      "answer": {
+        "ar": "اضغطي Submit for review لما تكمّلي البروفايل ويصير جاهز لمراجعة الأدمن.",
+        "en": "Use Submit for review after the professional details are complete and ready for admin review."
+      }
+    },
+    {
+      "question": "Who reviews an interior designer profile before it appears in the directory?",
+      "topic": 11,
+      "answer": {
+        "en": "The MySpace admin reviews the professional profile under Designer approvals before publication.",
+        "ar": "أدمن MySpace بيراجع بروفايل المصمّم من Designer approvals قبل نشره."
+      }
+    },
+    {
+      "question": "إذا حسابي شغّال بس البروفايل ما بظهر للعميل، شو أشيّك؟",
+      "topic": 11
+    },
+    {
+      "question": "وين أشوف الطلبات اللي وصلتني كمصمّم؟",
+      "topic": 11
+    },
+    {
+      "question": "كيف أفتح تفاصيل الطلب وأحكي مع العميل؟",
+      "topic": 11
+    },
+    {
+      "question": "شو الفرق بين المشاريع الجارية والطلبات الواردة؟",
+      "topic": 11
+    },
+    {
+      "question": "وين أرفع ملفات التصميم كمصمّم؟",
+      "topic": 11
+    },
+    {
+      "question": "Explain the designer cycle from profile review to project delivery.",
+      "topic": 11
+    },
+    {
+      "question": "أنا بروفايدر، وين أكمل معلومات شغلي وأسعاري؟",
+      "topic": 12,
+      "aliases": [
+        "How do service providers set up their profile?",
+        "Where can a provider add services and rates?",
+        "سجلت بروفايدر وين أكتب خدماتي",
+        "كيف أكمل حساب مزود الخدمة"
+      ]
+    },
+    {
+      "question": "هل اعتماد البروفايدر من نفس قسم اعتماد المصممين؟",
+      "topic": 12,
+      "answer": {
+        "ar": "الأدمن براجع البروفايدرز في Provider approvals والمصمّمين في Designer approvals.",
+        "en": "No. The administrator reviews providers in Provider approvals and designers in Designer approvals."
+      }
+    },
+    {
+      "question": "وين بقبل الطلب اللي وصلني كمزود خدمة؟",
+      "topic": 12
+    },
+    {
+      "question": "شو بعمل بعد قبول الطلب إذا العميل بحاجة عرض تكلفة؟",
+      "topic": 12
+    },
+    {
+      "question": "Where do I see incoming requests as a service provider?",
+      "topic": 12
+    },
+    {
+      "question": "كيف أضيف أو أراجع خطوات تسليم متعلقة بالخدمة؟",
+      "topic": 12
+    },
+    {
+      "question": "شو بظهر للعميل لما أبعتله عرض السعر؟",
+      "topic": 12
+    },
+    {
+      "question": "لو الخدمة تركيب أو تصنيع، وين أكتب شو يشمل العرض؟",
+      "topic": 12
+    },
+    {
+      "question": "وين أدير اشتراكي كمقدم خدمة؟",
+      "topic": 12,
+      "answer": {
+        "ar": "افتحي Subscription من سايدبار البروفايدر حتى تشوفي خطتك وحالتها.",
+        "en": "Open Subscription from the professional sidebar to view your plan and status."
+      }
+    },
+    {
+      "question": "احكيلي سايكل البروفايدر من التسجيل لحد تسليم الشغل.",
+      "topic": 12
+    },
+    {
+      "question": "مين بكتب عرض السعر ومين بوافق عليه؟",
+      "topic": 13,
+      "aliases": [
+        "Who sends the quote and who accepts it?",
+        "Does the homeowner or designer accept a quote?",
+        "مين بعمل الكوت ومين بقبله",
+        "مين بوافق ععرض السعر"
+      ]
+    },
+    {
+      "question": "وين أشوف Scope of work داخل العرض؟",
+      "topic": 13,
+      "answer": {
+        "ar": "نطاق العمل موجود بتفاصيل عرض السعر في Quotes & Delivery.",
+        "en": "Scope of work is shown in the quote details in Quotes & Delivery."
+      }
+    },
+    {
+      "question": "بدي أنزّل عرض السعر، وين الزر؟",
+      "topic": 13,
+      "answer": {
+        "ar": "افتحي العرض في Quotes & Delivery واضغطي Download quote إذا ظاهر.",
+        "en": "Open the quote in Quotes & Delivery and select Download quote if available."
+      }
+    },
+    {
+      "question": "شو يعني Sent أو Accepted أو Declined بصفحة العروض؟",
+      "topic": 13,
+      "answer": {
+        "ar": "Sent يعني العرض مبعوت وبانتظار الرد، Accepted يعني الأونر وافق، وDeclined يعني رفضه.",
+        "en": "Sent means the quote awaits a response, Accepted means the homeowner agreed, and Declined means the homeowner rejected it."
+      }
+    },
+    {
+      "question": "كبست Accept Quote، هيك اندفع؟",
+      "topic": 13
+    },
+    {
+      "question": "Where do I check whether a quote is actually paid?",
+      "topic": 13
+    },
+    {
+      "question": "ليش ممكن يبين العرض Accepted وزر الدفع يكون غير متاح؟",
+      "topic": 13
+    },
+    {
+      "question": "شو معنى Stripe test checkout؟",
+      "topic": 13,
+      "answer": {
+        "ar": "Stripe test checkout دفع تجريبي بدون خصم مصاري حقيقية.",
+        "en": "A Stripe test checkout simulates a payment without charging real money."
+      }
+    },
+    {
+      "question": "هل لازم أدفع مرة ثانية إذا الصفحة ما أظهرت تحديث الحالة؟",
+      "topic": 13,
+      "answer": {
+        "ar": "شيّكي سجل الدفع أولًا. إذا مكتوب Paid لا تعيدي الدفع. إذا الحالة مش واضحة تواصلي مع الدعم مع رقم العرض.",
+        "en": "Check the payment record first. If it shows Paid, do not repeat payment; if the status is unclear, contact support with the quote reference."
+      }
+    },
+    {
+      "question": "هل قبول طلب الخدمة نفس قبول عرض السعر؟",
+      "topic": 13
+    },
+    {
+      "question": "وين بشوف كل مشاريعي؟",
+      "topic": 14,
+      "aliases": [
+        "Where can I see my projects?",
+        "How do I open a project workspace?",
+        "وين بتظهر مشاريعي",
+        "كيف بفتح المشروع تبعي"
+      ]
+    },
+    {
+      "question": "شو فرق Delivery Steps عن حالة المشروع؟",
+      "topic": 14
+    },
+    {
+      "question": "مين بحدّث تقدم مشروع مرتبط بمصمّم؟",
+      "topic": 14,
+      "answer": {
+        "en": "The assigned designer updates the project from their workspace. The homeowner sees the recorded progress in My Projects and View Project.",
+        "ar": "المصمّم المعيّن بحدّث المشروع من مساحة عمله، والأونر بشوف نسبة التقدّم المسجّلة في My Projects وView Project."
+      }
+    },
+    {
+      "question": "شو معنى Awaiting confirmation؟",
+      "topic": 14,
+      "answer": {
+        "ar": "Awaiting confirmation يعني المهني بعت الشغل للمراجعة، والأونر عليه يراجعه ويؤكّد التسليم أو يطلب تعديل.",
+        "en": "Awaiting confirmation means the professional submitted the work and the homeowner needs to review, confirm delivery or request changes."
+      }
+    },
+    {
+      "question": "المصممة بعتتلي الشغل. كيف أطلب تعديل؟",
+      "topic": 14,
+      "aliases": [
+        "How do I request revisions after delivery?",
+        "Where can I ask for changes to the designer’s work?",
+        "المصمم سلمني الملف وبدي أطلب تعديل",
+        "كيف أرجع التصميم للمصمم عشان يعدله"
+      ]
+    },
+    {
+      "question": "How do I confirm delivery after reviewing the design files?",
+      "topic": 14
+    },
+    {
+      "question": "وين بضيف ملاحظة على المشروع؟",
+      "topic": 14,
+      "answer": {
+        "ar": "من تفاصيل المشروع افتحي Project Notes & Next Steps، اكتبي الملاحظة واضغطي Save Note.",
+        "en": "Open Project Notes & Next Steps in project details, write the note, and select Save Note."
+      }
+    },
+    {
+      "question": "شو معنى Completed إذا في مصروفات لسه مش مسجلّة؟",
+      "topic": 14
+    },
+    {
+      "question": "كيف بفتح تفاصيل مشروع معيّن من My Projects؟",
+      "topic": 14
+    },
+    {
+      "question": "إذا ضغط المهني Send for review، مين لازم يرد بعدها؟",
+      "topic": 14
+    },
+    {
+      "question": "وين بسجّل سعر قطعة اشتريتها؟",
+      "topic": 15,
+      "aliases": [
+        "How do I record an expense?",
+        "Where do I enter the actual cost of an item?",
+        "وين أسجل مصروف على الغرفة",
+        "كيف أخلي سعر القطعة ينحسب بالسبنت"
+      ]
+    },
+    {
+      "question": "شو فرق Planned cost وActual cost؟",
+      "topic": 15
+    },
+    {
+      "question": "هل Actual cost بينحسب ضمن Spent؟",
+      "topic": 15
+    },
+    {
+      "question": "ليش السبنت عندي صفر مع إنه المشروع مكتمل؟",
+      "topic": 15
+    },
+    {
+      "question": "How do I compare the planned budget with what I actually spent?",
+      "topic": 15
+    },
+    {
+      "question": "وين أربط المصروف بالغرفة المناسبة؟",
+      "topic": 15
+    },
+    {
+      "question": "كم بضل من الميزانية إذا المخطّط 500 والمصروف 120؟",
+      "topic": 15,
+      "answer": {
+        "ar": "المتبقّي ٣٨٠ دينار: ٥٠٠ دينار ميزانية ناقص ١٢٠ دينار مصروف.",
+        "en": "380 JOD remains: 500 JOD planned minus 120 JOD spent."
+      }
+    },
+    {
+      "question": "هل سعر عرض المهني ينحسب كمصروف تلقائيًا؟",
+      "topic": 15
+    },
+    {
+      "question": "شو فرق ميزانية الغرفة عن أعلى سعر لقطعة في Find Furniture؟",
+      "topic": 15,
+      "answer": {
+        "ar": "ميزانية الغرفة للمشروع كامل، وأعلى سعر في Find Furniture للقطعة اللي بتدوري عليها بس.",
+        "en": "The room budget covers the full room plan; maximum price in Find Furniture applies only to the piece being searched."
+      }
+    },
+    {
+      "question": "بدي أعرف مصاريف مشروع واحد بدل إجمالي البيت، وين أشيّك؟",
+      "topic": 15
+    },
+    {
+      "question": "Open Messages وين بياخذني؟",
+      "topic": 16,
+      "aliases": [
+        "Where does Open Messages take me?",
+        "How can I message my professional?",
+        "وين أفتح المحادثة مع المصمم",
+        "كيف أراسل البروفايدر تبعي"
+      ]
+    },
+    {
+      "question": "كيف ببدأ محادثة مع المصمم المرتبط بطلبي؟",
+      "topic": 16
+    },
+    {
+      "question": "وين أشوف الإشعار إذا الأونر قبل العرض؟",
+      "topic": 16
+    },
+    {
+      "question": "What does the bell icon show?",
+      "topic": 16,
+      "answer": {
+        "ar": "الجرس بيفتح إشعارات حسابك ومساحة عملك.",
+        "en": "The bell opens notifications for your account and workspace."
+      }
+    },
+    {
+      "question": "هل كل مستخدم بشوف نفس الإشعارات؟",
+      "topic": 16,
+      "answer": {
+        "ar": "لا، الإشعارات بتختلف حسب الحساب والدور والأحداث الخاصة فيه.",
+        "en": "No. Notifications depend on the account, role, and events relevant to that person."
+      }
+    },
+    {
+      "question": "وين أفتح تفاصيل إشعار عن تحديث مشروع؟",
+      "topic": 16
+    },
+    {
+      "question": "كيف أبعت تذكرة للدعم؟",
+      "topic": 16
+    },
+    {
+      "question": "وين بتبين تذكرتي بعد ما أرسلها؟",
+      "topic": 16
+    },
+    {
+      "question": "Can the assistant send a message to my designer for me?",
+      "topic": 16
+    },
+    {
+      "question": "إذا عندي استفسار خاص بطلبي، أحكي للمهني ولا للدعم؟",
+      "topic": 16
+    },
+    {
+      "question": "شو فكرة Reuse Furniture؟",
+      "topic": 17,
+      "aliases": [
+        "How does Reuse Furniture work?",
+        "Where can I list furniture for exchange?",
+        "كيف أعرض أثاثي للتبديل",
+        "شو بعمل قسم إعادة استخدام الأثاث"
+      ]
+    },
+    {
+      "question": "كيف أنشر قطعة أثاث موجودة عندي؟",
+      "topic": 17
+    },
+    {
+      "question": "شو فرق Reuse وExchange وBorrow؟",
+      "topic": 17,
+      "answer": {
+        "ar": "Reuse لإعادة الاستخدام، Exchange للمبادلة، وBorrow للاستعارة لفترة.",
+        "en": "Reuse lets another person take the piece, Exchange is a swap, and Borrow is temporary use."
+      }
+    },
+    {
+      "question": "وين أكتب حالة القطعة والسعر والمدينة؟",
+      "topic": 17
+    },
+    {
+      "question": "How do I send a request about a piece someone listed?",
+      "topic": 17
+    },
+    {
+      "question": "إذا اخترت Exchange، وين أكتب شو بعرض بالمقابل؟",
+      "topic": 17
+    },
+    {
+      "question": "مين بقبل أو برفض طلبات إعادة الاستخدام؟",
+      "topic": 17
+    },
+    {
+      "question": "وين بلاقي Furniture requests كصاحب إعلان؟",
+      "topic": 17
+    },
+    {
+      "question": "هل رفع صورة القطعة يعني إنها اننشرت بكل الحسابات فورًا؟",
+      "topic": 17
+    },
+    {
+      "question": "كيف أعرف مين صاحب الإعلان من صفحة القطعة؟",
+      "topic": 17
+    },
+    {
+      "question": "شو بشوف الأدمن من Overview؟",
+      "topic": 18,
+      "aliases": [
+        "What can the admin see in Overview?",
+        "What tools does the administrator have?",
+        "شو صلاحيات الأدمن بالموقع",
+        "وين الادمن براجع الحسابات والطلبات"
+      ]
+    },
+    {
+      "question": "كيف يوقف حساب أو يرجعه Active؟",
+      "topic": 18
+    },
+    {
+      "question": "هل بقدر الأدمن من Users يغير كلمة مرور المستخدم؟",
+      "topic": 18
+    },
+    {
+      "question": "وين يراجع الأدمن Designer approvals وProvider approvals؟",
+      "topic": 18
+    },
+    {
+      "question": "مين بقبل طلب الخدمة، الأدمن ولا المهني؟",
+      "topic": 18
+    },
+    {
+      "question": "Can the administrator review reuse listings and published reviews?",
+      "topic": 18
+    },
+    {
+      "question": "وين براجع الأدمن تذاكر الدعم؟",
+      "topic": 18
+    },
+    {
+      "question": "شو فرق Service requests عن Projects عند الأدمن؟",
+      "topic": 18
+    },
+    {
+      "question": "وين بتبين الاشتراكات وحالاتها للإدارة؟",
+      "topic": 18
+    },
+    {
+      "question": "إذا البروفايل مرفوض، هل معناته الحساب نفسه Suspended؟",
+      "topic": 18
+    },
+    {
+      "question": "هل المودل تدرّب من الصفر ولا اتربط بمعرفة المشروع؟",
+      "topic": 19,
+      "aliases": [
+        "How was the MySpace assistant trained?",
+        "What information does the assistant know?",
+        "هل المساعد بتدرّب على بيانات المشروع",
+        "من وين الشات بوت بجيب معلوماته"
+      ]
+    },
+    {
+      "question": "شو مصدر أسماء المصمّمين والبروفايدرز؟",
+      "topic": 19,
+      "answer": {
+        "en": "The assistant reads names and services from the same published profile directory as the marketplace.",
+        "ar": "المساعد بقرأ الأسماء والخدمات من نفس دليل البروفايلات المنشورة اللي بتظهر بالسوق."
+      }
+    },
+    {
+      "question": "How does the assistant avoid inventing providers or prices?",
+      "topic": 19,
+      "answer": {
+        "ar": "MySpace Assistant بشرح كيف تستخدمي الموقع، AI Design بقترح تصميم، وFind Furniture بيدور على قطع مشابهة منشورة.",
+        "en": "MySpace Assistant explains the platform, AI Design provides design concepts, and Find Furniture finds similar published products."
+      }
+    },
+    {
+      "question": "إذا سألتك مين المصمّم تبع حسابي، هل بتقدر تشوفه من الشات؟",
+      "topic": 19,
+      "answer": {
+        "en": "Open My Projects, choose the project, and check Designer in Project Summary to see who is assigned to that project.",
+        "ar": "افتحي My Projects واختاري المشروع، وشوفي خانة Designer في Project Summary عشان تعرفي مين المصمّم المعيّن."
+      }
+    },
+    {
+      "question": "اشترِ الكرسي من حسابي وابعت رسالة للمصمم. شو بتقدر تعمل؟",
+      "topic": 19,
+      "answer": {
+        "ar": "بقدر أدلّك على صفحة القطعة والرسائل. إنتِ اللي بتكمّلي الشراء وبتبعتي الرسالة.",
+        "en": "I can show you the product and Messages pages. You complete purchasing and send the message yourself."
+      }
+    },
+    {
+      "question": "ليش نفس السؤال بصيغتين ممكن يرجع ردين مختلفين؟",
+      "topic": 19
+    },
+    {
+      "question": "إذا المستخدم كتب أخطاء مثل «مين بفصل اثاث باربد»، كيف تختبروا فهمه؟",
+      "topic": 19,
+      "answer": {
+        "en": "Test a misspelled question like “مين بفصل اثاث باربد” and check that the result is a published custom furniture provider in Irbid with a profile link.",
+        "ar": "جرّبي «مين بفصل اثاث باربد» وتحققي إنه برجع بروفايل منشور بإربد لخدمة تفصيل الأثاث، مع رابط البروفايل."
+      }
+    },
+    {
+      "question": "شو اللي بتختبروه حتى تعرفوا إذا اقتراح الأثاث فعلاً احترم اللون والميزانية؟",
+      "topic": 19
+    },
+    {
+      "question": "هل بتقدر تعرض معلومات عن قطعة بمتجر مش مربوط بالموقع؟",
+      "topic": 19,
+      "answer": {
+        "ar": "المتجر اللي مش مربوط ممكن ما يظهر كنتيجة شراء. اقتراح التصميم ما بأكّد محل أو سعر أو توفّر.",
+        "en": "An unconnected store may not appear as a product result. A suggestion does not confirm a seller, price, or stock."
+      }
+    },
+    {
+      "question": "كيف تميّزوا بين فكرة اقترحها AI وبين منتج إله رابط وسعر منشور؟",
+      "topic": 19
+    }
+  ],
+  "topics": [
+    {
+      "en": "MySpace helps homeowners plan rooms, explore AI concepts, find furniture, or work with professionals. Use My Home to start a room, Room Collections for inspiration, and AI Design for room-specific options.",
+      "ar": "ماي سبيس بتساعدك تخططي للغرفة وتستكشفي تصاميم وأثاث وتتعاوني مع مهني. ابدئي من My Home، وللإلهام افتحي Room Collections، وللاقتراحات الخاصة بغرفتك افتحي AI Design."
+    },
+    {
+      "en": "Use Create Account for signup and Log In for your account. The Admin link opens separate admin sign-in. Professional profile approval controls directory visibility separately from sign-in. If the account is suspended, contact support or the administrator.",
+      "ar": "للتسجيل افتحي Create Account وللدخول Log In. الأدمن إله رابط دخول منفصل. اعتماد بروفايل المهني للنشر منفصل عن تسجيل الدخول. إذا حسابك معلّق تواصلي مع الدعم أو الإدارة."
+    },
+    {
+      "en": "Use Account settings to manage your profile, preferences and available security controls. The globe and moon controls near the top change language and theme. The sidebar toggle expands or collapses the links.",
+      "ar": "افتحي Account settings لإدارة البروفايل والتفضيلات وخيارات الأمان الموجودة. أيقونتا الكرة الأرضية والهلال فوق للغة والمظهر، وزر السايدبار بيوسّع أو بطي القائمة."
+    },
+    {
+      "en": "Open My Home, choose Add a room, and enter its type, measurements, budget and photo. To update an existing room, open its details and save changes. Use the existing furniture field for items you want to retain.",
+      "ar": "من My Home افتحي Add a room وأضيفي نوع الغرفة وقياساتها وميزانيتها وصورتها. للتعديل افتحي تفاصيل الغرفة واحفظي التغييرات. اكتبي القطع اللي بدك تحتفظي فيها بخانة الأثاث الموجود."
+    },
+    {
+      "en": "Open AI Design, select the room and set your requirements. Room Design can suggest alternatives and generate a concept image when the renderer is available. The image is a visualization; check actual measurements and product details before buying.",
+      "ar": "افتحي AI Design واختاري الغرفة وحدّدي متطلباتك. Room Design بيقترح بدائل وبيولّد صورة لما خدمة التوليد تكون متاحة. الصورة للتصوّر؛ راجعي القياسات ومواصفات القطع قبل الشراء."
+    },
+    {
+      "en": "Use Save Design to keep an AI concept under the room's Saved Designs. For files shared by a professional, use My Projects → View Project → Design Files to preview or download them.",
+      "ar": "اضغطي Save Design لحفظ اقتراح الذكاء الاصطناعي تحت Saved Designs للغرفة. ملفات المهني بتلاقيها في My Projects ← View Project ← Design Files للمعاينة أو التنزيل."
+    },
+    {
+      "en": "Open Find Furniture using its own button or from a supported product image. Upload a photo or describe the item, select the piece if needed, choose buying or price comparison, then select Find matches.",
+      "ar": "افتحي Find Furniture من زر البحث المستقل أو من صورة قطعة بتدعم الميزة. ارفعي صورة أو اكتبي وصف، وحددي القطعة إذا لزم، واختاري البحث للشراء أو مقارنة السعر، وبعدين اكبسِي Find matches."
+    },
+    {
+      "en": "In Find Furniture, enter your preferred color, city and maximum price, then select Find matches. Product links and map links serve different purposes. A listed price may exclude delivery; stock is confirmed with the retailer. Alternatives are shown separately.",
+      "ar": "في Find Furniture حدّدي اللون والمدينة وأعلى سعر، واضغطي Find matches. رابط المنتج غير رابط موقع المحل. السعر المنشور ممكن ما يشمل التوصيل، والتوفّر بتأكديه من المحل. البدائل بتظهر بقسم منفصل."
+    },
+    {
+      "en": "Use Designers & Services to browse published designer profiles. Open a profile to see services and portfolio. Starting prices and ratings are separate. The directory is the source for names and profile links.",
+      "ar": "افتحي Designers & Services لتصفّح بروفايلات المصمّمين المنشورة وخدماتهم وأعمالهم. السعر المبدئي منفصل عن التقييم. الأسماء والروابط الفعلية مصدرها الدليل."
+    },
+    {
+      "en": "Use Designers & Services to find a provider by specialty and city. Open their profile for services and request a quote for the scope you need. The starting price does not establish the final project price.",
+      "ar": "افتحي Designers & Services للبحث عن بروفايدر حسب الخدمة والمدينة. افتحي بروفايله وشوفي خدماته واطلبي عرض للشغل المطلوب. السعر المبدئي لحاله ما بحدد سعر المشروع."
+    },
+    {
+      "en": "Choose a professional in Designers & Services, open Request Service and select the room and available service format. Enter city and preferred date for a visit. Track the request in My Requests; the addressed professional accepts or declines.",
+      "ar": "اختاري مهني من Designers & Services وافتحي Request Service وحدّدي الغرفة وطريقة تقديم الخدمة. للزيارة اكتبي المنطقة والموعد المفضّل. تابعي من My Requests؛ قرار قبول أو رفض الطلب عند المهني المعني."
+    },
+    {
+      "en": "Complete My Profile and Submit for review. Admin reviews it in Designer approvals. After publication, manage Incoming Requests from My Work, send quotes from Quotes & Delivery, and share Design Files on the project.",
+      "ar": "كمّلي My Profile واضغطي Submit for review. الأدمن براجعه في Designer approvals. بعد النشر تابعي Incoming Requests من My Work، وابعتي عروض من Quotes & Delivery، وشاركي Design Files بالمشروع."
+    },
+    {
+      "en": "Complete My Profile and submit for Provider approvals. Find requests in Dashboard → Incoming Requests. Send the offer and scope in Quotes & Delivery, and use My Projects or Delivery Steps for the work and handover.",
+      "ar": "كمّلي My Profile وابعتيه لاعتماد Provider approvals. الطلبات تحت Dashboard ← Incoming Requests. ابعتي العرض ونطاق الخدمة من Quotes & Delivery، وتابعي التنفيذ والتسليم من My Projects أو Delivery Steps."
+    },
+    {
+      "en": "In Quotes & Delivery, the professional sends the offer and the homeowner accepts or declines it. Accepted is separate from Paid. Check the quote or payment record. Stripe test checkout is a sandbox flow where enabled.",
+      "ar": "في Quotes & Delivery المهني ببعت العرض والأونر بقبله أو برفضه. Accepted غير Paid. راجعي حالة العرض أو سجل الدفعة. دفع Stripe التجريبي متاح بالنسخة لما تكون شروط الدفع مفعّلة."
+    },
+    {
+      "en": "Use My Projects → View Project to see progress, notes and files. Delivery Steps track milestones. After the professional sends work for review, the homeowner opens Design Files and confirms delivery or requests changes when available.",
+      "ar": "من My Projects ← View Project بتشوفي التقدم والملاحظات والملفات. Delivery Steps بتعرض المراحل. بعد ما المهني يرسل المشروع للمراجعة، الأونر بفتح Design Files وبأكّد التسليم أو بطلب تعديل لما الخيار متاح."
+    },
+    {
+      "en": "Use Budget Planner to record an actual cost against the correct room. Budget is the planned amount and Spent is the total recorded actual expenses. Completing a project does not create an expense.",
+      "ar": "من Budget Planner سجّلي التكلفة الفعلية على الغرفة الصح. Budget هو المخطّط وSpent مجموع المصاريف الفعلية المسجّلة. اكتمال المشروع ما بسجّل مصروف لحاله."
+    },
+    {
+      "en": "Use Messages to contact the relevant professional and Notifications for updates visible to your role. For platform help, submit a ticket through Support and check My support tickets. The assistant cannot send messages on your behalf.",
+      "ar": "استخدمي Messages للتواصل مع المهني وNotifications لمتابعة التنبيهات بحسابك. لمساعدة المنصّة، ابعتي تذكرة من Support وتابعيها في My support tickets. المساعد ما ببعت رسائل عنك."
+    },
+    {
+      "en": "Use Reuse Furniture to list or browse pieces for reuse, exchange, or borrowing. Include condition, city and photo as available. The listing owner responds to received requests under Furniture requests.",
+      "ar": "من Reuse Furniture بتنشري أو بتتصفحي قطع لإعادة الاستخدام أو المبادلة أو الاستعارة. اكتبي الحالة والمدينة وأضيفي صورة إذا متوفرة. صاحب الإعلان بيرد من Furniture requests."
+    },
+    {
+      "en": "The Admin dashboard has Overview, Users, approvals, projects, service requests, moderation, support, and subscriptions. Users can set Active or Suspended. Designer approvals and Provider approvals apply to profiles. The professional decides the service request.",
+      "ar": "لوحة الأدمن فيها Overview وUsers والاعتمادات والمشاريع والطلبات والمراجعة والدعم والاشتراكات. Users لتغيير Active أو Suspended. اعتماد البروفايل من Designer approvals أو Provider approvals. المهني هو اللي بقرّر بخصوص طلب الخدمة."
+    },
+    {
+      "en": "The assistant uses a model with project guidance and directory data. It explains steps and points to pages; it cannot act, see private account records, or guarantee stock. Design ideas and published product listings are distinct.",
+      "ar": "المساعد بيستخدم مودل مع دليل للمشروع وبيانات الدليل المنشور. بشرح الخطوات وبيدلّك عالصفحات؛ ما بنفّذ إجراءات أو بيشوف سجلات خاصة أو بيضمن المخزون. اقتراح التصميم منفصل عن إعلان بيع منشور."
+    }
+  ],
+  "examples": [
+    {
+      "question": "بعد ما أكبس Accept Quote، شو الخطوة الجاي؟",
+      "ar": "ارجعي للعرض المقبول. إذا زر Pay for this project · Test متاح، اكبسِيه. إذا الدفع لسه مغلق، تابعي حالة طلب الخدمة والمشروع من My Requests.",
+      "en": "Open the accepted quote and select Pay for this project · Test if available. If payment is still locked, check the service request and project status in My Requests."
+    },
+    {
+      "question": "مين بحدّث نسبة إنجاز المشروع ووين بتظهر عند الأونر؟",
+      "ar": "المصمّم المعيّن بحدّث حالة المشروع من مساحة عمله. الأونر بشوف التقدّم في My Projects وعلى صفحة المشروع.",
+      "en": "The assigned designer updates the project status in their workspace. The homeowner sees progress in My Projects and on the project page."
+    },
+    {
+      "question": "بعد ما أكمّل بروفايلي كمصمّم، مين براجعه قبل ما يظهر للعملاء؟",
+      "ar": "بعد ما تبعتي البروفايل للمراجعة، الأدمن براجعه من Designer approvals. البروفايل المعتمد والمؤهّل للنشر بظهر للعملاء بالدليل.",
+      "en": "After you submit your profile, the admin reviews it under Designer approvals. Approved profiles that are eligible for publication appear in the directory."
+    },
+    {
+      "question": "Where can I find a design I saved from AI Design?",
+      "ar": "افتحي My Projects ودوري على Saved Designs بكارد نفس الغرفة اللي حفظتي التصميم إلها.",
+      "en": "Open My Projects and look under Saved Designs on the card for the room you saved the AI design to."
+    },
+    {
+      "question": "How can a service provider send a quote to a homeowner?",
+      "ar": "افتح Quotes & Delivery، ومن تبويب Quotes اختار طلب الخدمة في Send a Quote. عبّي العنوان ونطاق الشغل والسعر، ثم أرسل العرض. الأونر بشوفه في Quotes received.",
+      "en": "Open Quotes & Delivery. Under Quotes, choose the service request in Send a Quote, enter the title, scope and price, then submit it. The homeowner sees it under Quotes received."
+    },
+    {
+      "en": "In Find Furniture, enter your budget under Max price (JOD). Use City to limit the area or leave it blank for all Jordan, then select Find matches.",
+      "aliases": [
+        "How can I filter furniture by price and location?",
+        "وين أحط الحد الأعلى للسعر ببحث الأثاث",
+        "كيف أفلتر بحث الاثاث بالسعر والمنطقة"
+      ],
+      "ar": "من Find Furniture اكتبي ميزانيتك في Max price (JOD). حددي المدينة أو اتركيها فاضية للبحث بكل الأردن، وبعدين اكبسِي Find matches.",
+      "question": "Where do I enter my target price in Find Furniture?"
+    }
+  ],
+  "localizedExamples": [
+    {
+      "questions": [
+        "Où voir le design final envoyé par mon designer ?",
+        "Comment puis-je voir les fichiers de conception envoyés par mon designer sur MySpace ?",
+        "Où télécharger le projet final en tant que propriétaire ?"
+      ],
+      "answer": "Dans My Projects, ouvrez le projet avec View Project, puis accédez à Design Files. Vous pouvez y prévisualiser ou télécharger les fichiers partagés par votre designer."
+    },
+    {
+      "questions": [
+        "Comment soumettre mon profil de designer pour validation ?",
+        "Qui valide le profil d’un architecte d’intérieur ?"
+      ],
+      "answer": "Ouvrez My Profile, complétez vos services et votre portfolio, puis cliquez sur Submit for review. L’administrateur examine le profil dans Designer approvals."
+    },
+    {
+      "questions": [
+        "Comment un prestataire peut-il envoyer un devis ?",
+        "Où envoyer une offre au client en tant que prestataire ?"
+      ],
+      "answer": "Ouvrez Quotes & Delivery. Dans Quotes, sélectionnez la demande dans Send a Quote, saisissez le prix et les prestations, puis envoyez le devis. Le propriétaire le voit dans Quotes received."
+    },
+    {
+      "questions": [
+        "Comment l’administrateur approuve-t-il un profil de prestataire ?",
+        "Où l’administrateur valide-t-il les profils professionnels ?"
+      ],
+      "answer": "Dans le tableau de bord administrateur, ouvrez Provider approvals pour un prestataire ou Designer approvals pour un designer. Examinez le profil soumis avant de décider de sa publication."
+    }
+  ]
+}

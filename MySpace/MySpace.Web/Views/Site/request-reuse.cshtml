@@ -1,0 +1,26 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+@section PageHead {
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MySpace | Reuse Request</title><link rel="stylesheet" href="request-reuse.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:ital,wght@@0,500;0,600;0,700;1,500&family=Tajawal:wght@@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="nav-shared.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="navigation-cycle.css?v=clean-workspace"><link rel="stylesheet" href="workflow.css"><link rel="stylesheet" href="subscriptions.css"><link rel="stylesheet" href="studio-workspace.css"><link rel="stylesheet" href="reference-palette.css"><link rel="stylesheet" href="/walnut-workspace.css?v=3"><link rel="stylesheet" href="/myspace-interface.css"><script src="/myspace-interface.js"></script><link rel="stylesheet" href="/ice-room.css?v=1"><script defer src="/ice-room.js?v=owner-links-2"></script>
+}
+<body class="walnut-ui"><header class="topbar">
+    <a class="brand" href="myhome.html" aria-label="MySpace home">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2C6.5 2 3 7 3 12c0 2.8 1.2 5.3 3.1 7 .8-3.5 3.5-6.5 7.4-7.5C10.6 13 9 15 9 17.5c0 3 2 5.3 4.8 5.5C17.5 23.1 21 18.5 21 13c0-6-4-11-9-11Z" />
+      </svg>
+      <span>MySpace</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="myhome.html">My Home</a>
+      <a href="ai.html">AI Design</a>
+      <a href="desinger.html">Designers</a>
+      <a href="myprojects.html">My Projects</a>
+      <a href="my-requests.html">My Requests</a>
+      <a class="active" href="shop.html">Reuse Furniture</a>
+      <a href="budget.html">Budget Planner</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="message-button" aria-label="Messages" title="Messages">▱</button>
+      <button class="avatar" id="avatarButton" aria-label="User profile">U</button>
+      <button class="logout" id="logoutButton">Logout</button>
+    </div>
+  </header><main class="page"><p class="eyebrow">COMMUNITY MARKETPLACE</p><h1>Request to Reuse Furniture</h1><p class="subtitle">Request an item for reuse, propose an exchange, or borrow it for a defined period.</p><div class="grid"><section class="panel"><div id="selectedItem"></div><form id="reuseRequestForm"><div class="form-grid"><div class="field"><label for="requestMode">Request type *</label><select id="requestMode" required><option value="Reuse">Reuse / take item</option><option value="Exchange">Exchange / swap</option><option value="Borrow">Borrow temporarily</option></select></div><div class="field"><label for="requestDuration">Duration (for borrow)</label><select id="requestDuration"><option>1 week</option><option>2 weeks</option><option>1 month</option><option>Flexible</option></select></div><div class="field"><label for="requestName">Your full name *</label><input id="requestName" required placeholder="Full name"></div><div class="field"><label for="requestContact">Email or phone *</label><input id="requestContact" required placeholder="Contact details"></div><div class="field"><label for="requestCity">Your city *</label><input id="requestCity" required placeholder="e.g. Amman"></div><div class="field"><label for="exchangeItem">What can you exchange?</label><input id="exchangeItem" placeholder="Item you can offer (if exchanging)"></div><div class="field full"><label for="requestMessage">Message to the owner</label><textarea id="requestMessage" placeholder="Tell the owner why you want the item, your preferred pickup time, or any questions..."></textarea></div></div><div class="button-row"><button class="button" type="submit">Submit Request</button><a class="button outline" href="shop.html">Back to Furniture</a></div><p class="feedback" id="requestFeedback" role="status"></p></form></section><aside class="panel"><img class="hero-image" id="reuseImage" src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85" alt="Furniture"><h2>How it works</h2><p class="subtitle">1. Choose reuse, exchange or borrow.</p><p class="subtitle">2. Share your contact details and request notes.</p><p class="subtitle">3. Your request is saved in this browser demo so you can track the submission locally.</p><div class="chips"><span class="chip">Community-first</span><span class="chip">Reuse more</span><span class="chip">Reduce waste</span></div></aside></div></main><script src="/workspace-storage.js"></script><script src="subscriptions-core.js"></script><script src="platform-data.js"></script><script src="auth-guard.js"></script><script src="app-links.js"></script><script src="request-reuse.js"></script><script src="navigation-cycle.js?v=owner-links-2"></script><script src="subscriptions-integration.js"></script></body>

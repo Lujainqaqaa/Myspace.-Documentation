@@ -1,0 +1,39 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+@section PageHead {
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MySpace | Choose a Room</title>
+  <link rel="stylesheet" href="ai.css">
+  <link rel="stylesheet" href="nav-shared.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:ital,wght@@0,500;0,600;0,700;1,500&family=Tajawal:wght@@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="navigation-cycle.css?v=clean-workspace"><link rel="stylesheet" href="workflow.css"><link rel="stylesheet" href="subscriptions.css"><link rel="stylesheet" href="studio-workspace.css"><link rel="stylesheet" href="reference-palette.css"><link rel="stylesheet" href="/walnut-workspace.css?v=3"><link rel="stylesheet" href="/myspace-interface.css"><script src="/myspace-interface.js"></script><link rel="stylesheet" href="/ice-room.css?v=1"><script defer src="/ice-room.js?v=owner-links-2"></script>
+}
+<body class="walnut-ui">
+  <!-- Top navigation -->
+  <header class="topbar">
+    <a class="brand" href="myhome.html" aria-label="MySpace home">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2C6.5 2 3 7 3 12c0 2.8 1.2 5.3 3.1 7 .8-3.5 3.5-6.5 7.4-7.5C10.6 13 9 15 9 17.5c0 3 2 5.3 4.8 5.5C17.5 23.1 21 18.5 21 13c0-6-4-11-9-11Z" />
+      </svg>
+      <span>MySpace</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="myhome.html">My Home</a>
+      <a class="active" href="ai.html">AI Design</a>
+      <a href="desinger.html">Designers</a>
+      <a href="myprojects.html">My Projects</a>
+      <a href="my-requests.html">My Requests</a>
+      <a href="shop.html">Reuse Furniture</a>
+      <a href="budget.html">Budget Planner</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="message-button" aria-label="Messages" title="Messages">▱</button>
+      <button class="avatar" id="avatarButton" aria-label="User profile">U</button>
+      <button class="logout" id="logoutButton">Logout</button>
+    </div>
+  </header>
+
+<main class="page"><div class="page-heading"><p class="eyebrow">YOUR HOME · ROOM SETUP</p><h1>Choose your room</h1><p class="subtitle">Start with the space you want to furnish. Add a photo, dimensions and preferences next.</p></div><section class="room-type-grid" aria-label="Room types"><a class="room-type-card" href="room-details.html?type=Living%20Room"><img class="room-type-photo" src="living-room-assembly-poster.jpg" alt="Living Room interior inspiration" loading="lazy" onerror="this.onerror=null;this.src='burgandy.jpg'"><span aria-hidden="true">🛋</span><h2>Living Room</h2><p>Choose your style, plan your budget and design this space.</p><strong>Add room →</strong></a><a class="room-type-card" href="room-details.html?type=Bedroom"><img class="room-type-photo" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Bedroom interior inspiration" loading="lazy" onerror="this.onerror=null;this.src='burgandy.jpg'"><span aria-hidden="true">☾</span><h2>Bedroom</h2><p>Choose your style, plan your budget and design this space.</p><strong>Add room →</strong></a><a class="room-type-card" href="room-details.html?type=Kitchen"><img class="room-type-photo" src="experience/assets/kitchen-amber.jpg" alt="Kitchen interior inspiration" loading="lazy" onerror="this.onerror=null;this.src='burgandy.jpg'"><span aria-hidden="true">◫</span><h2>Kitchen</h2><p>Choose your style, plan your budget and design this space.</p><strong>Add room →</strong></a><a class="room-type-card" href="room-details.html?type=Dining%20Room"><img class="room-type-photo" src="Classic Berry dining.jpg" alt="Dining Room interior inspiration" loading="lazy" onerror="this.onerror=null;this.src='burgandy.jpg'"><span aria-hidden="true">◯</span><h2>Dining Room</h2><p>Choose your style, plan your budget and design this space.</p><strong>Add room →</strong></a><a class="room-type-card" href="room-details.html?type=Kids%20Room"><img class="room-type-photo" src="experience/assets/room-kids.jpg" alt="Kids Room interior inspiration" loading="lazy" onerror="this.onerror=null;this.src='burgandy.jpg'"><span aria-hidden="true">✳</span><h2>Kids Room</h2><p>Choose your style, plan your budget and design this space.</p><strong>Add room →</strong></a><a class="room-type-card" href="room-details.html?type=Office"><img class="room-type-photo" src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Office interior inspiration" loading="lazy" onerror="this.onerror=null;this.src='burgandy.jpg'"><span aria-hidden="true">▤</span><h2>Office</h2><p>Choose your style, plan your budget and design this space.</p><strong>Add room →</strong></a></section></main>
+  <script src="/workspace-storage.js"></script><script src="subscriptions-core.js"></script><script src="platform-data.js"></script><script src="auth-guard.js"></script>
+  <script src="app-links.js"></script>
+
+<script src="navigation-cycle.js?v=owner-links-2"></script><script src="subscriptions-integration.js"></script></body>

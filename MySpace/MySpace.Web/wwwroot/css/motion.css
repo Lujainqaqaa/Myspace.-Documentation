@@ -1,0 +1,26 @@
+@media (prefers-reduced-motion:no-preference) {
+  .site-experience.studio-home .studio-hero::before {
+    animation:hero-arrive 2.4s cubic-bezier(.2,.7,.2,1) both;
+  }
+  html:root body.site-experience.studio-home .studio-hero .wrap > :is(.eyebrow,h1,.row,.ice-light-switch) {
+    animation:hero-copy-arrive .9s cubic-bezier(.2,.7,.2,1) both;
+  }
+  html:root body.site-experience.studio-home .studio-hero h1 { animation-delay:.08s; }
+  html:root body.site-experience.studio-home .studio-hero .row { animation-delay:.16s; }
+  html:root body.site-experience.studio-home .studio-hero .ice-light-switch { animation-delay:.24s; }
+  .listing-arrival {
+    animation:listing-in .55s ease-out backwards;
+    animation-delay:calc(var(--listing-order,0) * 45ms);
+  }
+  :is(.provider-card,.furniture-card,.product-cards .card) img { transition:transform .25s ease; }
+  :is(.provider-card,.furniture-card,.product-cards .card):is(:hover,:focus-within) img { transform:scale(1.035); }
+}
+@keyframes hero-arrive { from { transform:scale(1.14); } to { transform:scale(1); } }
+@keyframes hero-copy-arrive { from { opacity:0; transform:translateY(32px); } to { opacity:1; transform:translateY(0); } }
+@keyframes listing-in { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+@media (prefers-reduced-motion:reduce) {
+  html:root body :is(.studio-hero,.studio-hero .wrap,.provider-card,.furniture-card,.listing-arrival) *,
+  html:root body .studio-hero::before {
+    animation-duration:.01ms !important; animation-delay:0s !important; transition-duration:.01ms !important;
+  }
+}

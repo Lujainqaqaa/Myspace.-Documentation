@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "MySpace.sln",
+    "projects": [
+      "MySpace.Web\\MySpace.Web.csproj"
+    ]
+  }
+}

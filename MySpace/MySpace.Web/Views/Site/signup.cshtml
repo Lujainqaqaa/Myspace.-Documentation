@@ -1,0 +1,83 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+@section PageHead {
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | MySpace</title>
+  <link rel="stylesheet" href="signup.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:ital,wght@@0,500;0,600;0,700;1,500&family=Tajawal:wght@@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="navigation-cycle.css?v=clean-workspace"><link rel="stylesheet" href="workflow.css"><link rel="stylesheet" href="subscriptions.css"><link rel="stylesheet" href="studio-workspace.css"><link rel="stylesheet" href="reference-palette.css"><link rel="stylesheet" href="/walnut-workspace.css?v=3"><link rel="stylesheet" href="/myspace-interface.css"><script src="/myspace-interface.js"></script><link rel="stylesheet" href="/ice-room.css?v=1"><script defer src="/ice-room.js?v=owner-links-2"></script>
+}
+<body class="walnut-ui walnut-auth walnut-signup">
+  <main class="auth-page">
+    <!-- Left panel: room image and promotional text -->
+    <section class="visual-panel" aria-label="MySpace interior design">
+      <div class="photo-overlay"></div>
+      <div class="visual-copy">
+        <h2>Your Dream Home Begins Here</h2>
+      </div>
+    </section>
+
+    <!-- Right panel: account creation form -->
+    <section class="form-panel">
+      <div class="form-content">
+        <a class="back-link" href="index.html" aria-label="Back to Home">←</a>
+        <header class="form-heading">
+          <h1>Create Your Account</h1>
+          <p>Join MySpace and start your interior journey.</p>
+        </header>
+        <form id="signupForm" novalidate>
+          <div class="field">
+            <label for="fullName">Full Name</label>
+            <input id="fullName" name="fullName" type="text" placeholder="Sara Al-Ahmadi" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="sara@@example.com" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="+962 7X XXX XXXX" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="location">Location</label>
+            <input id="location" name="location" type="text" placeholder="Amman, Jordan" autocomplete="address-level2" required>
+          </div>
+          <div class="field">
+            <label for="accountType">Account Type</label>
+            <select id="accountType" name="accountType" required>
+              <option value="Homeowner">Homeowner</option>
+              <option value="Interior Designer">Interior Designer</option>
+              <option value="Service Provider">Service Provider</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input id="password" name="password" type="password" placeholder="••••••••" autocomplete="new-password" minlength="8" required>
+              <button class="toggle-password" type="button" data-target="password" aria-label="Show password">Show</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="confirmPassword">Confirm Password</label>
+            <div class="password-wrap">
+              <input id="confirmPassword" name="confirmPassword" type="password" placeholder="••••••••" autocomplete="new-password" minlength="8" required>
+              <button class="toggle-password" type="button" data-target="confirmPassword" aria-label="Show confirm password">Show</button>
+            </div>
+          </div>
+
+          <label class="terms-row"><input id="acceptTerms" type="checkbox" required> I agree to the Terms &amp; Conditions</label>
+          <button class="submit-button" type="submit">Create Account</button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="/workspace-storage.js"></script><script src="subscriptions-core.js"></script><script src="platform-data.js"></script><script src="app-links.js"></script>
+  <script src="signup.js"></script>
+   
+
+
+  
+<script src="navigation-cycle.js?v=owner-links-2"></script><script src="subscriptions-integration.js"></script><script src="entry-options.js"></script></body>

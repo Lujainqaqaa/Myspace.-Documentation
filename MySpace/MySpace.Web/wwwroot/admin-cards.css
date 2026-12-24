@@ -1,0 +1,626 @@
+/* Profile review summary on administration pages. */
+html:root body.walnut-ui.msm .sidebar .msm-review-card {
+  display: grid;
+  gap: .55rem;
+  padding: .8rem .9rem;
+  border: 1px solid #636363;
+  border-radius: 10px;
+  background: #ebebeb;
+  color: #282828;
+  text-decoration: none;
+}
+html:root body.walnut-ui.msm .sidebar .msm-review-card:hover {
+  background: #f4f4f4;
+  border-color: #a0a0a0;
+}
+html:root body.walnut-ui.msm .sidebar .msm-review-card:focus-visible {
+  outline: 2px solid #d1d1d1;
+  outline-offset: 3px;
+}
+html:root body.walnut-ui.msm .sidebar .msm-review-card span {
+  display: inline;
+  margin: 0;
+  color: inherit;
+  font-size: .8rem;
+}
+html:root body.walnut-ui.msm .sidebar .msm-review-card :is(.msm-review-heading,.msm-review-count,.msm-review-footer) {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+}
+html:root body.walnut-ui.msm .sidebar .msm-review-heading { font-weight: 700; }
+html:root body.walnut-ui.msm .sidebar .msm-review-heading svg { width: 1rem; height: 1rem; flex: none; }
+html:root body.walnut-ui.msm .sidebar .msm-review-count { align-items: baseline; }
+html:root body.walnut-ui.msm .sidebar .msm-review-count strong { font-size: 1.65rem; line-height: 1; font-variant-numeric: tabular-nums; }
+html:root body.walnut-ui.msm .sidebar .msm-review-card.has-pending .msm-review-count strong { color: #515151; }
+html:root body.walnut-ui.msm .sidebar .msm-review-footer {
+  justify-content: space-between;
+  padding-top: .45rem;
+  border-top: 1px solid #c3c3c3;
+  color: #484848;
+}
+html:root body.walnut-ui.msm .sidebar .msm-review-footer svg { display: block; width: .85rem; height: .85rem; }
+
+html:root body.walnut-ui.msm .sidebar .msm-review-card,
+html:root body.walnut-ui.msm .sidebar .admin-account-card {
+  background: #1e1e1e !important;
+  border: 1px solid #6c6c6c !important;
+  border-radius: 10px;
+  color: #f2f2f2 !important;
+}
+html:root body.walnut-ui.msm .sidebar .msm-review-card:hover { background: #282828 !important; border-color: #b4b4b4 !important; }
+html:root body.walnut-ui.msm .sidebar .msm-review-heading svg {
+  box-sizing: content-box;
+  padding: .3rem;
+  border-radius: 6px;
+  background: #5e5e5e;
+  color: #f2f2f2;
+}
+html:root body.walnut-ui.msm .sidebar .msm-review-count { align-items: center; }
+html:root body.walnut-ui.msm .sidebar .msm-review-count svg { width: 1rem; height: 1rem; color: #c0c0c0; flex: none; }
+html:root body.walnut-ui.msm .sidebar .msm-review-card.has-pending .msm-review-count strong { color: #cfcfcf; font-size: 1.05rem; }
+html:root body.walnut-ui.msm .sidebar .msm-review-footer { color: #d7d7d7; border-color: #4c4c4c; }
+html:root body.walnut-ui.msm .sidebar .msm-review-footer svg { color: #c0c0c0; }
+
+html:root body.walnut-ui.msm .sidebar .admin-account-card { flex-wrap: wrap; gap: .45rem; padding: .55rem; }
+html:root body.walnut-ui.msm .sidebar .admin-account-identity {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  flex: 1 1 5rem;
+  gap: .4rem;
+}
+html:root body.walnut-ui.msm .sidebar .admin-account-initial {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 50%;
+  background: #5e5e5e;
+  color: #f2f2f2;
+  text-transform: uppercase;
+}
+html:root body.walnut-ui.msm .sidebar .admin-account-label { display: grid; min-width: 0; overflow-wrap: anywhere; }
+html:root body.walnut-ui.msm .sidebar .admin-account-label small { color: #cfcfcf; }
+html:root body.walnut-ui.msm .sidebar #adminSignOut {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  padding: .4rem .45rem;
+  border: 1px solid #9b9b9b;
+  border-radius: 6px !important;
+  background: transparent !important;
+  color: #f2f2f2 !important;
+  box-shadow: none;
+  white-space: nowrap;
+}
+html:root body.walnut-ui.msm .sidebar #adminSignOut:hover { background: #444444 !important; }
+html:root body.walnut-ui.msm .sidebar #adminSignOut svg { width: .9rem; height: .9rem; flex: none; }
+
+/* Keep the card compact even if a broader sidebar SVG rule is loaded later. */
+html:root body.walnut-ui.msm .sidebar .msm-review-card svg,
+html:root body.walnut-ui.msm .sidebar .admin-account-card svg {
+  inline-size: 16px !important;
+  block-size: 16px !important;
+  max-inline-size: 16px;
+  flex: none;
+}
+
+/* Keep the approval label and its numbers together. */
+html:root body.walnut-ui.msm .distribution-chart .donut-legend > div {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+html:root body.walnut-ui.msm .distribution-chart .donut-legend span {
+  flex: 0 1 auto;
+}
+html:root body.walnut-ui.msm .distribution-chart .legend-values {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .35rem;
+  text-transform: none;
+}
+html:root body.walnut-ui.msm .distribution-chart :is(.insight-donut strong,.donut-legend strong) { color: #464646; }
+
+/* The search stays centered between navigation and account actions. */
+html:root body.walnut-ui.msm .admin-toolbar-centered {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(8.5rem, 22rem) minmax(0, 1fr);
+  align-items: center;
+  gap: .65rem;
+  height: auto;
+  min-height: 3.4rem;
+}
+
+.admin-toolbar-centered :is(.admin-toolbar-leading,.admin-toolbar-actions) {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  min-width: 0;
+}
+
+.admin-toolbar-centered .admin-toolbar-actions { justify-content: flex-end; flex-wrap: wrap; }
+.admin-toolbar-centered .admin-toolbar-leading .utility-location { min-width: 0; margin: 0; }
+.admin-toolbar-centered .utility-location > span { overflow: hidden; text-overflow: ellipsis; }
+.admin-toolbar-centered .utility-location svg { flex: none; }
+.admin-toolbar-centered .admin-toolbar-leading details { flex: none; }
+html:root body.walnut-ui.msm .admin-toolbar-centered .msm-search { margin: 0; width: 100%; max-width: none; }
+.admin-toolbar-centered .admin-toolbar-actions .primary-btn { min-height: 2.2rem; padding: .4rem .8rem; font-size: .83rem; }
+
+@media (max-width: 1220px) {
+  html:root body.walnut-ui.msm .admin-toolbar-centered { grid-template-columns: minmax(0, 1fr) minmax(7rem, 15rem) minmax(0, 1fr); }
+}
+
+@media (max-width: 850px) {
+  html:root body.walnut-ui.msm .admin-toolbar-centered { grid-template-columns: minmax(0, 1fr) auto; }
+  html:root body.walnut-ui.msm .admin-toolbar-centered .msm-search { grid-column: 1 / -1; grid-row: 2; order: 0; width: min(100%, 24rem); justify-self: center; }
+  .admin-toolbar-centered .admin-toolbar-actions { grid-column: 2; grid-row: 1; }
+}
+
+@media (max-width: 540px) {
+  html:root body.walnut-ui.msm .admin-toolbar-centered { grid-template-columns: minmax(0, 1fr); }
+  html:root body.walnut-ui.msm .admin-toolbar-centered .msm-search { grid-row: 3; }
+  .admin-toolbar-centered .admin-toolbar-actions { grid-column: 1; grid-row: 2; justify-content: flex-start; }
+}
+
+html:root body.walnut-ui.msm .insight-charts > .project-status-chart {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  justify-self: end;
+  width: min(100%, 24rem);
+  padding: .9rem 1rem;
+}
+html:root body.walnut-ui.msm .project-status-chart .distribution-body {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .85rem;
+  min-height: 0;
+  padding: .65rem 0;
+}
+html:root body.walnut-ui.msm .project-status-chart .donut-legend { flex: 1 1 9rem; min-width: 0; width: auto; }
+html:root body.walnut-ui.msm .project-status-chart footer { margin-block-start: .2rem; padding-block-start: .5rem; }
+@media (min-width: 851px) {
+  html:root body.walnut-ui.msm-dash .insight-charts { grid-template-columns: minmax(0, 1fr) minmax(14rem, 24rem); align-items: start; }
+  html:root body.walnut-ui.msm-dash .insight-charts > .project-status-chart { grid-column: 2; grid-row: 1; }
+  html:root body.walnut-ui.msm-dash .insight-charts > .walnut-recent-activity { grid-column: 1; grid-row: 1; }
+}
+@media (max-width: 850px) {
+  html:root body.walnut-ui.msm .insight-charts > .project-status-chart { width: 100%; }
+}
+
+html:root body.walnut-ui.msm-dash .insight-charts :is(.dashboard-content-stack,.dashboard-side-stack) {
+  display: grid;
+  align-content: start;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .8rem;
+  min-width: 0;
+}
+html:root body.walnut-ui.msm-dash .dashboard-side-stack > .project-status-chart {
+  width: 100%;
+  margin: 0;
+  padding: .9rem 1rem;
+}
+html:root body.walnut-ui.msm-dash .dashboard-content-stack > .walnut-recent-activity { margin: 0; }
+html:root body.walnut-ui.msm-dash .dashboard-side-stack .dashboard-side-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .8rem;
+  margin: 0;
+}
+html:root body.walnut-ui.msm-dash .dashboard-side-actions > .panel {
+  min-height: 0;
+  margin: 0;
+  padding: .9rem 1rem;
+}
+html:root body.walnut-ui.msm-dash .dashboard-side-actions .quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: .7rem 0 0;
+}
+html:root body.walnut-ui.msm-dash .dashboard-side-stack .dashboard-side-actions .quick-actions > a {
+  display: inline-flex;
+  flex: 0 0 auto !important;
+  align-items: center;
+  justify-content: center;
+  width: fit-content !important;
+  min-width: 0 !important;
+  min-height: 1.6rem !important;
+  padding: .18rem .45rem !important;
+  text-align: center;
+  font-size: .73rem;
+  line-height: 1.25;
+  border-radius: 6px !important;
+}
+
+/* Leave enough space inside every admin status ring for its full caption. */
+html:root body.walnut-ui.msm .distribution-chart .insight-donut {
+  width: 7.25rem;
+  height: 7.25rem;
+  flex: none;
+}
+html:root body.walnut-ui.msm .distribution-chart .insight-donut > div {
+  box-sizing: border-box;
+  width: 5.7rem;
+  height: 5.7rem;
+  padding: .15rem;
+}
+html:root body.walnut-ui.msm .distribution-chart .insight-donut small {
+  font-size: .72rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* Position charts within their own stack, independently of the outer grid. */
+html:root body.walnut-ui.msm-dash .insight-charts .dashboard-content-stack > .volume-chart,
+html:root body.walnut-ui.msm-dash .insight-charts .dashboard-side-stack > .project-status-chart {
+  grid-area: 1 / 1;
+  margin: 0;
+  align-self: start;
+}
+html:root body.walnut-ui.msm-dash .insight-charts .dashboard-content-stack > .walnut-recent-activity,
+html:root body.walnut-ui.msm-dash .insight-charts .dashboard-side-stack > .dashboard-side-actions {
+  grid-area: 2 / 1;
+}
+
+/* Fit summary cards to the ring and its labels. */
+html:root body.walnut-ui.msm .insight-charts > .compact-status-chart {
+  justify-self: start;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+html:root body.walnut-ui.msm .compact-status-chart .distribution-body {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: .9rem;
+}
+html:root body.walnut-ui.msm .compact-status-chart .donut-legend {
+  width: auto;
+  max-width: 100%;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+html:root body.walnut-ui.msm:not(.msm-dash) .insight-charts > .project-status-chart {
+  justify-self: start;
+}
+
+/* Match the dashboard queue to the ivory panels and bronze controls. */
+html:root body.walnut-ui.msm .ms-insights > .msm-dashboard-review {
+  display: grid;
+  justify-items: start;
+  gap: .5rem;
+  padding: 1rem;
+  background: var(--paper) !important;
+  border: 1px solid var(--line-warm) !important;
+  color: var(--ink) !important;
+}
+html:root body.walnut-ui.msm .msm-dashboard-review .msm-review-intro {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+html:root body.walnut-ui.msm .msm-dashboard-review .msm-review-symbol {
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 6px;
+  background: #e2e2e2;
+  color: var(--bronze-deep);
+}
+html:root body.walnut-ui.msm .msm-dashboard-review h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1rem;
+}
+html:root body.walnut-ui.msm .msm-dashboard-review .msm-review-tally {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .45rem;
+  margin-top: .15rem;
+}
+html:root body.walnut-ui.msm .msm-dashboard-review .msm-review-tally strong {
+  color: var(--bronze-deep) !important;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+html:root body.walnut-ui.msm .msm-dashboard-review .msm-review-total { margin: 0; font-size: .82rem; }
+html:root body.walnut-ui.msm .msm-dashboard-review > a {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  margin: .3rem 0 0;
+  padding: .45rem .65rem;
+  border: 1px solid var(--bronze);
+  background: #eaeaea;
+  color: var(--bronze-deep) !important;
+  border-radius: 7px;
+}
+html:root body.walnut-ui.msm .msm-dashboard-review > a:hover { background: #d7d7d7; }
+
+/* Anchor Settings to the same left rail, including smaller desktop windows. */
+@media (min-width: 701px) {
+  html:root body.walnut-ui.msm.studio-admin-settings .admin-shell {
+    display: grid;
+    grid-template-columns: clamp(10rem, 19vw, 15.25rem) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    direction: ltr;
+  }
+
+  html:root body.walnut-ui.msm.studio-admin-settings .admin-shell > .sidebar {
+    grid-area: 1 / 1 / 3 / 2;
+    position: sticky;
+    top: 14px;
+    height: calc(100dvh - 28px);
+  }
+
+  html:root body.walnut-ui.msm.studio-admin-settings .admin-shell > .admin-utility { grid-area: 1 / 2 / 2 / 3; }
+  html:root body.walnut-ui.msm.studio-admin-settings .admin-shell > .main { grid-area: 2 / 2 / 3 / 3; min-width: 0; }
+  html:root body.walnut-ui.msm.studio-admin-settings .side-nav { flex-direction: column; overflow: auto; }
+  html:root body.walnut-ui.msm.studio-admin-settings .side-nav a { white-space: normal; }
+}
+@media (min-width: 701px) and (max-width: 1100px) {
+  html:root body.walnut-ui.msm.studio-admin-settings .settings-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+
+.profile-review-guide {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%, 21rem),1fr));
+  gap: .8rem;
+  margin-top: 1rem;
+  max-width: 72rem;
+}
+html:root body.walnut-ui.msm .profile-review-guide > :is(section,aside) {
+  min-width: 0;
+  padding: .85rem 1rem;
+  border: 1px solid var(--line-warm);
+  border-radius: 9px;
+  background: var(--paper);
+}
+html:root body.walnut-ui.msm .profile-review-guide h3 {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  margin: 0 0 .5rem;
+  font: 700 .95rem/1.35 "DM Sans",system-ui,sans-serif;
+}
+.profile-review-unstarted h3 span {
+  padding: .08rem .35rem;
+  border-radius: 5px;
+  background: #e2e2e2;
+  color: #464646;
+}
+.profile-review-unstarted ul, .profile-visibility-options { margin: 0; padding: 0; list-style: none; }
+.profile-review-unstarted li {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center;
+  gap: .55rem;
+  padding: .5rem 0;
+  border-top: 1px solid var(--line-warm);
+  overflow-wrap: anywhere;
+}
+.profile-review-initial {
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  background: #e2e2e2;
+  color: #464646;
+  text-transform: uppercase;
+}
+.profile-review-unstarted li div > span, .profile-review-unstarted li small {
+  display: block;
+  color: var(--copy);
+  font-size: .8rem;
+}
+.profile-visibility-option { padding: .45rem 0; border-top: 1px solid var(--line-warm); }
+.profile-visibility-option dt { font-weight: 700; }
+.profile-visibility-option dt::before {
+  content: "";
+  display: inline-block;
+  width: .45rem;
+  height: .45rem;
+  margin-inline-end: .4rem;
+  border-radius: 50%;
+  background: #686868;
+  vertical-align: middle;
+}
+.profile-visibility-option + .profile-visibility-option dt::before { background: #767676; }
+.profile-visibility-option dd { margin: .2rem 0 0 .85rem; color: var(--copy); font-size: .83rem; line-height: 1.4; }
+@media (max-width: 460px) {
+  .profile-review-unstarted li { grid-template-columns: auto minmax(0,1fr); }
+  .profile-review-unstarted li small { grid-column: 2; }
+}
+.profile-review-feedback:empty { margin: 0; }
+html:root body.walnut-ui.msm .profile-review-feedback:not(:empty) { margin: .8rem 0 0; }
+
+html:root body.walnut-ui.msm .table-head:has(> :is(#recordSearch,#professionalSearch)) {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  gap: .65rem;
+}
+html:root body.walnut-ui.msm .table-head:has(> :is(#recordSearch,#professionalSearch)) > div { grid-column: 1 / -1; margin: 0; }
+html:root body.walnut-ui.msm .table-head > :is(#recordSearch,#professionalSearch) {
+  grid-column: 1;
+  justify-self: start;
+  width: min(100%, 19rem);
+  min-width: 0;
+  margin: 0;
+}
+html:root body.walnut-ui.msm .table-head:has(> :is(#recordSearch,#professionalSearch)) > #createRecord { grid-column: 2; justify-self: end; }
+@media (max-width: 500px) {
+  html:root body.walnut-ui.msm .table-head:has(> :is(#recordSearch,#professionalSearch)) { grid-template-columns: minmax(0,1fr); }
+  html:root body.walnut-ui.msm .table-head:has(> :is(#recordSearch,#professionalSearch)) > #createRecord { grid-column: 1; justify-self: start; }
+}
+
+/* Use one warm table palette and distinguish states by the status dot. */
+html:root body.walnut-ui.msm:not(.msm-pro) {
+  --records-row: #f8f8f8;
+  --records-alt: #f8f8f8;
+  --records-hover: #f0f0f0;
+  --records-header: #ececec;
+  --records-line: #d3d3d3;
+  --records-ink: #282828;
+  --records-head-ink: #393939;
+}
+html:root body.walnut-ui.msm:not(.msm-pro) .msm-chip {
+  --status-dot: #6c6c6c;
+  background: #e8e8e8;
+  color: #393939;
+  border: 1px solid #d6d6d6;
+}
+html:root body.walnut-ui.msm:not(.msm-pro) .msm-chip::before {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  background: var(--status-dot);
+}
+html:root body.walnut-ui.msm:not(.msm-pro) .msm-chip.is-good { --status-dot: #686868; }
+html:root body.walnut-ui.msm:not(.msm-pro) .msm-chip.is-wait { --status-dot: #767676; }
+html:root body.walnut-ui.msm:not(.msm-pro) .msm-chip.is-bad { --status-dot: #646464; }
+html:root body.walnut-ui.msm:not(.msm-pro) .msm-chip.is-progress { --status-dot: #676767; }
+html:root body.walnut-ui.msm .billing-panel #billingExport { margin-block-start: 1rem; }
+
+
+html:root body.walnut-ui.msm:not(.msm-pro) :is(.table-wrap,.billing-table-wrap) thead th {
+  background: var(--records-header) !important;
+  border-color: var(--records-line);
+}
+html:root body.walnut-ui.msm:not(.msm-pro) :is(.table-wrap,.billing-table-wrap) tbody td {
+  background: transparent !important;
+}
+html:root body.walnut-ui.msm:not(.msm-pro) :is(.table-wrap,.billing-table-wrap) tbody tr {
+  background: var(--records-row) !important;
+}
+html:root body.walnut-ui.msm:not(.msm-pro) :is(.table-wrap,.billing-table-wrap) tbody tr:is(:hover,:focus-within) {
+  background: var(--records-hover) !important;
+}
+html:root body.walnut-ui.msm:not(.msm-pro) :is(.table-wrap,.billing-table-wrap) tbody .row-actions {
+  background: #ededed !important;
+  color: #3d3d3d !important;
+  border: 1px solid var(--records-line);
+  box-shadow: none;
+}
+
+/* Keep the record search beside its heading when both fit. */
+html:root body.walnut-ui.msm .table-head:has(> #recordSearch) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: .65rem 1rem;
+}
+html:root body.walnut-ui.msm .table-head > #recordSearch {
+  flex: 0 1 19rem;
+  width: min(100%, 19rem);
+}
+html:root body.walnut-ui.msm .table-head:has(> #recordSearch) > #createRecord {
+  margin-inline-start: auto;
+}
+
+html:root body.walnut-ui.msm .admin-empty-state {
+  display: flex;
+  align-items: flex-start;
+  gap: .7rem;
+  width: fit-content;
+  max-width: 100%;
+  margin-block: .85rem .1rem;
+  padding: .75rem .9rem;
+  border: 1px solid var(--line-warm);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.admin-empty-state::before {
+  content: "";
+  width: 1.8rem;
+  height: 1.8rem;
+  flex: none;
+  border-radius: 6px;
+  background: #e2e2e2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235e5e5e' stroke-width='1.7'%3E%3Cpath d='M3 13l3-7h12l3 7v6H3zM3 13h5l2 3h4l2-3h5'/%3E%3C/svg%3E") center no-repeat;
+}
+html:root body.walnut-ui.msm .admin-empty-state strong { font-size: .9rem; }
+html:root body.walnut-ui.msm .admin-empty-state p { margin: .18rem 0 0; padding: 0; border: 0; color: var(--copy); font-size: .85rem; line-height: 1.4; }
+
+html:root body.walnut-ui.msm:not(.msm-pro) .table-wrap button[data-open] {
+  display: inline-grid;
+  place-items: center;
+  width: 2.35rem;
+  min-height: 2.35rem;
+  padding: 0;
+  border-radius: 8px !important;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none;
+}
+
+html:root body.walnut-ui.msm:not(.msm-pro) .msm-chip.is-active-plain {
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+html:root body.walnut-ui.msm:not(.msm-pro) .billing-admin-stats > article {
+  background: var(--paper) !important;
+  border: 1px solid var(--line-warm) !important;
+  border-radius: 12px;
+  box-shadow: none;
+  color: var(--ink) !important;
+}
+html:root body.walnut-ui.msm:not(.msm-pro) .billing-admin-stats > article > span {
+  color: #3b3b3b !important;
+  font-weight: 600;
+}
+html:root body.walnut-ui.msm:not(.msm-pro) .billing-admin-stats > article > strong {
+  color: #464646 !important;
+}
+
+html:root body.walnut-ui.msm .billing-admin-head:has(> #subscriptionSearch) {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(12rem, 20rem) minmax(0,1fr);
+  align-items: center;
+  gap: .75rem;
+}
+html:root body.walnut-ui.msm .billing-admin-head > #subscriptionSearch {
+  grid-column: 2;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+@media (max-width: 1000px) {
+  html:root body.walnut-ui.msm .billing-admin-head:has(> #subscriptionSearch) { grid-template-columns: minmax(0,1fr); }
+  html:root body.walnut-ui.msm .billing-admin-head > #subscriptionSearch { grid-column: 1; justify-self: center; width: min(100%,20rem); }
+}
+
+html:root body.walnut-ui.msm .billing-admin-head p {
+  margin: .15rem 0 0;
+  color: var(--copy);
+  font-size: .86rem;
+  line-height: 1.45;
+}
+
+html:root body.walnut-ui.msm .distribution-chart .distribution-body:has(.chart-empty-caption) {
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  justify-items: start;
+  align-items: start;
+  gap: .55rem;
+  min-height: 0;
+}
+html:root body.walnut-ui.msm .distribution-chart .donut-legend .chart-empty-caption {
+  margin: 0;
+  text-align: left;
+  line-height: 1.45;
+}

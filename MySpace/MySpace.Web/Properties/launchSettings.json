@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "MySpace": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "demo.html",
+      "applicationUrl": "http://127.0.0.1:8875",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

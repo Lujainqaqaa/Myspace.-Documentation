@@ -1,0 +1,22 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+@section PageHead {
+<meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Stripe Sandbox | MySpace</title>
+ <link rel="stylesheet" href="theme.css">
+ <link rel="stylesheet" href="subscriptions.css">
+ <link rel="stylesheet" href="reference-palette.css">
+ <script src="/workspace-storage.js"></script><script src="stripe-sandbox.js" defer></script>
+<link rel="stylesheet" href="/myspace-interface.css"><script src="/myspace-interface.js"></script><link rel="stylesheet" href="/ice-room.css?v=1"><script defer src="/ice-room.js?v=owner-links-2"></script>
+}
+<body>
+ <main class="billing-page">
+  <header class="billing-heading"><p class="billing-kicker">MYSPACE PAYMENT TEST</p><h1>Stripe Checkout sandbox</h1></header>
+  <section class="billing-panel">
+   <p>Try a one-time payment of <strong>USD 10.00 in test mode</strong>. This test does not activate or renew a membership.</p>
+   <button type="button" class="billing-button" id="stripeStart" disabled>Open Stripe test checkout</button>
+   <p id="stripeStatus" role="status" aria-live="polite">Checking sandbox configuration…</p>
+   <a class="billing-back" href="subscriptions.html">Back to membership plans</a>
+  </section>
+ </main>
+</body>

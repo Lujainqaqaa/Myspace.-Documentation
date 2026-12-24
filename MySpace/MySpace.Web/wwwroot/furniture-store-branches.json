@@ -1,0 +1,32 @@
+[
+  {
+    "store": "Abdeen Home Center",
+    "location": "Irbid",
+    "url": "https://abdeenhomecenter.com/en/pages/landing-page",
+    "mapUrl": "https://www.google.com/maps?cid=6816320148190445904"
+  },
+  {
+    "store": "Abdeen Home Center",
+    "location": "Salt",
+    "url": "https://abdeenhomecenter.com/en/pages/landing-page",
+    "mapUrl": "https://www.google.com/maps?cid=18119812198814789438"
+  },
+  {
+    "store": "City Center Furniture",
+    "location": "Irbid",
+    "url": "https://www.furniturestoresfinder.com/JO/Unknown/272503022780448/City-Center-Furniture---%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%84%D9%84%D9%85%D9%81%D8%B1%D9%88%D8%B4%D8%A7%D8%AA",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=City%20Center%20Furniture%20Al%20Hashimi%20Street%20Irbid%20Jordan"
+  },
+  {
+    "store": "City Center Furniture",
+    "location": "Zarqa",
+    "url": "https://www.furniturestoresfinder.com/JO/Unknown/272503022780448/City-Center-Furniture---%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%84%D9%84%D9%85%D9%81%D8%B1%D9%88%D8%B4%D8%A7%D8%AA",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=City%20Center%20Furniture%20Zarqa%20Autostrade%20Jordan"
+  },
+  {
+    "store": "City Center Furniture",
+    "location": "Aqaba",
+    "url": "https://jomaps.com/qasabat-aqaba/furniture-home-decor/mdyna-llmfrwshat-city-center",
+    "mapUrl": "https://maps.google.com/?cid=3444515480800202599"
+  }
+]

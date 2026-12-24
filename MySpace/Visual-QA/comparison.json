@@ -1,0 +1,477 @@
+[
+  {
+    "viewport": "desktop",
+    "name": "home",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "login",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "signup",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "stripe-sandbox",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "demo",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "subscriptions",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "subscription-terms",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-login",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "myhome",
+    "equal": false
+  },
+  {
+    "viewport": "desktop",
+    "name": "room",
+    "equal": false
+  },
+  {
+    "viewport": "desktop",
+    "name": "ai",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "desinger",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "find-furniture",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "myprojects",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "budget",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "chat",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "shop",
+    "equal": false
+  },
+  {
+    "viewport": "desktop",
+    "name": "post-furniture",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "setting",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "my-requests",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "provider-tools",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "request-reuse",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "subscription-account",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "room-details",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "profile",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "service-options",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "service-request",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "service-details",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "project-detail",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "designer-dashboard",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "professional-profile",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "provider-dashboard",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-bookings",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-complaints",
+    "equal": false
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-content",
+    "equal": false
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-dashboard",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-designers",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-notifications",
+    "equal": false
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-projects",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-providers",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-reports",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-reuse",
+    "equal": false
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-reviews",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-settings",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-subscriptions",
+    "equal": true
+  },
+  {
+    "viewport": "desktop",
+    "name": "admin-users",
+    "equal": false
+  },
+  {
+    "viewport": "desktop",
+    "name": "subscription-checkout",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "home",
+    "equal": false
+  },
+  {
+    "viewport": "mobile",
+    "name": "home-menu",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "login",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "signup",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "stripe-sandbox",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "demo",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "subscriptions",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "subscription-terms",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-login",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "myhome",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "room",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "ai",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "desinger",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "find-furniture",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "myprojects",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "budget",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "chat",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "shop",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "post-furniture",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "setting",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "my-requests",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "provider-tools",
+    "equal": false
+  },
+  {
+    "viewport": "mobile",
+    "name": "request-reuse",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "subscription-account",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "room-details",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "profile",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "service-options",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "service-request",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "service-details",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "project-detail",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "designer-dashboard",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "professional-profile",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "provider-dashboard",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-bookings",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-complaints",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-content",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-dashboard",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-designers",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-notifications",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-projects",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-providers",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-reports",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-reuse",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-reviews",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-settings",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-subscriptions",
+    "equal": false
+  },
+  {
+    "viewport": "mobile",
+    "name": "admin-users",
+    "equal": true
+  },
+  {
+    "viewport": "mobile",
+    "name": "subscription-checkout",
+    "equal": true
+  }
+]

@@ -1,0 +1,9 @@
+.feature-page .feature-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:1rem; margin:1rem 0; }
+.feature-page .feature-grid .ms-card { display:flex; flex-direction:column; align-items:flex-start; }
+.feature-page .feature-grid .ms-btn { margin-top:auto; }
+.feature-page #featureBack { margin-top:1rem; }
+.feature-page .feature-actions { display:flex; flex-wrap:wrap; gap:.65rem; margin:1rem 0; }
+.feature-page h2 { margin:1rem 0 .5rem; }
+.feature-page img { width:100%; height:10rem; object-fit:contain; border-radius:.75rem; background:#f0f0f0; }
+.feature-page [hidden] { display:none; }
+.ai-piece-list { display:flex; flex-wrap:wrap; gap:.65rem; margin:1rem 0; }

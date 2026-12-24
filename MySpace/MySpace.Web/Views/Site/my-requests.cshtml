@@ -1,0 +1,66 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+@section PageHead {
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MySpace | My Requests</title>
+  <link rel="stylesheet" href="nav-shared.css">
+  <link rel="stylesheet" href="my-requests.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:ital,wght@@0,500;0,600;0,700;1,500&family=Tajawal:wght@@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="navigation-cycle.css?v=clean-workspace"><link rel="stylesheet" href="workflow.css"><link rel="stylesheet" href="subscriptions.css"><link rel="stylesheet" href="provider-tools.css"><link rel="stylesheet" href="studio-workspace.css"><link rel="stylesheet" href="reference-palette.css"><link rel="stylesheet" href="/walnut-workspace.css?v=3"><link rel="stylesheet" href="/myspace-interface.css"><script src="/myspace-interface.js"></script><link rel="stylesheet" href="/ice-room.css?v=1"><script defer src="/ice-room.js?v=owner-links-2"></script>
+}
+<body class="walnut-ui">
+  <header class="topbar">
+    <a class="brand" href="myhome.html" aria-label="MySpace home">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2C6.5 2 3 7 3 12c0 2.8 1.2 5.3 3.1 7 .8-3.5 3.5-6.5 7.4-7.5C10.6 13 9 15 9 17.5c0 3 2 5.3 4.8 5.5C17.5 23.1 21 18.5 21 13c0-6-4-11-9-11Z" />
+      </svg>
+      <span>MySpace</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="myhome.html">My Home</a>
+      <a href="ai.html">AI Design</a>
+      <a href="desinger.html">Designers</a>
+      <a href="myprojects.html">My Projects</a>
+      <a class="active" href="my-requests.html">My Requests</a>
+      <a href="shop.html">Reuse Furniture</a>
+      <a href="budget.html">Budget Planner</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="message-button" aria-label="Messages" title="Messages">▱</button>
+      <button class="avatar" id="avatarButton" aria-label="User profile">U</button>
+      <button class="logout" id="logoutButton">Logout</button>
+    </div>
+  </header>
+
+  <main class="rq-page">
+    <section class="rq-heading">
+      
+      <h1>My Requests</h1>
+      
+    </section>
+
+    <section class="rq-stats" aria-label="Request summary">
+      <article class="rq-stat"><span>Total</span><b id="statTotal">0</b></article>
+      <article class="rq-stat"><span>Pending</span><b id="statPending">0</b></article>
+      <article class="rq-stat"><span>Accepted</span><b id="statAccepted">0</b></article>
+      <article class="rq-stat"><span>Rejected</span><b id="statRejected">0</b></article>
+    </section>
+
+    <div class="rq-toolbar">
+      <div class="rq-filters" role="tablist" aria-label="Filter requests">
+        <button type="button" class="rq-filter active" data-filter="All">All</button>
+        <button type="button" class="rq-filter" data-filter="Pending">Pending</button>
+        <button type="button" class="rq-filter" data-filter="Accepted">Accepted</button>
+        <button type="button" class="rq-filter" data-filter="Rejected">Rejected</button><button class="rq-filter" type="button" data-filter="Cancelled">Cancelled</button>
+      </div>
+      <a class="rq-btn" href="desinger.html">+ New Request</a>
+    </div>
+
+    <div id="rqFlash" class="rq-flash" hidden></div>
+    <section id="rqList" class="rq-list" aria-label="Your service requests"></section>
+  </main>
+
+  <script src="/workspace-storage.js"></script><script src="subscriptions-core.js"></script><script src="platform-data.js"></script>
+  <script src="auth-guard.js"></script>
+  <script src="app-links.js"></script>
+  <script src="my-requests.js?v=request-card-1"></script>
+<script src="navigation-cycle.js?v=owner-links-2"></script><script src="subscriptions-integration.js"></script></body>

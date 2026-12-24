@@ -1,0 +1,18 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+@section PageHead {
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MySpace demo workspace</title>
+<link rel="stylesheet" href="reference-palette.css"><link rel="stylesheet" href="/myspace-interface.css"><script src="/myspace-interface.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 "Segoe UI",sans-serif}main{width:min(1050px,calc(100% - 32px));margin:40px auto}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(35px,6vw,58px);margin:8px 0}.hero,.card{background:#f1f1f1;border:1px solid #bebebe;padding:24px}.hero{border-radius:28px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-block:18px}.card h2{margin-top:0}.row{display:flex;flex-wrap:wrap;gap:8px}.button,button{display:inline-flex;align-items:center;min-height:42px;padding:8px 16px;text-decoration:none;font:inherit}code{overflow-wrap:anywhere}button{cursor:pointer}
+</style><link rel="stylesheet" href="/ice-room.css?v=1"><script defer src="/ice-room.js?v=owner-links-2"></script>
+}
+<body>
+<main>
+<section class="hero"><a href="index.html">MySpace</a><h1>Choose a demo account</h1><p>Start a new workspace with empty rooms, requests and projects. Then switch accounts here as you test the same workflow.</p><button id="loadDemo" class="button-primary">Start clean workspace</button><p id="demoStatus" role="status"></p></section>
+<div class="grid">
+<article class="card"><h2>Homeowner</h2><p><code>home@@myspace.example</code></p><p>Add a room, send a service request and review the final delivery.</p><a class="button button-outline" href="login.html?demo=home&amp;start=1">Open homeowner demo →</a></article>
+<article class="card"><h2>Designer</h2><p><code>studio@@myspace.example</code></p><p>Set up your profile, reply to a request and submit the design.</p><a class="button button-outline" href="login.html?demo=studio&amp;start=1">Open designer demo →</a></article>
+<article class="card"><h2>Service Provider & Administrator</h2><p><code>review@@myspace.example</code> can submit a profile for admin approval. <code>salma@@myspace.example</code> is the other homeowner in the exchange.</p><div class="row"><a class="button button-outline" href="login.html?demo=review&amp;start=1">Open service provider demo →</a><a class="button button-outline" href="login.html?demo=salma&amp;start=1">Exchange partner</a><a class="button button-outline" href="admin-login.html">Admin sign in →</a></div></article>
+</div><p>Demo account password <code>MySpaceDemo!123</code>. Workspace records sync to SQL Server when available. Demo sign-in stays in this browser. <a href="CYCLE-GUIDE-AR.md">Read the Arabic walkthrough</a>.</p>
+</main><script src="/workspace-storage.js?v=clean-workspace"></script><script src="subscriptions-core.js"></script><script src="demo-workspace.js?v=clean-workspace"></script></body>

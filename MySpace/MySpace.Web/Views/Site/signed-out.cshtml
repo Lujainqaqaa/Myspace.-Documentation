@@ -1,0 +1,24 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+@{
+    var admin = Context.Request.Query["account"] == "admin";
+    var signInUrl = admin ? "/admin-login.html" : "/login.html?switch=1";
+}
+@section PageHead {
+<meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signed out | MySpace</title>
+  <link rel="stylesheet" href="/walnut-workspace.css?v=3">
+<link rel="stylesheet" href="/myspace-interface.css"><script src="/myspace-interface.js"></script><link rel="stylesheet" href="/ice-room.css?v=1"><script defer src="/ice-room.js?v=owner-links-2"></script>
+}
+<body class="walnut-ui walnut-auth walnut-signed-out">
+  <main class="signed-out-layout">
+    <div class="signed-out-photo" aria-hidden="true"></div>
+    <section class="signed-out-card" aria-labelledby="signed-out-title">
+      <a class="signed-out-brand" href="/">MySpace</a>
+      <h1 id="signed-out-title">You’re signed out</h1>
+      <p>Sign in again whenever you’re ready to return to your workspace.</p>
+      <a class="signed-out-primary" href="@signInUrl">@(admin ? "Admin sign in" : "Sign in")</a>
+      <a class="signed-out-home" href="/">Back to home</a>
+    </section>
+  </main>
+</body>

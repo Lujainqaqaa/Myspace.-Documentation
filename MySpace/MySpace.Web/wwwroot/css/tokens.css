@@ -1,0 +1,31 @@
+:root {
+  --navy:#051922;
+  --navy-soft:#0b2530;
+  --burgundy:#861523;
+  --burgundy-hover:#6f111d;
+  --burgundy-pressed:#5a0e18;
+  --rose:#f28b96;
+  --canvas:#f5f5f5;
+  --surface:#fff;
+  --surface-soft:#f3f5f6;
+  --text:var(--navy);
+  --text-secondary:#445761;
+  --outline:#cdd7dc;
+  --link:var(--burgundy);
+  --shadow:0 10px 28px #05192212;
+  --radius:.85rem;
+  --gap:clamp(.85rem,2vw,1.4rem);
+  --heading-font:Poppins,system-ui,sans-serif;
+  --body-font:"Open Sans",system-ui,sans-serif;
+}
+html[dir=rtl] { --heading-font:Cairo,system-ui,sans-serif; --body-font:Cairo,system-ui,sans-serif; }
+html[data-myspace-theme=dark] {
+  --canvas:#071b25;
+  --surface:#0b2530;
+  --surface-soft:#143340;
+  --text:#f7fafb;
+  --text-secondary:#cbd9df;
+  --outline:#42606e;
+  --link:#ffa8b2;
+  --shadow:0 10px 30px #0004;
+}

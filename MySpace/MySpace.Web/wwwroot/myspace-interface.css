@@ -1,0 +1,681 @@
+.ms-interface {
+  position: fixed;
+  inset-inline-end: .9rem;
+  inset-block-end: .9rem;
+  z-index: 1000;
+  display: flex;
+  gap: .35rem;
+  align-items: center;
+  color: #282828;
+  background: #fbfbfb;
+  border: 1px solid #cbcbcb;
+  border-radius: .65rem;
+  padding: .3rem;
+  font: 600 .85rem/1.4 system-ui, sans-serif;
+}
+.ms-interface :is(button,summary) {
+  display: inline-grid;
+  place-items: center;
+  padding: .35rem .6rem;
+  min-height: 2.5rem;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+.ms-interface details[open] {
+  max-width: min(19rem, 55vw);
+  padding-inline: .3rem;
+}
+.ms-interface p { margin: .2rem .35rem .5rem; }
+.ms-interface a { display: block; margin: .4rem; color: inherit; text-decoration: underline; }
+html[dir=rtl] :is(input[type=email],input[type=url],input[type=tel],input[type=number]) { direction:ltr; text-align:right; }
+html[dir=rtl] :is(.card-copy,.ms-field,.field,.form-heading,.section-head) { text-align:start; }
+html[dir=rtl] body.site-experience.studio-home .studio-hero h1 { font-family: system-ui,sans-serif; }
+html[dir=rtl] body.site-experience.studio-home .studio-hero .wrap { margin-left:auto; margin-right:clamp(1.25rem,5vw,6rem); }
+html[dir=rtl] body.site-experience.studio-home .studio-hero { background-image:linear-gradient(270deg,#141414e0,#141414b0 40%,#14141400 78%),url('experience/assets/myspace-hero-coastal-beige.png'); }
+
+html[data-myspace-theme=dark] {
+  color-scheme:dark;
+  --ms-dark-base:#181818;
+  --ms-dark-panel:#242424;
+  --ms-dark-input:#2a2a2a;
+  --ms-dark-line:#565656;
+  --ms-dark-ink:#ededed;
+}
+html[data-myspace-theme=dark] body {
+  --ms-bg:var(--ms-dark-base);
+  --ms-surface:var(--ms-dark-panel);
+  --ms-surface-2:var(--ms-dark-input);
+  --ms-ink:var(--ms-dark-ink);
+  --ms-ink-2:#d4d4d4;
+  background:var(--ms-dark-base) !important;
+  color:var(--ms-dark-ink) !important;
+}
+html[data-myspace-theme=dark] body :is(main,section,article,.sidebar,.topbar,.navbar,dialog,[class$="-card"],[class$="-panel"],th,td):not(.studio-hero,.auth-page,.visual-panel) {
+  background-color:var(--ms-dark-panel) !important;
+  border-color:var(--ms-dark-line) !important;
+  color:var(--ms-dark-ink) !important;
+}
+html[data-myspace-theme=dark] body :is(h1,h2,h3,h4,p,label,small,legend,summary,th,td,a:not([class*=btn])) {
+  color:var(--ms-dark-ink) !important;
+}
+html[data-myspace-theme=dark] body :is(input:not([type=checkbox],[type=radio],[type=range]),select,textarea) { background:#fff !important; color:#051922 !important; border-color:#9aabb4 !important; color-scheme:light; }
+html[data-myspace-theme=dark] body :is(input,textarea)::placeholder { color:#cccccc; }
+html[data-myspace-theme=dark] body :is(.btn,.ms-btn,.primary-btn,.submit-button) {
+  background:#5b5b5b !important;
+  color:#f8f8f8 !important;
+  border-color:#929292 !important;
+}
+html[data-myspace-theme=dark] .ms-interface { background:var(--ms-dark-panel); color:var(--ms-dark-ink); border-color:var(--ms-dark-line); }
+.ms-interface-assistant {
+  width:min(36rem,calc(100% - 1.5rem));
+  padding:1.25rem;
+  border:1px solid #8e8e8e;
+  border-radius:1rem;
+  background:#fbfbfb;
+  color:#282828;
+  font: 1rem/1.5 system-ui,sans-serif;
+}
+.ms-interface-assistant::backdrop { background:#181818a8; }
+.ms-interface-assistant form { display:grid; gap:.55rem; }
+.ms-interface-assistant :is(textarea,select) { width:100%; padding:.55rem; color:inherit; }
+.ms-interface-assistant .assistant-actions { display:flex; gap:.5rem; }
+.ms-interface-assistant button { min-height:2.5rem; padding:.4rem .8rem; }
+.ms-interface-assistant .assistant-result p { margin:.4rem 0; }
+.ms-interface-assistant .assistant-furniture img { display:block; max-width:100%; max-height:9rem; margin:.5rem 0; }
+.ms-interface-assistant .assistant-furniture img[hidden] { display:none; }
+.ms-interface-assistant .assistant-result a { display:block; margin:.35rem 0; }
+.ms-interface-assistant .assistant-photo-frame { position:relative; width:fit-content; max-width:100%; }
+.ms-interface-assistant .assistant-photo-frame img { margin:0; touch-action:none; cursor:crosshair; user-select:none; }
+.ms-interface-assistant .assistant-photo-frame span { position:absolute; border:2px solid #fff; outline:1px solid #282828; box-shadow:0 0 0 500px #14141460; pointer-events:none; }
+.ms-interface-assistant .assistant-photo-frame { overflow:hidden; }
+.ms-interface-assistant .assistant-result p { white-space:pre-line; }
+.ms-interface-assistant .assistant-room-concepts { display:grid; gap:.9rem; margin-block:.6rem; }
+.ms-interface-assistant .assistant-room-concepts figure { margin:0; border:1px solid #8e8e8e; border-radius:.65rem; overflow:hidden; }
+.ms-interface-assistant .assistant-room-concepts img { display:block; width:100%; height:auto; max-height:32rem; object-fit:contain; }
+.ms-interface-assistant .assistant-room-concepts img[hidden] { display:none; }
+.ms-interface-assistant .assistant-room-concepts figcaption { padding:.75rem; }
+.ms-interface-assistant .assistant-room-concepts h3 { margin:.3rem 0; }
+
+.ms-interface > button.ms-interface-icon {
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  flex: none;
+  padding: 0;
+  border-radius: 50%;
+}
+.ms-interface-icon svg {
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  pointer-events: none;
+}
+
+.ms-navbar-account,
+.ms-navbar-preferences {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+}
+.ms-navbar-account { justify-content: flex-end; flex-wrap: wrap; column-gap: clamp(.65rem, 1.5vw, 1.25rem); }
+.ms-navbar-preferences > .ms-interface-icon {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  flex: none;
+  border: 1px solid rgb(5 25 34 / 18%);
+  border-radius: 50%;
+  color: inherit;
+  background: rgb(255 255 255 / 32%);
+  cursor: pointer;
+}
+.ms-navbar-preferences > .ms-interface-icon:is(:hover,:focus-visible) {
+  background: rgb(255 255 255 / 70%);
+}
+.ms-interface:empty { display: none; }
+
+.ms-find-piece-card { position: relative; }
+html body button.ms-find-piece {
+  position: absolute;
+  inset-block-start: .75rem;
+  inset-inline-end: .75rem;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  inline-size: 42px;
+  block-size: 42px;
+  padding: 0;
+  border: 1px solid #861523;
+  border-radius: 50%;
+  color: #071b24;
+  background: rgb(255 255 255 / 90%);
+  box-shadow: 0 2px 8px #071b2433;
+  cursor: pointer;
+}
+
+.assistant-store-results { overflow-x: auto; }
+.assistant-store-results table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+.assistant-store-results :is(th,td) { text-align: start; padding: .6rem .45rem; border-block-end: 1px solid var(--ms-line, #c7d2da); }
+.assistant-store-results a { color: var(--ms-wine, #861523); }
+
+/* Keep the preferences beside the account rather than in the floating tools. */
+.ice-owner-toolbar {
+  align-items: center;
+  column-gap: clamp(.5rem, 1.4vw, 1.25rem);
+}
+.ice-owner-toolbar > .nav-actions { min-inline-size: 0; }
+.ice-owner-toolbar > .ms-navbar-preferences { flex: none; }
+html body :is(.ice-owner-toolbar,.admin-utility,header.topbar,header.navbar,header.site-header) > .ms-navbar-preferences > button {
+  color: var(--ms-ink, #071b24) !important;
+  background: var(--ms-surface, #fff);
+}
+html body .admin-utility > .ms-navbar-preferences > button {
+  color: #fff !important;
+  background: rgb(255 255 255 / 12%);
+  border-color: rgb(255 255 255 / 35%);
+}
+.ms-preferences-standalone {
+  position: absolute;
+  inset-block-start: .75rem;
+  inset-inline-end: .75rem;
+  z-index: 10;
+}
+@media (max-width: 440px) {
+  .ice-owner-toolbar > .ms-navbar-preferences { gap: .2rem; }
+  .ice-owner-toolbar > .ms-navbar-preferences > button { inline-size: 2rem; block-size: 2rem; }
+}
+
+.ms-interface-assistant :is(.assistant-search-layout,.assistant-search-fields) { display: contents; }
+.ms-interface-assistant :is(.assistant-search-intro,.assistant-search-close,.assistant-search-results-title) { display: none; }
+html body .ms-interface-assistant[data-assistant-mode=furniture] {
+  position: fixed;
+  width: min(940px, calc(100% - 2rem));
+  max-width: none;
+  max-height: calc(100dvh - 2rem);
+  box-sizing: border-box;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: 18px;
+  color: var(--ms-ink, #071b24);
+  background: var(--ms-surface, #fff);
+}
+.ms-interface-assistant[data-assistant-mode=furniture] form { display: block; }
+.ms-interface-assistant[data-assistant-mode=furniture] h2 {
+  margin: 0;
+  padding-inline-end: 2.6rem;
+  font-size: clamp(1.55rem, 3.6vw, 2.4rem);
+  line-height: 1.15;
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-search-intro {
+  display: block;
+  margin: .35rem 2.5rem 1.35rem 0;
+  margin-inline: 0 2.5rem;
+  color: var(--ms-muted);
+}
+html body .ms-interface-assistant[data-assistant-mode=furniture] .assistant-search-close {
+  position: absolute;
+  inset-block-start: .75rem;
+  inset-inline-end: .75rem;
+  display: grid;
+  place-items: center;
+  inline-size: 42px;
+  padding: 0;
+  font-size: 1.45rem;
+  background: transparent !important;
+  color: inherit !important;
+  box-shadow: none !important;
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-search-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 43fr) minmax(0, 57fr);
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-search-fields { display: grid; gap: .55rem; }
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-lookup-filters:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .6rem;
+  margin-block: .45rem;
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-lookup-filters label { display: grid; gap: .35rem; min-width: 0; font-weight: 600; }
+.ms-interface-assistant[data-assistant-mode=furniture] :is(select, textarea, .assistant-lookup-filters input) {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 42px;
+  padding: .6rem .7rem;
+  border: 1px solid var(--ms-line-strong, #a9b6bd);
+  border-radius: 9px;
+}
+.ms-interface-assistant[data-assistant-mode=furniture] textarea { min-height: 82px; resize: vertical; }
+.ms-interface-assistant[data-assistant-mode=furniture] label[for$=notes] { grid-row: 4; }
+.ms-interface-assistant[data-assistant-mode=furniture] textarea { grid-row: 5; }
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-photo-frame {
+  margin-inline: auto;
+  border-radius: 10px;
+  background: var(--ms-surface-2, #f1f3f4);
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-photo-frame:has(img[hidden]) {
+  width: 100%;
+  min-height: clamp(130px, 30vh, 270px);
+  border: 1px dashed var(--ms-line-strong, #a9b6bd);
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-photo-frame img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 310px;
+}
+.ms-interface-assistant[data-assistant-mode=furniture] input[type=file] {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  clip-path: inset(50%);
+}
+.ms-interface-assistant[data-assistant-mode=furniture] label[for=myspace-furniture-photo] {
+  display: block;
+  width: fit-content;
+  margin: .85rem auto .6rem;
+  padding: .55rem 2rem;
+  border-radius: 2rem;
+  background: #861523;
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-furniture:has(input[type=file]:focus-visible) label { outline: 2px solid currentColor; }
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-furniture p { font-size: .82rem; color: var(--ms-muted); }
+.ms-interface-assistant[data-assistant-mode=furniture] [data-close] { display: none; }
+html body .ms-interface-assistant[data-assistant-mode=furniture] button[type=submit] {
+  width: 100%;
+  min-height: 45px;
+  border-radius: 2rem;
+  background: #861523 !important;
+  color: #fff !important;
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-search-results-title:has(+ .assistant-result:not(:empty)) {
+  display: block;
+  margin: 1.25rem 0 .6rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--ms-line, #d0d8de);
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-suggestion-card {
+  margin-block: .8rem;
+  padding: .85rem 1rem;
+  border: 1px solid var(--ms-line, #d0d8de);
+  border-radius: 10px;
+  background: var(--ms-surface-2, #f1f3f4);
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-suggestion-card h3 {
+  margin: 0;
+  color: var(--ms-wine, #861523);
+  font-size: .92rem;
+}
+@media (max-width: 660px) {
+  .ms-interface-assistant[data-assistant-mode=furniture] .assistant-search-layout { grid-template-columns: minmax(0, 1fr); }
+  .ms-interface-assistant[data-assistant-mode=furniture] .assistant-photo-frame img { max-height: 210px; }
+}
+@media (max-width: 360px) {
+  .ms-interface-assistant[data-assistant-mode=furniture] .assistant-lookup-filters:not([hidden]) { grid-template-columns: 1fr; }
+}
+
+html:root body .ms-interface > button.ms-assistant-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding-inline-start: .35rem;
+}
+
+html:root body .ms-interface.ms-robot-only {
+  padding: 0;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+html:root body .ms-interface.ms-robot-only > button.ms-assistant-trigger {
+  display: grid !important;
+  place-items: center;
+  padding: 0 !important;
+  width: clamp(78px, 8vw, 112px);
+  height: clamp(88px, 9vw, 124px);
+  border: 0 !important;
+  border-radius: 1rem;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.ms-assistant-avatar {
+  display: block;
+  flex: none;
+  object-fit: contain;
+}
+.ms-interface.ms-robot-only .ms-assistant-avatar {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 5px 8px #071b2466);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ms-assistant-avatar {
+    animation: myspace-robot-float 3.4s ease-in-out infinite;
+  }
+  @keyframes myspace-robot-float {
+    0%, 100% { transform: translateY(0) rotate(-2deg); }
+    50% { transform: translateY(-7px) rotate(4deg); }
+  }
+}
+.ms-interface-assistant[data-assistant-mode=furniture] .assistant-furniture-shortcut { display: none; }
+
+html:root body dialog.ms-interface-assistant[data-assistant-mode=chat][open] {
+  position: fixed;
+  inset: auto;
+  inset-inline-end: .9rem;
+  inset-block-end: calc(58px + 1.55rem);
+  margin: 0;
+  box-sizing: border-box;
+  width: min(36rem, calc(100% - 1.8rem));
+  max-height: calc(100dvh - 58px - 2.45rem);
+  overflow-y: auto;
+}
+dialog.ms-interface-assistant[data-assistant-mode=chat]::backdrop {
+  background: transparent;
+}
+dialog.ms-interface-assistant[data-assistant-mode=chat] .assistant-actions {
+  flex-wrap: wrap;
+}
+
+
+html:root body dialog.ms-interface-assistant[data-assistant-mode=chat][open] {
+  width: min(26rem, calc(100% - 1.8rem));
+  padding: 0;
+  border: 1px solid #c7beb3;
+  border-radius: 1rem;
+  background: #f8f3eb;
+  color: #071b24;
+  box-shadow: 0 12px 42px #071b2440;
+}
+.ms-interface-assistant[data-assistant-mode=chat] form {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  gap: 0;
+  height: min(31rem, calc(100dvh - 58px - 2.6rem));
+}
+.ms-interface-assistant[data-assistant-mode=chat] h2 {
+  grid-row: 1;
+  margin: 0;
+  padding: .9rem 3rem .9rem 3.8rem;
+  background: #071b24 url('/experience/assets/myspace-assistant-pearl.webp') .65rem center / 2.5rem auto no-repeat;
+  color: #18262d;
+  font: 650 1.125rem/1.5 system-ui, sans-serif;
+}
+[dir=rtl] .ms-interface-assistant[data-assistant-mode=chat] h2 {
+  padding: .9rem 3.8rem .9rem 3rem;
+  background-position: right .65rem center;
+}
+.ms-interface-assistant[data-assistant-mode=chat] .assistant-search-close {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  inset-block-start: .5rem;
+  inset-inline-end: .5rem;
+  background: transparent;
+  color: #fff;
+  font-size: 1.35rem;
+}
+.ms-interface-assistant[data-assistant-mode=chat] .assistant-search-intro {
+  display: block;
+  grid-row: 2;
+  margin: .9rem .85rem .5rem;
+  padding: .65rem .8rem;
+  justify-self: start;
+  background: #eee4d7;
+  border-radius: .85rem;
+}
+.ms-interface-assistant[data-assistant-mode=chat] .assistant-result {
+  grid-row: 3;
+  overflow-y: auto;
+  padding: .45rem .85rem;
+  overflow-wrap: anywhere;
+}
+.ms-interface-assistant[data-assistant-mode=chat] .assistant-search-layout {
+  display: block;
+  grid-row: 4;
+  padding: .65rem .75rem;
+  border-top: 1px solid #ddd3c8;
+}
+.ms-interface-assistant[data-assistant-mode=chat] .assistant-search-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: .4rem;
+}
+.ms-interface-assistant[data-assistant-mode=chat] label[for$=notes] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.ms-interface-assistant[data-assistant-mode=chat] textarea {
+  box-sizing: border-box;
+  height: 3rem;
+  min-height: 0;
+  resize: none;
+  background: #fff;
+  color: #071b24;
+  border-radius: .7rem;
+}
+.ms-interface-assistant[data-assistant-mode=chat] .assistant-actions > button:not([type=submit]) {
+  display: none;
+}
+.ms-interface-assistant[data-assistant-mode=chat] .assistant-actions > button[type=submit] {
+  background: #831529;
+  color: #fff;
+  min-height: 3rem;
+  min-width: 3rem;
+  border-radius: .7rem;
+  font-size: 1.2rem;
+}
+
+/* Use the assistant's header and palette across the tool panels. */
+html:root body dialog.ms-interface-assistant:is([data-assistant-mode=room], [data-assistant-mode=furniture])[open] {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  height: fit-content;
+  max-height: calc(100dvh - 2rem);
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding: 0 1rem 1rem;
+  border: 1px solid #d8dde1;
+  border-radius: 1rem;
+  background: #fff;
+  color: #071b24;
+  box-shadow: 0 12px 42px #071b2440;
+}
+html:root body dialog.ms-interface-assistant[data-assistant-mode=furniture][open] {
+  width: min(56rem, calc(100% - 1.8rem));
+  --ms-muted: #495c67;
+  color-scheme: light;
+}
+dialog.ms-interface-assistant[data-assistant-mode=furniture][open] :is(input, textarea, select) {
+  background: white;
+  color: #071b24;
+}
+dialog.ms-interface-assistant[data-assistant-mode=furniture][open] .assistant-search-fields {
+  min-width: 0;
+}
+dialog.ms-interface-assistant[data-assistant-mode=furniture][open] .assistant-search-fields label {
+  font-weight: 600;
+  color: #435460;
+}
+dialog.ms-interface-assistant:is([data-assistant-mode=room], [data-assistant-mode=furniture])::backdrop {
+  background: #18181880;
+}
+dialog.ms-interface-assistant:is([data-assistant-mode=room], [data-assistant-mode=furniture]) h2 {
+  margin: 0 -1rem .8rem;
+  padding: .9rem 3rem .9rem 3.8rem;
+  background: white url('/experience/assets/myspace-assistant-pearl.webp') .65rem center / 2.5rem auto no-repeat;
+  border-bottom: 1px solid #d8dde1;
+  color: #071b24 !important;
+  font: 700 1.3rem/1.5 system-ui, sans-serif;
+}
+[dir=rtl] dialog.ms-interface-assistant:is([data-assistant-mode=room], [data-assistant-mode=furniture]) h2 {
+  padding: .9rem 3.8rem .9rem 3rem;
+  background-position: right .65rem center;
+}
+html:root body dialog.ms-interface-assistant:is([data-assistant-mode=room], [data-assistant-mode=furniture]) .assistant-search-close {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  inset-block-start: .45rem;
+  inset-inline-end: .5rem;
+  color: #071b24 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font-size: 1.35rem;
+}
+dialog.ms-interface-assistant:is([data-assistant-mode=room], [data-assistant-mode=furniture]) .assistant-actions {
+  flex-wrap: wrap;
+}
+dialog.ms-interface-assistant:is([data-assistant-mode=room], [data-assistant-mode=furniture]) .assistant-actions > [data-close] {
+  display: none;
+}
+dialog.ms-interface-assistant:is([data-assistant-mode=room], [data-assistant-mode=furniture]) .assistant-actions > button[type=submit] {
+  background: #831529;
+  color: #fff;
+  border-radius: .7rem;
+}
+
+html:root body .ms-interface.ms-robot-only > button.ms-furniture-trigger {
+  min-height: 40px;
+  padding-inline: .85rem;
+  background: #f8f3eb;
+  color: #071b24;
+  border: 1px solid #c7beb3;
+  border-radius: 99px;
+  box-shadow: 0 4px 16px #071b2433;
+}
+.ms-interface-assistant[data-assistant-mode=chat] .assistant-user-message {
+  width: fit-content;
+  max-width: 85%;
+  margin-inline-start: auto;
+  padding: .45rem .75rem;
+  border-radius: .8rem;
+  background: #831529;
+  color: #fff;
+}
+
+html:root body:has(.ms-interface.ms-robot-only) dialog.ms-interface-assistant[open] {
+  --assistant-launcher-height: clamp(88px, 9vw, 124px);
+  inset-block-end: calc(var(--assistant-launcher-height) + 1.55rem);
+  max-height: calc(100dvh - var(--assistant-launcher-height) - 2.45rem);
+}
+html:root body:has(.ms-interface.ms-robot-only) dialog.ms-interface-assistant[data-assistant-mode=chat][open] form {
+  height: min(31rem, calc(100dvh - var(--assistant-launcher-height) - 2.6rem));
+}
+html:root body dialog.ms-interface-assistant[data-assistant-mode=room][open] {
+  inset: 0;
+  margin: auto;
+  height: fit-content;
+  max-height: calc(100dvh - 2rem);
+  background: #fff;
+}
+dialog.ms-interface-assistant[data-assistant-mode=room][open]::backdrop {
+  background: #18181880;
+}
+html:root body dialog.ms-interface-assistant[data-assistant-mode=room][open] h2 {
+  color: #fff !important;
+}
+
+html:root body dialog.ms-interface-assistant[data-assistant-mode=room][open] {
+  width: min(52rem, calc(100% - 2rem));
+  padding: 0 1.25rem 1.25rem;
+}
+html:root body dialog.ms-interface-assistant[data-assistant-mode=room][open] h2 {
+  margin: 0 -1.25rem .95rem;
+  background-color: #fff;
+  border-bottom: 1px solid #d8dde1;
+  color: #071b24 !important;
+  font-size: 1.3rem;
+}
+html:root body dialog.ms-interface-assistant[data-assistant-mode=room][open] .assistant-search-close {
+  color: #071b24 !important;
+}
+.ms-interface-assistant[data-assistant-mode=room] .assistant-search-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 1.25rem;
+}
+.ms-interface-assistant[data-assistant-mode=room] .assistant-search-fields {
+  display: grid;
+  gap: .6rem;
+}
+.ms-interface-assistant[data-assistant-mode=room] .assistant-photo-frame {
+  width: 100%;
+  border-radius: .75rem;
+}
+.ms-interface-assistant[data-assistant-mode=room] .assistant-photo-frame img:not([hidden]) {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: none;
+  object-fit: cover;
+}
+.ms-interface-assistant[data-assistant-mode=room] label[for=myspace-furniture-photo] {
+  display: inline-block;
+  margin-top: .75rem;
+  padding: .45rem .75rem;
+  border: 1px solid #861523;
+  border-radius: .55rem;
+  color: #861523;
+  cursor: pointer;
+}
+.ms-interface-assistant[data-assistant-mode=room] #myspace-furniture-photo {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+}
+.ms-interface-assistant[data-assistant-mode=room] label[for=myspace-furniture-photo]:has(+ input:focus-visible) {
+  outline: 2px solid #861523;
+  outline-offset: 3px;
+}
+.ms-interface-assistant[data-assistant-mode=room] .assistant-furniture p {
+  font-size: .8rem;
+  color: #445761;
+}
+.assistant-room-options[hidden] { display: none; }
+.assistant-room-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  padding: 0;
+  margin: .3rem 0 0;
+  border: 0;
+}
+.assistant-room-options legend { margin-bottom: .35rem; font-weight: 600; }
+.assistant-room-options label {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .45rem .65rem;
+  border: 1px solid #cdd7dc;
+  border-radius: .55rem;
+  cursor: pointer;
+}
+.assistant-room-options label:has(:checked) {
+  border-color: #861523;
+  background: #fbf2f3;
+}
+.assistant-room-options input { accent-color: #861523; }
+.ms-interface-assistant[data-assistant-mode=room] form > .assistant-actions {
+  justify-content: flex-end;
+  border-top: 1px solid #d8dde1;
+  padding-top: .8rem;
+}
+@media (max-width: 600px) {
+  .ms-interface-assistant[data-assistant-mode=room] .assistant-search-layout { grid-template-columns: 1fr; }
+  .ms-interface-assistant[data-assistant-mode=room] .assistant-photo-frame img:not([hidden]) { max-height: 13rem; }
+}

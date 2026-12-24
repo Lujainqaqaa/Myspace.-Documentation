@@ -1,0 +1,141 @@
+/* Refreshed dashboards use the site's walnut, bronze, and linen colors. */
+html:root body:is(.studio-admin-dashboard,.studio-admin-settings,.studio-myhome,.studio-professional-dashboard) {
+  --studio-line: #cecece;
+  --studio-card: #f8f8f8;
+  --studio-muted: #575757;
+  --studio-dark: #252525;
+  --studio-accent: #5e5e5e;
+  --studio-radius: 14px;
+}
+
+html:root body:is(.studio-admin-dashboard,.studio-admin-settings,.studio-myhome,.studio-professional-dashboard) .main h1,
+html:root body.studio-myhome .dashboard h1 {
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -.045em;
+}
+
+html:root body.studio-admin-dashboard .insight-charts {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+html:root body.studio-admin-dashboard .insight-charts .distribution-chart { grid-column: 1; grid-row: 1; }
+html:root body.studio-admin-dashboard .insight-charts .walnut-recent-activity { grid-column: 2; grid-row: 1; }
+html:root body.studio-admin-dashboard .insight-charts .volume-chart { grid-column: 1 / -1; grid-row: 2; }
+html:root body.studio-admin-dashboard .insight-kpi strong { font-family: "DM Sans", system-ui, sans-serif; }
+html:root body.studio-admin-dashboard .insight-kpi { min-height: 7rem; }
+
+html:root body.studio-myhome .dashboard > .page-heading {
+  border: 0;
+  background: transparent;
+  padding-inline-start: clamp(.7rem, 2.5vw, 2rem);
+}
+html:root body.studio-myhome .dashboard > .page-heading::after { border-radius: var(--studio-radius); }
+html:root body.studio-myhome .owner-metrics strong { font-family: "DM Sans", system-ui, sans-serif; }
+
+html:root body.studio-professional-dashboard .professional-intro {
+  padding: 1.3rem 1.1rem;
+  border: 0;
+  background: transparent;
+}
+html:root body.studio-professional-dashboard .professional-intro::after,
+html:root body.studio-professional-dashboard .professional-intro h1::after { content: none; }
+html:root body.studio-professional-dashboard .studio-professional-overview {
+  display: grid;
+  grid-template-columns: minmax(13rem, .8fr) minmax(0, 2fr);
+  gap: .9rem;
+  margin-block-end: 1rem;
+}
+html:root body.studio-professional-dashboard .studio-professional-overview :is(#profileBanner,.professional-metrics) { margin: 0 !important; }
+html:root body.studio-professional-dashboard .professional-metrics { align-self: stretch; }
+html:root body.studio-professional-dashboard .professional-metrics > .ms-card { align-items: center; }
+html:root body.studio-professional-dashboard .professional-metrics strong { font-family: "DM Sans", system-ui, sans-serif; }
+html:root body.studio-professional-dashboard #profileBanner .walnut-line-icon { float: inline-start; margin: .15rem .65rem 0 0; }
+html:root body.studio-professional-dashboard #profileBanner h2 { margin: 0 0 .65rem; }
+html:root body.studio-professional-dashboard #profileBanner h3 { margin: 0 0 .4rem; }
+html:root body.studio-professional-dashboard .professional-work-grid { display: block; }
+html:root body.studio-professional-dashboard .professional-records > section { padding: 1.15rem; }
+html:root body.studio-professional-dashboard .professional-records h2 { font-family: "DM Sans", system-ui, sans-serif; }
+
+@media(min-width:1100px) {
+  html:root body.studio-professional-dashboard .sidebar,
+  html:root body.studio-professional-dashboard .sidebar .admin-utility {
+    background: var(--studio-card) !important;
+    color: var(--studio-dark) !important;
+    border-bottom: 1px solid var(--studio-line);
+  }
+  html:root body.studio-professional-dashboard.msm .sidebar :is(.brand strong,.side-nav a,.side-nav a.active),
+  html:root body.studio-professional-dashboard .sidebar .admin-utility :is(.utility-icon,.utility-account,.utility-account span:last-child,.utility-account small) {
+    color: var(--studio-dark) !important;
+  }
+  html:root body.studio-professional-dashboard .sidebar :is(.side-nav a.active,.side-nav a:hover,.admin-utility .utility-icon,.admin-utility .utility-account) {
+    background: #eaeaea;
+    border-color: var(--studio-line);
+  }
+}
+
+html:root body.studio-admin-settings .main > .topbar {
+  min-height: 0;
+  padding: 1rem 1.3rem;
+  background: var(--studio-card) !important;
+}
+html:root body.studio-admin-settings .main > .topbar h1 { font-size: clamp(1.85rem, 4vw, 2.9rem); }
+html:root body.studio-admin-settings .ms-insights { display: grid; grid-template-columns: minmax(0, 1fr); gap: .9rem; }
+.studio-admin-settings .settings-metrics { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .75rem; }
+.studio-admin-settings .settings-stat {
+  display: grid;
+  align-content: start;
+  gap: .22rem;
+  padding: clamp(.75rem, 1.65vw, 1.25rem);
+  border: 1px solid var(--studio-line);
+  border-radius: var(--studio-radius);
+  background: var(--studio-card);
+  text-decoration: none;
+  color: var(--studio-dark);
+}
+.studio-admin-settings .settings-stat:hover { border-color: var(--studio-accent); }
+.studio-admin-settings .settings-stat svg { width: 1.4rem; height: 1.4rem; color: var(--studio-accent); }
+.studio-admin-settings .settings-stat strong { font: 700 clamp(1.45rem, 2.5vw, 2.05rem)/1.2 "DM Sans",system-ui,sans-serif; }
+.studio-admin-settings .settings-stat span { font-weight: 700; }
+.studio-admin-settings .settings-stat small { color: var(--studio-muted); }
+.studio-admin-settings .settings-approvals {
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--studio-line);
+  border-radius: var(--studio-radius);
+  background: var(--studio-card);
+}
+.studio-admin-settings .settings-approvals h2 { margin: 0 0 .8rem; font-size: 1.15rem; }
+.studio-admin-settings .settings-approval-body { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.studio-admin-settings .settings-record-count { display: flex; align-items: center; gap: .55rem; color: var(--studio-dark); }
+.studio-admin-settings .settings-record-count strong { display: grid; place-items: center; border: 2px solid var(--studio-accent); border-radius: 50%; width: 2.65rem; height: 2.65rem; }
+.studio-admin-settings .settings-approval-status { flex: 1 1 17rem; min-width: 0; }
+.studio-admin-settings .settings-status-row {
+  display: grid;
+  grid-template-columns: minmax(0,8rem) minmax(2rem,1fr) auto auto;
+  align-items: center;
+  gap: .6rem;
+  margin-block: .25rem;
+  overflow-wrap: anywhere;
+  text-transform: capitalize;
+}
+.studio-admin-settings .settings-status-row meter { width: 100%; height: 1.1rem; }
+.studio-admin-settings .settings-status-row meter::-webkit-meter-bar { background: #dfdfdf; border: 0; }
+.studio-admin-settings .settings-status-row meter::-webkit-meter-optimum-value { background: var(--studio-accent); }
+html:root body.studio-admin-settings .settings-form {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: .8rem;
+  max-width: none;
+  width: 100%;
+}
+html:root body.studio-admin-settings .settings-form button { justify-self: start; grid-column: 1 / -1; }
+html:root body.studio-admin-settings .settings-form #settingsStatus { grid-column: 1 / -1; margin: 0; }
+@media(max-width:800px) {
+  html:root body.studio-admin-dashboard .insight-charts { grid-template-columns: minmax(0,1fr); }
+  html:root body.studio-admin-dashboard .insight-charts :is(.distribution-chart,.walnut-recent-activity,.volume-chart) { grid-area: auto; }
+  html:root body.studio-professional-dashboard .studio-professional-overview { grid-template-columns: minmax(0,1fr); }
+  .studio-admin-settings .settings-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:475px) {
+  html:root body.studio-admin-settings .settings-form { grid-template-columns: minmax(0,1fr); }
+  .studio-admin-settings .settings-status-row { grid-template-columns: minmax(0,5rem) minmax(2rem,1fr) auto auto; }
+}

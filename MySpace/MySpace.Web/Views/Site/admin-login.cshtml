@@ -1,0 +1,61 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+@section PageHead {
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | MySpace</title>
+  <link rel="stylesheet" href="login.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:ital,wght@@0,500;0,600;0,700;1,500&family=Tajawal:wght@@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="navigation-cycle.css?v=clean-workspace"><link rel="stylesheet" href="workflow.css"><link rel="stylesheet" href="admin-modern.css"><link rel="stylesheet" href="studio-workspace.css"><link rel="stylesheet" href="reference-palette.css"><link rel="stylesheet" href="/walnut-workspace.css?v=3"><link rel="stylesheet" href="/myspace-interface.css"><script src="/myspace-interface.js"></script><link rel="stylesheet" href="/ice-room.css?v=1"><script defer src="/ice-room.js?v=owner-links-2"></script>
+}
+<body class="msm walnut-ui walnut-auth walnut-admin-login">
+  <main class="auth-page">
+    <!-- Left side: interior photo and welcome message -->
+    <section class="visual-panel">
+      <div class="photo-overlay"></div>
+      <div class="visual-copy">
+        <h2>Your Dream Home Begins Here</h2>
+      </div>
+    </section>
+
+    <!-- Right side: login and sign-up forms -->
+    <section class="form-panel">
+      <div class="form-content">
+        <a class="back-link" href="index.html" aria-label="Back to Home">←</a>
+
+        <header class="form-heading">
+          <h1 id="headingTitle">Admin Sign In</h1>
+        </header>
+        <form id="demoAccountForm" class="demo-account-form">
+          <div class="field">
+            <label for="demoAccount">Demo account</label>
+            <select id="demoAccount" name="account" required>
+              <option value="">Choose an account</option>
+            </select>
+          </div>
+          <button class="submit-button" type="submit">Continue with demo account</button>
+        </form>
+        <form id="adminLoginForm" novalidate>
+          <div class="field">
+            <label for="adminEmail">Email Address</label>
+            <input id="adminEmail" name="email" type="email" placeholder="admin@@myspace.com" autocomplete="username" required>
+          </div>
+
+          <div class="field">
+            <label for="adminPassword">Password</label>
+            <div class="password-wrap">
+              <input id="adminPassword" name="password" type="password" placeholder="••••••••" autocomplete="current-password" required minlength="6">
+              <button class="toggle-password" type="button" id="togglePassword" aria-label="Show password">Show</button>
+            </div>
+          </div>
+
+          <p class="switch-auth"><a href="login.html">Homeowner or professional? Sign in here</a></p>
+
+          <label class="remember-option"><input type="checkbox" id="adminRemember"> <span>Remember email</span></label><button class="submit-button" id="submitButton" type="submit">Login</button>
+          <p class="form-message" id="adminLoginMessage" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="/workspace-storage.js"></script><script src="subscriptions-core.js"></script><script src="platform-data.js"></script><script src="app-links.js"></script>
+  <script src="admin-login.js"></script><script src="demo-workspace.js?v=clean-workspace"></script>
+
+<script src="navigation-cycle.js?v=owner-links-2"></script></body>

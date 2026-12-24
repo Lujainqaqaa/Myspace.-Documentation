@@ -1,0 +1,330 @@
+/* ==========================================================================
+   MySpace — Unified Design System
+   One palette, one type system, one set of components for every page.
+   Loaded LAST on every page so it can normalise page-specific styles.
+   ========================================================================== */
+
+:root {
+  /* ---- Brand palette ---- */
+  --ms-wine:        #252525;   /* primary brand / buttons / headings */
+  --ms-wine-700:    #343434;   /* hover state of primary */
+  --ms-wine-900:    #161616;   /* deepest overlay */
+  --ms-clay:        #5c5c5c;   /* secondary accent */
+  --ms-rose:        #656565;   /* soft accent */
+  --ms-tan:         #adadad;   /* mid neutral */
+
+  /* ---- Neutrals (warm) ---- */
+  --ms-ink:         #2e2e2e;   /* body text */
+  --ms-ink-2:       #464646;   /* secondary text */
+  --ms-muted:       #676767;   /* helper text (AA on cream) */
+  --ms-faint:       #8e8e8e;   /* placeholders, icons */
+  --ms-bg:          #f2f2f2;   /* page background */
+  --ms-surface:     #fdfdfd;   /* cards, inputs, nav */
+  --ms-surface-2:   #f7f7f7;   /* subtle panels, table heads */
+  --ms-sand-100:    #e8e8e8;   /* chips, hover fills */
+  --ms-sand-200:    #d7d7d7;   /* avatars, active chips */
+  --ms-sand-300:    #c0c0c0;   /* strong dividers, focus ring */
+  --ms-line:        #dddddd;   /* default hairline */
+  --ms-line-strong: #cfcfcf;   /* input & card borders */
+  --ms-line-soft:   #e8e8e8;
+  --ms-white:       #FFFFFF;
+
+  /* ---- Status ---- */
+  --ms-success:     #505050;  --ms-success-bg: #f3f3f3;  --ms-success-line: #d5d5d5;
+  --ms-danger:      #4d4d4d;  --ms-danger-bg:  #f1f1f1;  --ms-danger-line:  #c5c5c5;
+  --ms-warning:     #696969;  --ms-warning-bg: #f1f1f1;  --ms-warning-line: #d5d5d5;
+  --ms-info:        #646464;  --ms-info-bg:    #eeeeee;  --ms-info-line:    #d2d2d2;
+
+  /* ---- RGB channels (for translucent colours) ---- */
+  --ms-wine-rgb: 37,37,37;
+  --ms-clay-rgb: 92,92,92;
+  --ms-bg-rgb: 242,242,242;
+  --ms-surface-rgb: 253,253,253;
+  --ms-white-rgb: 255,255,255;
+  --ms-shadow-rgb: 38,38,38;
+  --ms-scrim-rgb: 20,20,20;
+
+  /* ---- Typography ---- */
+  --ms-font-display: "Playfair Display", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --ms-font-body: "DM Sans", "Tajawal", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* ---- Shape & depth ---- */
+  --ms-r-sm: 10px;
+  --ms-r-md: 14px;
+  --ms-r-lg: 20px;
+  --ms-r-pill: 999px;
+  --ms-shadow-sm: 0 2px 10px rgba(var(--ms-shadow-rgb), .06);
+  --ms-shadow-md: 0 10px 30px rgba(var(--ms-shadow-rgb), .09);
+  --ms-ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+/* --------------------------------------------------------------------------
+   Base
+   -------------------------------------------------------------------------- */
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  font-family: var(--ms-font-body);
+  color: var(--ms-ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: var(--ms-sand-200); color: var(--ms-wine); }
+
+/* Headings: elegant serif; everything else stays in the clear sans */
+h1, h2, h3 {
+  font-family: var(--ms-font-display);
+  font-weight: 600;
+  letter-spacing: -.012em;
+  line-height: 1.18;
+}
+h4, h5, h6 { font-family: var(--ms-font-body); font-weight: 700; line-height: 1.3; }
+p, li { line-height: 1.65; }
+
+/* Page titles — same size and weight on every page */
+.page-heading h1, .ms-page h1, .rq-page h1, .dashboard h1, main.page h1 {
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  color: var(--ms-wine);
+}
+.page-heading h1 + p, .page-heading .subtitle, .ms-lead {
+  font-size: 1.02rem;
+  color: var(--ms-muted);
+  max-width: 62ch;
+}
+
+/* Small caps eyebrow labels */
+.eyebrow, .ms-kicker, .rq-kicker, .section-label {
+  font-family: var(--ms-font-body);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ms-clay);
+}
+
+a { color: inherit; }
+img { max-width: 100%; }
+
+/* Form controls inherit the site font (browsers default to system fonts) */
+button, input, select, textarea { font-family: inherit; letter-spacing: inherit; }
+:where(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]):not([type=color]), select, textarea) {
+  color: var(--ms-ink);
+  background-color: var(--ms-surface);
+  border: 1px solid var(--ms-line-strong);
+  border-radius: var(--ms-r-sm);
+  font-size: 1rem;
+}
+:where(input, select, textarea)::placeholder { color: var(--ms-faint); opacity: 1; }
+:where(input[type=checkbox], input[type=radio]) { accent-color: var(--ms-wine); }
+:where(input[type=range]) { accent-color: var(--ms-clay); }
+input:focus, select:focus, textarea:focus {
+  border-color: var(--ms-wine);
+  box-shadow: 0 0 0 3px rgba(var(--ms-wine-rgb), .13);
+  outline: none;
+}
+label { color: var(--ms-ink-2); font-weight: 600; }
+
+/* Accessible focus ring everywhere */
+:where(button, a, [role=button], summary):focus-visible {
+  outline: 3px solid var(--ms-sand-300);
+  outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Buttons — one shape (pill), one weight, one hover logic
+   -------------------------------------------------------------------------- */
+.button, .primary-btn, .secondary-btn, .submit-button, .request-button, .post-button,
+.rq-btn, .ms-btn, .view-btn {
+  font-family: var(--ms-font-body);
+  font-weight: 600;
+  letter-spacing: .005em;
+  border-radius: var(--ms-r-pill);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color .2s var(--ms-ease), color .2s var(--ms-ease),
+              border-color .2s var(--ms-ease), transform .2s var(--ms-ease), box-shadow .2s var(--ms-ease);
+}
+.button, .primary-btn, .secondary-btn, .request-button, .post-button, .rq-btn, .ms-btn {
+  min-height: 42px;
+  line-height: 1.2;
+}
+.button:hover, .primary-btn:hover, .secondary-btn:hover, .submit-button:hover,
+.request-button:hover, .post-button:hover, .rq-btn:hover, .ms-btn:hover { transform: translateY(-1px); }
+.button:active, .primary-btn:active, .secondary-btn:active, .submit-button:active,
+.request-button:active, .post-button:active, .rq-btn:active, .ms-btn:active { transform: translateY(0); }
+
+/* Filled (primary) */
+.button-primary, .primary-btn, .submit-button, .post-button,
+.ms-btn:not(.secondary), .rq-btn:not(.secondary) {
+  background: var(--ms-wine);
+  border: 1px solid var(--ms-wine);
+  color: var(--ms-surface);
+  box-shadow: 0 6px 16px rgba(var(--ms-wine-rgb), .16);
+}
+.button-primary:hover, .primary-btn:hover, .submit-button:hover, .post-button:hover,
+.ms-btn:not(.secondary):hover, .rq-btn:not(.secondary):hover {
+  background: var(--ms-wine-700);
+  border-color: var(--ms-wine-700);
+  color: var(--ms-surface);
+  box-shadow: 0 8px 20px rgba(var(--ms-wine-rgb), .22);
+}
+
+/* Outline (secondary) */
+.button-outline, .secondary-btn, .request-button, .ms-btn.secondary, .rq-btn.secondary {
+  background: transparent;
+  border: 1px solid var(--ms-sand-300);
+  color: var(--ms-wine);
+  box-shadow: none;
+}
+.button-outline:hover, .secondary-btn:hover, .request-button:hover,
+.ms-btn.secondary:hover, .rq-btn.secondary:hover {
+  background: var(--ms-sand-100);
+  border-color: var(--ms-clay);
+  color: var(--ms-wine);
+}
+/* Plain .button (no modifier) behaves like an outline button */
+.button:not(.button-primary):not(.button-outline) { color: var(--ms-wine); }
+
+button:disabled, .button:disabled, .primary-btn:disabled, .submit-button:disabled,
+[aria-disabled=true] { opacity: .55; cursor: not-allowed; transform: none !important; box-shadow: none; }
+
+/* Toggle / filter chips share one look */
+.category, .mode, .chip, .tag, .role-chip, .view-btn, .tab, .filter-btn {
+  font-family: var(--ms-font-body);
+  font-weight: 600;
+  transition: background-color .2s var(--ms-ease), color .2s var(--ms-ease), border-color .2s var(--ms-ease);
+}
+.category:hover, .mode:hover, .view-btn:hover { background: var(--ms-sand-100); color: var(--ms-wine); }
+.category.active, .mode.active, .view-btn.active {
+  background: var(--ms-wine);
+  border-color: var(--ms-wine);
+  color: var(--ms-surface);
+}
+
+/* --------------------------------------------------------------------------
+   Cards & panels — same radius, border and elevation everywhere
+   -------------------------------------------------------------------------- */
+.stat-card:not(.progress-card), .metric-card, .rq-card, .rq-stat, .ms-card, .settings-card,
+.room-card, .project-card, .furniture-card, .provider-card, .form-card, .form-panel,
+.panel, .table-panel, .room-panel, .colors-panel, .about-panel, .updates-panel,
+.insight-panel, .concept-card, .photo-card, .chat-panel, .conversation-panel {
+  border-radius: var(--ms-r-lg);
+  border-color: var(--ms-line);
+  box-shadow: var(--ms-shadow-sm);
+}
+.room-card, .project-card, .furniture-card, .provider-card, .rq-card {
+  transition: transform .25s var(--ms-ease), box-shadow .25s var(--ms-ease);
+}
+.room-card:hover, .project-card:hover, .furniture-card:hover, .provider-card:hover, .rq-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--ms-shadow-md);
+}
+
+.modal { border-radius: var(--ms-r-lg); box-shadow: 0 24px 60px rgba(var(--ms-scrim-rgb), .28); }
+.modal-backdrop { background: rgba(var(--ms-scrim-rgb), .5); }
+
+/* Tables */
+.ms-table th, table th {
+  color: var(--ms-clay);
+  background: var(--ms-surface-2);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.ms-table td, table td { color: var(--ms-ink); }
+
+/* Progress bars */
+.ms-progress, .progress-track { background: var(--ms-sand-100); }
+.ms-progress span, .progress-fill { background: var(--ms-clay); }
+
+/* Status & pills share the semantic palette */
+.ms-status, .status, .rq-pill, .room-status {
+  font-family: var(--ms-font-body);
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+.rq-pill.pending, .status.progress   { background: var(--ms-warning-bg); color: var(--ms-warning); }
+.rq-pill.accepted, .status.completed { background: var(--ms-success-bg); color: var(--ms-success); }
+.rq-pill.rejected                    { background: var(--ms-danger-bg);  color: var(--ms-danger); }
+.status.planning                     { background: var(--ms-info-bg);    color: var(--ms-info); }
+.status.near-complete                { background: var(--ms-sand-100);   color: var(--ms-clay); }
+
+/* Marketplace badges: reuse = green, borrow = blue, exchange = clay */
+.mode-badge { font-weight: 600; letter-spacing: .01em; box-shadow: 0 3px 10px rgba(var(--ms-scrim-rgb), .18); }
+.mode-badge.reuse    { background: var(--ms-success); }
+.mode-badge.borrow   { background: var(--ms-info); }
+.mode-badge.exchange { background: var(--ms-clay); }
+
+/* Alerts / toasts */
+.ms-alert, .form-message, .status-message, .modal-feedback { font-family: var(--ms-font-body); }
+.ms-alert.error   { background: var(--ms-danger-bg);  border-color: var(--ms-danger-line);  color: var(--ms-danger); }
+.ms-alert.success { background: var(--ms-success-bg); border-color: var(--ms-success-line); color: var(--ms-success); }
+.toast { font-family: var(--ms-font-body); font-weight: 500; }
+
+/* Scrollbars */
+* { scrollbar-width: thin; scrollbar-color: var(--ms-sand-300) transparent; }
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+/* --------------------------------------------------------------------------
+   Layout rhythm — every signed-in page shares one content width & gutter
+   -------------------------------------------------------------------------- */
+:where(body) { background-color: var(--ms-bg); }
+.page, .dashboard, .ms-page, .rq-page {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(20px, 4.5vw, 72px);
+  padding-right: clamp(20px, 4.5vw, 72px);
+  box-sizing: border-box;
+}
+
+/* Native <select> inside the auth forms matches the text inputs */
+.form-content .field select {
+  width: 100%;
+  height: 57px;
+  padding: 0 19px;
+  border: 1px solid var(--ms-line-strong);
+  border-radius: 16px;
+  background: var(--ms-white);
+  color: var(--ms-ink);
+  font-size: 1rem;
+}
+
+/* Form pages (post-furniture, request-reuse, project-detail): .button = primary, .button.outline = secondary */
+.button-row .button:not(.outline):not(.button-outline) {
+  background: var(--ms-wine);
+  border: 1px solid var(--ms-wine);
+  color: var(--ms-surface);
+  box-shadow: 0 6px 16px rgba(var(--ms-wine-rgb), .16);
+}
+.button-row .button:not(.outline):not(.button-outline):hover { background: var(--ms-wine-700); border-color: var(--ms-wine-700); color: var(--ms-surface); }
+.button.outline {
+  background: transparent;
+  border: 1px solid var(--ms-sand-300);
+  color: var(--ms-wine);
+  box-shadow: none;
+}
+.button.outline:hover { background: var(--ms-sand-100); border-color: var(--ms-clay); color: var(--ms-wine); }
+
+/* Empty state for My Home rooms + "Not Started" status */
+.rooms-empty { grid-column: 1 / -1; margin: 0; padding: 22px 24px; border: 1px dashed var(--ms-sand-300); border-radius: var(--ms-r-lg); background: var(--ms-surface-2); color: var(--ms-muted); text-align: center; }
+.status.not-started { background: var(--ms-sand-100); color: var(--ms-muted); }
+
+/* Professional application review cards */
+.professional-review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px;padding:20px}
+.professional-review-card{padding:22px;border:1px solid var(--ms-line);border-radius:18px;background:var(--ms-surface)}
+.review-profile-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.review-profile-head img{width:72px;height:72px;object-fit:cover;border-radius:50%;background:var(--ms-sand-100)}
+.review-profile-head h3{margin:0;color:var(--ms-wine);font:600 1.3rem "Playfair Display",Georgia,serif}
+.review-profile-head p{margin:4px 0 8px;color:var(--ms-muted)}
+.review-portfolio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:15px 0}
+.review-portfolio figure{margin:0;min-width:0}.review-portfolio img{width:100%;height:105px;object-fit:cover;border-radius:9px}.review-portfolio figcaption{font-size:.8rem;color:var(--ms-muted);padding-top:4px}
+.review-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.ms-card .ms-lead{margin:8px 0 16px}

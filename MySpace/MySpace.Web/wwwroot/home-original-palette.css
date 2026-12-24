@@ -1,0 +1,773 @@
+/* Walnut surroundings and warm paper surfaces, drawn from the supplied palette. */
+:root{
+ --walnut:#282828;--walnut-deep:#1b1b1b;--linen:#e2e2e2;--paper:#efefef;
+ --paper-muted:#d8d8d8;--ink:#262626;--copy:#414141;--muted-ink:#575757;
+ --line-warm:#b2b2b2;--bronze:#5d5d5d;--bronze-deep:#464646;--gold-light:#c9c9c9;
+ --positive:#505050;--waiting:#5a5a5a;--negative:#535353;
+}
+body.site-experience{background:var(--walnut);color:var(--ink)}
+.site-experience .top{background:#222222f2;border-color:#6c6c6c66;color:#f3f3f3}
+.site-experience .top .drop{background:#282828}
+.site-experience .footer{background:var(--walnut-deep)}
+.site-experience :is(.section:not(#section-villa),.page,.materials-band,.styling-section){
+ background:var(--linen);color:var(--ink);border-color:var(--line-warm)
+}
+.site-experience :is(.section.tint,.section.dark:not(#section-villa)){background:#d8d8d8}
+.site-experience :is(#section-rooms.studio-rooms,.editorial-feature,.editorial-feature.is-reversed){background:var(--linen)}
+.site-experience :is(.section:not(#section-villa),.page,.materials-band) :is(.eyebrow,.section-head .eyebrow){color:var(--bronze-deep)}
+.site-experience :is(.section:not(#section-villa),.page,.materials-band) :is(.section-head p,.lede,.editorial-copy p,.materials-band p,.topic-details,.faq details p,.ai-stages p,.ai-output dd,.ai-example-input){color:var(--copy)}
+.site-experience :is(.section:not(#section-villa),.page) :is(.card,.item,.reuse-stage,.ai-stages li){
+ background:var(--paper);color:var(--ink);border-color:var(--line-warm);box-shadow:none
+}
+.site-experience :is(.section:not(#section-villa),.page) :is(.card p,.item p,.reuse-stage p,.reuse-guide>p,.reuse-modes dd,.reuse-condition,.reuse-condition strong,.reuse-modes dt,.guide-checklist ol){
+ color:var(--copy)
+}
+.site-experience :is(.section:not(#section-villa),.page,.materials-band) :is(.btn.outline,.textlink,button.outline){
+ color:var(--bronze-deep);background:#ececec;border-color:#7c7c7c
+}
+.site-experience :is(.section:not(#section-villa),.page,.materials-band) :is(.btn.outline,.textlink,button.outline):is(:hover,:focus-visible){
+ background:#cbcbcb;color:#2d2d2d
+}
+.site-experience :is(.section:not(#section-villa),.page) :is(label,.fields){color:var(--ink)}
+.site-experience :is(.section:not(#section-villa),.page) .fields :is(input:not([type=checkbox]),textarea,select){
+ background:#f7f7f7;color:var(--ink);border-color:#848484;color-scheme:light
+}
+.site-experience .notice{background:#dadada;color:var(--ink);border-color:#686868}
+.site-experience .studio-strip{background:var(--walnut);color:#eaeaea}
+.site-experience .collection-head .textlink{border-color:#858585}
+.site-experience .room-tile{background:var(--paper);border-color:var(--line-warm);color:var(--ink)}
+.site-experience .room-tile-copy small{color:var(--muted-ink)}
+.site-experience .room-tile-copy span{color:var(--bronze)}
+.site-experience .editorial-photo::after{background:none}
+.site-experience .editorial-guide .editorial-section{box-shadow:0 -12px 35px #28282824}
+.site-experience :is(.studio-hero,.feature-band,.furniture-fade,.feedback-hero,#section-villa){color:#ededed}
+.site-experience .feature-band{background:linear-gradient(110deg,#373737,#242424)}
+.site-experience .material-tile span,.site-experience .story-lead-copy p,.site-experience .story-lead-copy h3{color:#f3f3f3}
+.site-experience .reuse-stack-board .reuse-image-card{border-color:#919191}
+.site-experience .faq-editorial .section-head h2,.site-experience .faq-editorial .faq summary{color:var(--ink)}
+.site-experience .faq-editorial .faq summary::after,.site-experience .faq-editorial .faq summary:hover{color:var(--bronze-deep)}
+.site-experience .story-brief+.story-brief{border-color:#8a8a8a}
+.site-experience :is(.colour-studio-controls) :is(p,.piece-material,.eyebrow),.site-experience :is(.finish-info,.shade-control,.shade-control>span){color:var(--copy)}
+.site-experience :is(.finish-piece) :is(span,small){color:var(--ink)}
+.site-experience :is(.finish-piece,.finish-swatch)[aria-pressed=true]{background:#c8c8c8;border-color:#636363;color:#2d2d2d}
+.site-experience :is(.makeover-balcony p,.makeover-balcony .eyebrow){color:var(--copy)}
+.site-experience a:focus-visible,.site-experience button:focus-visible{outline-color:#737373}
+
+/* The reference workflows inherit the same warmer paper palette. */
+html body:not(.site-experience){
+ color-scheme:light;
+ --ms-bg:var(--linen);--ms-surface:var(--paper);--ms-surface-2:var(--paper-muted);
+ --ms-ink:var(--ink);--ms-ink-2:var(--copy);--ms-muted:var(--muted-ink);--ms-faint:#5e5e5e;
+ --ms-line:var(--line-warm);--ms-line-strong:#989898;--ms-line-soft:#c7c7c7;
+ --ms-wine:var(--bronze);--ms-wine-700:var(--bronze-deep);--ms-clay:var(--bronze-deep);
+ --ms-rose:#5f5f5f;--ms-tan:#8e8e8e;--ms-sand-100:#dbdbdb;--ms-sand-200:#cecece;--ms-sand-300:#828282;
+ --ms-bg-rgb:226,226,226;--ms-surface-rgb:239,239,239;
+ --workspace-ink:var(--ink);--workspace-copy:var(--copy);--workspace-muted:var(--muted-ink);
+ --workspace-surface:var(--paper);--workspace-line:var(--line-warm);--workspace-accent:var(--bronze-deep);
+ --m-bg:var(--linen);--m-card:var(--paper);--m-card-2:#dedede;
+ --m-ink:var(--ink);--m-ink-2:var(--copy);--m-mute:var(--muted-ink);--m-line:var(--line-warm);
+ --m-wine:var(--bronze);--m-wine-2:var(--bronze-deep);--m-accent:var(--bronze);
+ --m-rose:#cdcdcd;--m-rose-2:#dedede;--m-tile:#cecece;--m-sand:#d8d8d8;--m-sand-ink:#464646;
+ background:var(--linen);color:var(--ink)
+}
+html body:not(.site-experience) :is(.topbar,.navbar,.site-header){
+ background:var(--paper);border-color:var(--line-warm);color:var(--ink)
+}
+html body:not(.site-experience) :is(.main-nav,.nav-links) a:not(.ms-btn){color:var(--copy)!important}
+html body:not(.site-experience) :is(.main-nav,.nav-links) a.active{color:var(--bronze-deep)!important}
+html body:not(.site-experience) :is(.form-panel,.login-card,.ms-card,.pp-card,.room-card,.project-card,.provider-card,.stat-card,.billing-panel,.concept-card,.room-panel,.colors-panel,.table-panel,.settings-card,.modal,.panel){
+ background-color:var(--paper);color:var(--ink);border-color:var(--line-warm);box-shadow:0 5px 17px #34343412
+}
+html body:not(.site-experience) :is(.form-panel .form-heading,.form-panel label,.form-panel p,.field label,.ms-field label,.pp-grid label,.settings-form label){
+ color:var(--copy)
+}
+html body:not(.site-experience) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not(:where(.search-box input,.msm-search input)),textarea,select){
+ background:#f8f8f8!important;color:var(--ink)!important;border-color:#989898!important;color-scheme:light
+}
+html body:not(.site-experience) :is(input,textarea)::placeholder{color:#666666!important}
+html body:not(.site-experience) :is(.primary-btn,.submit-button,.billing-button:not(.secondary),.ms-btn:not(.secondary),.button-primary,.btn-primary){
+ background:var(--bronze-deep)!important;color:#f6f6f6!important;border-color:var(--bronze-deep)!important
+}
+html body:not(.site-experience) :is(.secondary-btn,.button-outline,.ms-btn.secondary,.billing-button.secondary,.row-actions){
+ background:#e6e6e6;color:var(--bronze-deep);border-color:#909090
+}
+html body:not(.site-experience) :is(.dashboard,.ms-page,main) :is(h1,h2,h3){color:var(--ink)}
+html body:not(.site-experience) :is(.dashboard,.ms-page,main) :is(.subtitle,.ms-lead,.ms-note,.pp-hint,.notice,.empty-state){color:var(--copy)}
+html body:not(.site-experience) :is(.profile-card,.provider-card,.project-card,.room-card,.ms-card,.pp-card,.stat-card,.insight-panel,.table-panel,.billing-panel) :is(p,dd,dt,td):not([class*="status"]){color:var(--copy)}
+html body:not(.site-experience):is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading :is(h1,.subtitle,.eyebrow,.welcome-text){color:#f3f3f3!important}
+html body:not(.site-experience) .visual-copy :is(h1,h2,p){color:#f3f3f3!important}
+html body:not(.site-experience):is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) :is(.stat-card,.room-panel,.colors-panel,.concept-card){
+ background:var(--paper);border-color:var(--line-warm)
+}
+html body:not(.site-experience):is(:has(#expenseForm),:has(#requestRows)) :is(.ms-grid>.ms-card,#profileBanner){background:var(--paper);border-color:var(--line-warm)}
+html body:not(.site-experience):is(:has(#expenseForm),:has(#requestRows)) .ms-grid>.ms-card strong{color:var(--bronze-deep)}
+html body:not(.site-experience) :is(.status,.ms-status,.status-badge,.plan-directory-badge){background:#d8d8d8;color:#454545}
+html body:not(.site-experience) :is(.status,.ms-status,.status-badge,.rq-status-note):is(.completed,.accepted,.approved,.success){background:#e8e8e8;color:var(--positive)}
+html body:not(.site-experience) :is(.status,.ms-status,.status-badge,.rq-status-note):is(.pending,.planning,.progress,.near-complete){background:#e6e6e6;color:var(--waiting)}
+html body:not(.site-experience) :is(.status,.ms-status,.status-badge,.rq-status-note):is(.rejected,.declined,.danger){background:#e2e2e2;color:var(--negative)}
+html body:not(.site-experience).msm{
+ --records-row:#efefef;--records-alt:#e5e5e5;--records-hover:#d2d2d2;--records-header:#d4d4d4;
+ --records-ink:#262626;--records-head-ink:#2b2b2b;--records-line:#afafaf;
+ background:var(--linen)!important
+}
+html body:not(.site-experience).msm .sidebar{background:var(--walnut)!important;border-color:#5d5d5d!important;color:#eeeeee!important}
+html body:not(.site-experience).msm .sidebar :is(a:not(.msm-queue),a.active,.brand strong,.brand span,.nav-group-label,.side-bottom){color:#e7e7e7!important}
+html body:not(.site-experience).msm .msm-pill{background:#4f4f4f}
+html body:not(.site-experience).msm :is(.panel,.table-panel,.stat-card,.topbar,.insight-panel,.insight-action,.insight-kpi){background:var(--paper)!important;border-color:var(--line-warm)!important;color:var(--ink)!important}
+html body:not(.site-experience).msm :is(.insight-kpi:nth-child(3),.insight-action){background:#dadada!important}
+html body:not(.site-experience).msm :is(.topbar p,.panel p,.activity-row small,.stat-card span,.table-panel td,.insight-action small){color:var(--copy)!important}
+html body:not(.site-experience).msm .table-panel tbody td{color:var(--records-ink)!important}
+html body:not(.site-experience).msm :is(.table-wrap,.billing-table-wrap) .row-actions{background:#e0e0e0;color:var(--bronze-deep);border-color:#878787}
+html body:not(.site-experience).msm :is(.table-wrap,.billing-table-wrap) .row-actions:hover{background:#cbcbcb;color:var(--ink)}
+html body:not(.site-experience).msm .quick-actions a{background:#e2e2e2;color:var(--bronze-deep);border-color:#8c8c8c}
+html body:not(.site-experience) :focus-visible{outline:2px solid #656565;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+
+
+
+.site-experience .material-tile span,.site-experience .feedback-card,.site-experience .feedback-card h3{
+ color:#f2f2f2;
+}
+.site-experience :is(.feature-controls,.feedback-controls) .outline{
+ color:#f2f2f2;border-color:#a0a0a0;background:#2c2c2c
+}
+.site-experience :is(.feature-controls,.feedback-controls) .outline:hover{background:#404040}
+html body:not(.site-experience) :is(.topbar,.navbar,.site-header) .brand,
+html body:not(.site-experience) :is(.topbar,.navbar,.site-header) .brand span{
+ color:var(--bronze-deep)!important;
+}
+html body:not(.site-experience) :is(.topbar,.navbar,.site-header) .brand-mark{color:var(--bronze);fill:currentColor}
+html body:not(.site-experience) .msm-search,
+html body:not(.site-experience) .table-head input{border-color:#989898}
+/* Keep the current workflow step explicit and align the native detail pages. */
+html body:not(.site-experience) .workspace-journey{
+ display:flex;gap:.45rem;padding:.5rem 0;margin-block:.3rem 1rem;
+ scrollbar-color:#858585 #dfdfdf
+}
+html body:not(.site-experience) .workspace-journey a{
+ min-height:36px;display:inline-flex;align-items:center;
+ color:var(--copy);border:1px solid #a7a7a7;border-radius:3px;background:#e6e6e6
+}
+html body:not(.site-experience) .workspace-journey a[aria-current=step]{
+ color:#f5f5f5;background:var(--bronze-deep);border-color:var(--bronze-deep)
+}
+html body:not(.site-experience) .workspace-journey a:focus-visible{
+ outline:2px solid var(--bronze);outline-offset:2px
+}
+html body:not(.site-experience) #dynamicProviderPage .profile-hero{
+ background:var(--paper);border:1px solid var(--line-warm);border-radius:7px;overflow:hidden
+}
+html body:not(.site-experience) #dynamicProviderPage .hero-cover{
+ background:linear-gradient(100deg,#282828e8,transparent 81%),url("experience/assets/portfolio-wadi.jpg") 64% 48%/cover;
+ height:clamp(175px,23vw,305px)
+}
+html body:not(.site-experience) #dynamicProviderPage .profile-summary{
+ background:var(--paper);color:var(--ink);padding-bottom:1rem
+}
+html body:not(.site-experience) #dynamicProviderPage .profile-info :is(.role,#providerBio){
+ color:var(--copy)
+}
+html body:not(.site-experience) #dynamicProviderPage .profile-layout .panel{
+ border:1px solid var(--line-warm);border-radius:6px;background:var(--paper)
+}
+html body:not(.site-experience):has(#furnitureGrid) .page-heading{
+ background:var(--paper);padding:clamp(1.4rem,3vw,3rem);border:1px solid var(--line-warm);
+ border-left:4px solid #7a7a7a;border-radius:5px
+}
+html body:not(.site-experience) #furnitureGrid .furniture-card{
+ background:var(--paper);border:1px solid var(--line-warm);border-radius:6px;box-shadow:none
+}
+html body:not(.site-experience) #furnitureGrid .furniture-photo{background:#d3d3d3}
+html body:not(.site-experience) #furnitureGrid .furniture-photo img{object-fit:contain}
+html body:not(.site-experience) #furnitureGrid .furniture-meta{color:var(--copy)}
+html body:not(.site-experience) #furnitureGrid .request-button{
+ background:var(--bronze-deep);color:#f5f5f5;border-color:var(--bronze-deep);border-radius:4px
+}
+@media(max-width:680px){
+ html body:not(.site-experience) .workspace-journey a{min-height:44px}
+ html body:not(.site-experience) #dynamicProviderPage .hero-cover{height:160px}
+}
+/* Keep workspace copy on paper and show the photograph at its original brightness. */
+html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading{
+ position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1rem;
+ min-height:clamp(285px,26vw,380px);padding:clamp(1.35rem,3.5vw,3.5rem);
+ padding-inline-end:calc(49% + 1.5rem);background:var(--paper);
+ border:1px solid var(--line-warm);border-radius:8px;overflow:hidden
+}
+html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading::after{
+ content:"";position:absolute;inset:0 0 0 51%;
+ background:var(--workspace-photo) var(--workspace-focus,center)/cover no-repeat;pointer-events:none
+}
+html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading :is(h1,.subtitle,.eyebrow,.welcome-text,p){
+ color:var(--ink)!important;text-shadow:none
+}
+html:root body:has(#roomsGrid) .dashboard>.page-heading{
+ --workspace-photo:url("experience/assets/collection-living.jpg");--workspace-focus:55% center
+}
+html:root body:has(#designRoomSelect) main>.page-heading{
+ --workspace-photo:url("experience/assets/fresh-sage-kitchen.jpg");--workspace-focus:50% center
+}
+html body:not(.site-experience) #dynamicProviderPage .hero-cover{
+ background-image:url("experience/assets/portfolio-wadi.jpg")
+}
+@media(max-width:720px){
+ html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading{
+  min-height:0;padding:1.25rem;padding-top:calc(clamp(155px,48vw,245px) + 1.25rem)
+ }
+ html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading::after{
+  inset:0 0 auto;height:clamp(155px,48vw,245px)
+ }
+}
+html body:not(.site-experience) :is(.ms-card,.pp-card,.room-card,.project-card,.provider-card,.stat-card,.concept-card,.room-panel,.colors-panel,.settings-card,.panel){
+ background-image:none;color:var(--ink)
+}
+html body:not(.site-experience) :is(.ms-card,.pp-card,.room-card,.project-card,.provider-card,.stat-card,.concept-card,.room-panel,.colors-panel,.settings-card) :is(.eyebrow,.stat-label,.stat-value,small,.muted,.welcome-text){
+ color:var(--muted-ink);opacity:1
+}
+html body:not(.site-experience) .stats-grid .stat-card{background:var(--paper);color:var(--ink)}
+html body:not(.site-experience) .stats-grid .stat-card strong{color:var(--bronze-deep)}
+.site-experience :is(.section:not(#section-villa),.page) :is(.card,.item,.room-tile,.finish-piece) :is(h3,h4){color:var(--ink)}
+html body:not(.site-experience) :is(.card-photo,.furniture-photo,.room-photo) img{filter:none}
+/* Directory badges and quotes use the same high-contrast palette as their cards. */
+html body:not(.site-experience) :is(.provider-card,#providerTags) .tag{
+ background:#e5e5e5;color:#363636;border:1px solid #a7a7a7;font-weight:600
+}
+html body:not(.site-experience) .provider-card .hourly-rate{
+ background:#f4f4f4;color:#292929;border:1px solid #a0a0a0;font-weight:700;
+ font-variant-numeric:tabular-nums
+}
+html body:not(.site-experience) .tools-nav-banner{
+ background:var(--paper);border:1px solid var(--line-warm);
+ border-inline-start:3px solid var(--bronze);border-radius:8px
+}
+html body:not(.site-experience) .tools-nav-banner strong{color:var(--ink)}
+html body:not(.site-experience) .tools-nav-banner p{color:var(--copy);font-size:.875rem}
+html body:not(.site-experience) .workspace-journey a{border-radius:6px;min-height:40px}
+html body:not(.site-experience) #workspaceNavigation a{
+ border-radius:6px;border:1px solid transparent;text-decoration:none
+}
+html body:not(.site-experience) #workspaceNavigation a:hover{background:#e6e6e6}
+html body:not(.site-experience) #workspaceNavigation a[aria-current=page]{
+ background:#dadada;color:#353535!important;border-color:#929292;font-weight:650;
+ box-shadow:none
+}
+@media(max-width:680px){
+ html body:not(.site-experience) :is(#workspaceNavigation,.workspace-journey) a{min-height:44px;align-content:center}
+}
+/* Reveal the projects room gradually beside the headline. */
+html:root body:has(#projectsList) main>.page-heading{
+ --workspace-photo:url("experience/assets/room-living-cover.jpg");
+ --workspace-focus:right 62%;
+}
+html:root body:has(#projectsList) main>.page-heading::after{
+ inset-inline-start:41%;
+ mask-image:linear-gradient(to right,transparent 14%,#000 75%);
+}
+@media(max-width:720px){
+ html:root body:has(#projectsList) main>.page-heading::after{
+  inset-inline-start:0;
+  background-position:right 63%;
+  mask-image:linear-gradient(to bottom,#000 48%,transparent 100%)
+ }
+}
+/* Slow camera movement behind a stationary glass veil. */
+html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading{
+ isolation:isolate
+}
+html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading::after{
+ inset-inline-start:35%;z-index:-2;
+ mask-image:linear-gradient(to right,transparent 18%,#000 76%);
+ transform-origin:right center
+}
+html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading::before{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(115deg,transparent 42%,#f8f8f814 73%,#f8f8f807);
+ box-shadow:inset 0 1px 0 #f8f8f855,inset 0 -1px 0 #f8f8f82e
+}
+@keyframes workspace-photo-drift{
+ from{transform:scale(1)}
+ to{transform:scale(1.07)}
+}
+@media(prefers-reduced-motion:no-preference){
+ html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading::after{
+  animation:workspace-photo-drift 24s ease-in-out infinite alternate
+ }
+}
+@media(max-width:720px){
+ html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading::after{
+  inset-inline-start:0;mask-image:linear-gradient(to bottom,#000 48%,transparent);
+  transform-origin:center top
+ }
+ html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading::before{
+  background:linear-gradient(155deg,#f8f8f821,transparent 45%)
+ }
+}
+/* Compact workspace banners keep more of the page visible. */
+html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading{
+ min-height:clamp(215px,21vw,290px);padding-block:clamp(1.2rem,2.1vw,2rem);gap:.7rem
+}
+html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading h1{
+ font-size:clamp(2.15rem,4.2vw,4rem);margin-block:.2em .32em
+}
+html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading :is(.workspace-page-actions,p){
+ margin-block:.35rem
+}
+@media(max-width:720px){
+ html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading{
+  --banner-mobile-photo:clamp(105px,34vw,160px);
+  min-height:0;padding-top:calc(var(--banner-mobile-photo) + .5rem)
+ }
+ html:root body:is(:has(#roomsGrid),:has(#designRoomSelect),:has(#projectsList),:has(#providerGrid)) main>.page-heading::after{
+  height:var(--banner-mobile-photo)
+ }
+}
+/* Compact glass actions in the shared MySpace palette. */
+html:root body :is(button,a.btn,a.textlink,a.ms-btn,a.button,a.billing-button,a.primary-btn,a.secondary-btn,a.button-primary,a.button-outline,a[role=button],.workspace-journey a):not(.msm-pro-hide){
+ --glass-base:linear-gradient(145deg,#fafafa,#d9d9d9);
+ --glass-hover:linear-gradient(145deg,#fbfbfb,#c6c6c6);
+ --glass-ink:#363636;
+ border-color:transparent !important;
+ border-radius:9px !important;
+ box-shadow:inset 0 1px 0 #f9f9f9c9,0 2px 5px #30303020;
+ background:linear-gradient(112deg,transparent 36%,#f8f8f84d 50%,transparent 64%) right/260% 100%,var(--glass-base) !important;
+ color:var(--glass-ink) !important;
+ min-height:36px;
+ font-size:.83rem !important;
+ transition:background-position .58s ease,box-shadow .2s ease
+}
+html:root body :is(button,a.btn,a.textlink,a.ms-btn,a.button,a.billing-button,a.primary-btn,a.secondary-btn,a.button-primary,a.button-outline,a[role=button],.workspace-journey a):not(.msm-pro-hide):not(:disabled):hover{
+ background:linear-gradient(112deg,transparent 36%,#f8f8f84d 50%,transparent 64%) left/260% 100%,var(--glass-hover) !important;
+ box-shadow:inset 0 1px 0 #f9f9f9c9,0 3px 9px #30303029
+}
+html:root body :is(button,.btn,.textlink,.ms-btn,.button,.billing-button,.primary-btn,.secondary-btn,.button-primary,.button-outline,.workspace-journey a):not(.msm-pro-hide){
+ padding-block:.44rem
+}
+html:root body :is(.primary-btn,.submit-button,.button-primary,.btn-primary,.btn:not(.outline,.secondary),.ms-btn:not(.secondary),.billing-button:not(.secondary),.workspace-journey a[aria-current=step],button[aria-pressed=true],button[type=submit]):not(.msm-pro-hide,.finish-piece){
+ --glass-base:linear-gradient(145deg,#5e5e5e,#3c3c3c);
+ --glass-hover:linear-gradient(145deg,#525252,#323232);
+ --glass-ink:#f9f9f9
+}
+html:root body :is(button,a.button,a.btn):is(.danger,.btn-danger,.button-danger,[data-action=delete]){
+ --glass-base:linear-gradient(145deg,#f2f2f2,#d8d8d8);
+ --glass-hover:linear-gradient(145deg,#ebebeb,#c6c6c6);
+ --glass-ink:#444444
+}
+body button:disabled{opacity:.65;cursor:default}
+html:root body :is(button,a.btn,a.ms-btn,a.button,a.billing-button,.workspace-journey a):focus-visible{
+ outline:2px solid #686868;outline-offset:3px
+}
+@media(pointer:coarse){
+ html:root body :is(button,a.btn,a.textlink,a.ms-btn,a.button,a.billing-button,a.primary-btn,a.secondary-btn,a.button-primary,a.button-outline,a[role=button],.workspace-journey a):not(.msm-pro-hide){min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){
+ html:root body :is(button,a.btn,a.textlink,a.ms-btn,a.button,a.billing-button,a.primary-btn,a.secondary-btn,a.button-primary,a.button-outline,a[role=button],.workspace-journey a){transition:none}
+}
+/* Messages uses light paper surfaces and a distinct conversation pane. */
+html body .messenger{background:#f6f6f6;color:var(--ink);border:1px solid var(--line-warm)}
+html body .messenger :is(.chat-panel,.messages){background:#f6f6f6;color:var(--ink)}
+html body .messenger :is(.conversation-panel,.chat-header,.message-form,.search-area){background:#e8e8e8;color:var(--ink);border-color:var(--line-warm)}
+html body .messenger .search-box{background:#f8f8f8;border-color:#9d9d9d;color:var(--copy)}
+html body .messenger .search-box input{background:transparent!important}
+html body .messenger :is(.empty-state,.conversation-preview,.person-details p,#activeStatus,.message-time,.workflow-note){color:var(--copy)}
+html body .messenger .conversation-list>.empty-state{padding:1rem;margin:0}
+html body .messenger .person-avatar{background:#5e5e5e;color:#f9f9f9}
+html:root body .messenger button.conversation{background:#f0f0f0!important;color:var(--ink)!important;box-shadow:none}
+html:root body .messenger button.conversation:is(:hover,.selected){background:#d5d5d5!important}
+html body .messenger .bubble{background:#e3e3e3;color:var(--ink);border-color:var(--line-warm)}
+html body .messenger .sent .bubble{background:#4b4b4b;color:#f8f8f8;border-color:#4b4b4b}
+html body .messenger .chat-attachment{background:#f1f1f1;color:var(--bronze-deep);border-color:var(--line-warm)}
+/* Account settings use the same paper, walnut, and bronze palette. */
+html body .settings-sidebar{display:flex;flex-direction:column;gap:.4rem}
+html body .settings-card{background:var(--paper);border:1px solid var(--line-warm);color:var(--ink)}
+html:root body .settings-sidebar .side-link.active{
+ --glass-base:linear-gradient(145deg,#5e5e5e,#3c3c3c);
+ --glass-hover:linear-gradient(145deg,#525252,#323232);
+ --glass-ink:#f9f9f9;
+ font-weight:700
+}
+html:root body .settings-sidebar #sideLogout{
+ --glass-base:linear-gradient(145deg,#fafafa,#d9d9d9);
+ --glass-hover:linear-gradient(145deg,#fbfbfb,#c6c6c6);
+ --glass-ink:#363636
+}
+html body .settings-card .role-chip{
+ background:#d9d9d9;color:#393939;border:1px solid #afafaf;font-weight:600
+}
+html body .settings-card .profile-avatar{background:#5c5c5c;color:#f7f7f7}
+html body .settings-card .avatar-upload{background:#e6e6e6;color:#3c3c3c;border:2px solid var(--paper)}
+html body :is(.settings-card .panel-divider,.settings-sidebar .side-divider){background:var(--line-warm);height:1px;border:0}
+html body .settings-card :is(.profile-identity p,.field label,.feedback){color:var(--copy)}
+/* The approved Messages layout. Keep the existing conversation and composer controls. */
+body:has(.messenger) main.page{font-family:"Segoe UI",Arial,sans-serif}
+.messages-banner{position:relative;isolation:isolate;overflow:hidden;background:var(--paper);padding:22px 28px;border-radius:18px;margin-block:12px 20px}
+.messages-banner::before{content:"";position:absolute;z-index:-1;inset:0 0 0 41%;background:url("experience/assets/portfolio-wadi.jpg") 75% 54%/cover;mask-image:linear-gradient(to right,transparent,#000 76%)}
+html body main .messages-banner h1{font:500 clamp(34px,4vw,50px)/1.1 "Segoe UI",Arial,sans-serif;letter-spacing:-.05em;margin:0}
+.messages-banner p{max-width:36ch;margin:8px 0 0;color:var(--copy)}
+html body .messenger{background:transparent;border:0;box-shadow:none;gap:16px;grid-template-columns:minmax(225px,27%) minmax(0,1fr)}
+html body .messenger :is(.conversation-panel,.chat-panel){background:#f7f7f7;border:1px solid #cccccc;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px #3a3a3a0c}
+html body .messenger :is(.search-area,.chat-header,.message-form,.messages){background:#f7f7f7}
+.messenger .search-area h2{font:650 15px/1.4 "Segoe UI",Arial,sans-serif;margin:0 0 10px}
+.messenger :is(#activeName,.conversation-copy strong){font:600 16px/1.3 "Segoe UI",Arial,sans-serif;letter-spacing:-.02em}
+html:root body .messenger button.conversation:is(.selected,:not(.selected)){background:transparent!important;position:relative;box-shadow:none;padding-inline-end:23px}
+.messenger .conversation.selected::after{content:"";position:absolute;inset-inline-end:12px;top:50%;translate:0 -50%;width:6px;height:6px;border-radius:50%;background:#7e7e7e}
+.messenger .message-form button[type=submit]{width:auto;min-width:69px;padding-inline:.8rem;white-space:nowrap}
+@media(max-width:650px){
+ html body .messenger{grid-template-columns:1fr}
+ .messages-banner{padding-top:115px}
+ .messages-banner::before{inset:0 0 auto;height:110px;mask-image:linear-gradient(#000 36%,transparent)}
+}
+/* Search wrappers own the surface and focus ring; the input supplies text. */
+html:root body :is(.search-box,.msm-search){
+ background:#f8f8f8;border:1px solid #989898;border-radius:10px;
+ color:var(--copy);box-shadow:none;min-width:0
+}
+html:root body :is(.search-box,.msm-search):focus-within{
+ outline:2px solid #686868;outline-offset:2px
+}
+html:root body :is(.search-box,.msm-search) input:is([type=search], [type=text]){
+ background:transparent!important;border:0!important;border-radius:0!important;
+ outline:none!important;box-shadow:none!important;min-width:0;color:var(--ink)!important
+}
+/* Compact account actions in the signed-in navbar. */
+html body .nav-actions:has(#workspaceLogout){gap:clamp(.35rem,1vw,.75rem)}
+html:root body .nav-actions :is(.notification-shortcut,#workspaceLogout){
+ padding-inline:.7rem;min-height:36px;white-space:nowrap;font-weight:550
+}
+html:root body .nav-actions .notification-shortcut{
+ --glass-base:linear-gradient(145deg,#fbfbfb,#e2e2e2);
+ --glass-hover:linear-gradient(145deg,#fbfbfb,#d0d0d0)
+}
+html:root body .nav-actions #workspaceLogout{
+ --glass-base:linear-gradient(145deg,#5e5e5e,#3c3c3c);
+ --glass-hover:linear-gradient(145deg,#525252,#323232);
+ --glass-ink:#f9f9f9
+}
+html body .nav-actions .workspace-account{
+ display:inline-flex;align-items:center;gap:.36rem;min-width:0;min-height:36px;
+ padding-inline:.24rem;color:var(--bronze-deep);font-weight:650;text-decoration:none
+}
+html body .nav-actions .workspace-account::before{
+ content:"";width:12px;height:14px;flex:none;
+ background:radial-gradient(circle at 50% 23%,currentColor 0 2px,transparent 2.5px),
+ radial-gradient(ellipse 5px 4px at 50% 82%,currentColor 0 90%,transparent 100%)
+}
+html body .nav-actions .workspace-account:hover{text-decoration:underline;text-underline-offset:3px}
+@media(pointer:coarse){
+ html:root body .nav-actions :is(.notification-shortcut,#workspaceLogout,.workspace-account){min-height:44px}
+}
+/* Shared corner system across the public site, workspaces, and admin. */
+:root{--radius-card:34px;--radius-control:20px;--radius-media:28px}
+html:root body :is(.card,[class$="-card"],[class*="-card "],.panel,[class$="-panel"],[class*="-panel "],.item,.room-tile,.material-tile,.reuse-stage,.editorial-feature,.editorial-photo,.page-heading,.messages-banner,.messenger,.tools-nav-banner,.insight-action,.insight-kpi,.record-dialog,dialog,.modal,.table-wrap,.billing-table-wrap):not(.msm-pro-hide){
+ border-radius:var(--radius-card)!important
+}
+html:root body :is(.card,.room-tile,.material-tile,.reuse-image-card,.project-card,.furniture-card,.provider-card,.room-card,.room-type-card,.photo-card,.editorial-photo,.profile-hero,.table-wrap,.billing-table-wrap){
+ overflow:hidden
+}
+html:root body :is(.table-wrap,.billing-table-wrap){overflow:auto}
+html:root body :is(.editorial-photo,.card-photo,.furniture-photo,.room-photo,.hero-cover,.makeover-media,.finish-preview){
+ border-radius:var(--radius-media)
+}
+html:root body :is(button,a.btn,a.textlink,a.ms-btn,a.button,a.billing-button,a.primary-btn,a.secondary-btn,a.button-primary,a.button-outline,a[role=button],.workspace-journey a,.search-box,.msm-search,input:not([type=checkbox],[type=radio],[type=range],[type=file]),textarea,select):not(.msm-pro-hide){
+ border-radius:var(--radius-control)!important
+}
+html:root body :is(.search-box,.msm-search) input{border-radius:0!important}
+html:root body :is(.avatar,.user-avatar,.person-avatar,.profile-avatar,.provider-avatar,.avatar-upload){border-radius:50%!important}
+@media(max-width:650px){
+ :root{--radius-card:27px;--radius-control:17px;--radius-media:22px}
+}
+html:root body :is(button,a.btn,a.textlink,a.ms-btn,a.button,a.billing-button,a.primary-btn,a.secondary-btn,a.button-primary,a.button-outline,a[role=button],.workspace-journey a):not(.msm-pro-hide){
+ border-radius:999px!important
+}
+html:root body .nav-actions .notification-shortcut{
+ position:relative;display:inline-grid;place-items:center;aspect-ratio:1;
+ padding:0;min-width:36px;min-height:36px;flex:none
+}
+.nav-actions .notification-shortcut[data-unread]::after{
+ content:"";position:absolute;top:5px;right:5px;width:7px;height:7px;
+ background:#626262;border:1px solid #f5f5f5;border-radius:50%
+}
+@media(pointer:coarse){
+ html:root body .nav-actions .notification-shortcut{min-width:44px;min-height:44px}
+}
+/* Native keyboard and touch behavior with a styled picker where available. */
+html:root body #sortSelect{
+ font:550 .9rem/1.4 "DM Sans","Segoe UI",sans-serif;
+ min-height:44px;padding:.62rem .9rem;background:#f8f8f8!important;
+ color:#363636!important;border:1px solid #989898!important;
+}
+@supports (appearance:base-select){
+ html:root body #sortSelect,html:root body #sortSelect::picker(select){appearance:base-select}
+ html:root body #sortSelect::picker(select){
+  margin-block:.4rem;padding:.36rem;border:1px solid #b5b5b5;border-radius:17px;
+  background:#fbfbfb;color:#363636;box-shadow:0 12px 28px #34343426
+ }
+ html:root body #sortSelect::picker-icon{color:#626262}
+ html:root body #sortSelect option{
+  padding:.65rem .8rem;border-radius:11px;font:500 .9rem/1.4 "DM Sans","Segoe UI",sans-serif
+ }
+ html:root body #sortSelect option:is(:hover,:focus-visible){background:#e3e3e3}
+ html:root body #sortSelect option:checked{background:#d3d3d3;color:#2f2f2f;font-weight:650}
+ html:root body #sortSelect option::checkmark{color:#515151}
+}
+/* Keep the existing add-room glyph visible on its dark circular badge. */
+html:root body .add-room-card .add-room-icon{
+ display:inline-grid;place-items:center;width:38px;height:38px;flex:none;
+ border-radius:50%;background:var(--bronze-deep);color:#f9f9f9!important;
+ font:600 25px/1 "Segoe UI",Arial,sans-serif;opacity:1
+}
+/* Alternate full-width home sections while keeping their content gutters. */
+.site-experience.studio-home{background:#f7f7f7}
+.studio-home #main [data-home-tone]{
+ --home-surface:#f7f7f7;--home-heading:#262626;--home-copy:#414141;--home-detail:#4f4f4f;
+ margin-inline:0;color:var(--home-heading)
+}
+.studio-home #main [data-home-tone=walnut]{
+ --home-surface:#2a2a2a;--home-heading:#f6f6f6;--home-copy:#e0e0e0;--home-detail:#c6c6c6
+}
+.studio-home #main [data-home-tone]:not(#section-villa),
+.studio-home #main [data-home-tone] .editorial-feature{
+ background:var(--home-surface);border-color:#91919140
+}
+.studio-home #main [data-home-tone] :is(h2,.studio-heading,.editorial-copy,.feature-copy,.furniture-fade-copy,.room-tile-copy strong,.studio-strip a){
+ color:var(--home-heading)
+}
+.studio-home #main [data-home-tone] :is(.eyebrow,.topic-details,.studio-symbol){color:var(--home-detail)}
+.studio-home #main [data-home-tone] :is(.section-head p,.editorial-copy p,.furniture-fade-copy p,.feature-copy p,.materials-band p,.lede,.makeover-balcony p,.reuse-guide>p,.reuse-modes dt,.reuse-modes dd,.reuse-condition,.reuse-condition strong,.faq details p,.ai-example-input,.ai-output dd,.guide-checklist ol,.studio-strip small){
+ color:var(--home-copy)
+}
+.studio-home #main [data-home-tone] :is(.card,.item,.room-tile,.ai-stages li,.reuse-stage,.feedback-card,.material-tile,.story-lead){
+ --home-heading:#262626;--home-copy:#414141;--home-detail:#4f4f4f
+}
+.studio-home #main [data-home-tone] .faq summary{color:var(--home-heading)}
+.studio-home #main [data-home-tone=walnut] :is(label,.shade-control,.finish-info,.colour-studio-controls p){color:var(--home-copy)}
+.studio-home #main [data-home-tone] :is(.room-tile,.material-tile,.story-lead,.feedback-card) :is(.eyebrow,p,small){color:inherit}
+.studio-home #main #section-villa{
+ --home-heading:#f6f6f6;--home-copy:#e0e0e0;--home-detail:#c6c6c6
+}
+/* The backdrop reaches the page edges; content keeps its own layout. */
+.site-experience.studio-home #main,
+.site-experience.studio-home #main > .editorial-guide,
+.site-experience.studio-home #main [data-home-tone]{
+ width:100%;max-width:none;margin-inline:0
+}
+.site-experience.studio-home #main [data-home-tone]{border-inline:0}
+.studio-home #main .studio-strip[data-home-tone] :is(a,strong){color:var(--home-heading)}
+.studio-home #main .studio-strip[data-home-tone] small{color:var(--home-copy)}
+@keyframes home-copy-slide{from{transform:translateY(12px)}to{transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){
+ .studio-home #main .editorial-feature.is-visible .editorial-copy{animation:home-copy-slide .45s var(--ease-out) both}
+}
+/* Square, edge-to-edge photo surfaces on the home page. */
+html body.site-experience.studio-home #main :is(img,video,.editorial-photo,.feature-visual,.furniture-fade-photo,.material-tile,.reuse-image-card,.story-lead,.makeover-media){
+ border-radius:0!important
+}
+html body.site-experience.studio-home #main :is(.room-tile,.card,.item):has(>img){
+ border-start-start-radius:0!important;border-start-end-radius:0!important
+}
+html body.site-experience.studio-home #main :is(.editorial-photo,.feature-visual,.material-tile,.room-tile,.reuse-image-card,.story-lead)>img{
+ display:block;width:100%;object-fit:cover
+}
+html body.site-experience.studio-home #main .editorial-photo>img{
+ height:100%;max-height:none
+}
+/* Extend image-led home layouts to the edge on wide screens. */
+html body.site-experience.studio-home #main :is(.editorial-section,.feature-band)>.wrap{
+ width:100%;max-width:none;margin-inline:0
+}
+/* Keep the topic links legible over the alternating walnut bands. */
+.studio-home #main [data-home-tone=walnut] .topic-details>li{color:#fff}
+.studio-home #main [data-home-tone=walnut] .section-head .eyebrow{color:var(--home-detail)}
+
+html:root body.site-experience .finish-colours .finish-swatch[aria-pressed=true]{
+ --glass-ink:#f6f6f6;box-shadow:inset 0 0 0 1px #c3c3c3,0 2px 6px #1a1a1a38
+}
+.studio-home #main [data-home-tone=walnut] .shade-control>span{color:var(--home-copy)}
+
+/* Daylight villa film and a compact cool-toned glass caption. */
+.studio-home #main #section-villa{
+ position:relative;isolation:isolate;overflow:hidden;display:grid;align-items:center;
+ min-height:clamp(430px,43vw,700px);
+ background:#4f4f4f url("experience/assets/villa-orbit-poster.jpg") center 52%/cover no-repeat
+}
+.studio-home #section-villa .villa-motion{
+ position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 52%;pointer-events:none
+}
+.studio-home #main #section-villa::after{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,.36) 29%,rgba(0,0,0,.10) 54%,transparent 69%);
+}
+.studio-home #section-villa .villa-glass{
+ max-width:min(580px,100%);
+ padding-block:clamp(18px,3vw,40px);
+ --home-heading:#fbfbfb;--home-copy:#f7f7f7;--home-detail:#ebebeb;
+ background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;
+ text-shadow:0 2px 10px #000a
+}
+.studio-home #section-villa .villa-glass .section-head{margin-bottom:1rem}
+.studio-home #section-villa .villa-glass .eyebrow{color:var(--home-detail)}
+.studio-home #section-villa .villa-motion-toggle{
+ position:absolute;z-index:1;inset:auto clamp(12px,3vw,40px) 12px auto
+}
+@media(max-width:650px){
+ .studio-home #main #section-villa{align-items:end;min-height:535px;padding-bottom:58px}
+ .studio-home #main #section-villa::after{background:linear-gradient(0deg,rgba(0,0,0,.68),rgba(0,0,0,.36) 40%,transparent 75%)}
+}
+/* The styling rail remains swipeable without the decorative scrollbar. */
+#styling-rail{scrollbar-width:none}
+#styling-rail::-webkit-scrollbar{display:none}
+html body.site-experience.studio-home #main #styling-rail>.card{
+ border-radius:var(--radius-card)!important;overflow:hidden
+}
+.studio-home .rooms-heading-action{margin-block-start:1rem}
+.site-experience.studio-home .top{
+ position:fixed;inset:0 0 auto;z-index:30;
+ background:linear-gradient(110deg,rgba(24,24,24,.62),rgba(30,30,30,.53));backdrop-filter:blur(7px) saturate(1.14);box-shadow:inset 0 -1px rgba(240,240,240,.18),0 4px 16px rgba(20,20,20,.12)
+}
+.site-experience.studio-home .skip:focus{z-index:31}
+.studio-home #main :is(#section-plants,#section-paint)[data-home-tone]{--home-surface:#fff}
+/* Keep the seating and coffee table in the crop of the portrait photograph. */
+.studio-home #main #section-indoor-furniture .editorial-photo{
+ align-self:stretch;height:auto;min-height:clamp(390px,34vw,510px)
+}
+html body.site-experience.studio-home #main #section-indoor-furniture .editorial-photo>img{
+ position:absolute;inset:0;min-height:0;object-position:center 70%
+}
+@media(max-width:690px){
+ .studio-home #main #section-indoor-furniture .editorial-photo{min-height:0;aspect-ratio:1.44}
+}
+.ai-piece-list .ai-piece-choice{
+ display:flex;flex-wrap:wrap;gap:.5rem;align-items:end;
+ padding:.75rem;border:1px solid var(--line-warm);border-radius:var(--radius-control);
+ background:var(--paper)
+}
+.ai-piece-choice label{display:grid;gap:.3rem;flex:1 1 130px;color:var(--ink);font-size:.83rem;font-weight:600}
+.ai-piece-choice select{width:100%;min-height:38px;padding:.38rem .6rem}
+/* Home sections meet directly without a hairline divider. */
+.site-experience.studio-home #main > section,
+.site-experience.studio-home #main > .editorial-guide > section{
+ border-block-width:0!important
+}
+.workspace-styling{margin:1.35rem 0 1.65rem}
+.workspace-styling h2{margin:0 0 .35rem;font:500 clamp(1.65rem,3vw,2.5rem) var(--ms-font-display,Georgia)}
+.workspace-styling p{color:var(--copy);margin:.25rem 0 .9rem}
+.workspace-styling-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}
+.workspace-styling-card{background:var(--paper);border:1px solid var(--line-warm);overflow:hidden;display:flex;flex-direction:column}
+.workspace-styling-card img{width:100%;height:clamp(105px,14vw,190px);object-fit:cover;display:block}
+.workspace-styling-copy{padding:1rem;display:flex;flex:1;flex-direction:column;align-items:start}
+.workspace-styling-copy h3{margin:0;font-size:1.2rem}
+.workspace-styling-swatches{display:flex;flex-wrap:wrap;gap:.38rem .65rem;padding:0;margin:0 0 .85rem;list-style:none;font-size:.79rem}
+.workspace-styling-swatches li{display:flex;align-items:center;gap:.25rem}
+.workspace-styling-swatches i{width:.78rem;height:.78rem;border-radius:50%;background:var(--swatch);border:1px solid #47474745}
+.workspace-styling-copy button{margin-top:auto}
+#workspaceStylingStatus:empty{display:none}
+@media(max-width:695px){
+ .workspace-styling-cards{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(235px,85%);overflow-x:auto;scroll-snap-type:x mandatory;padding:.2rem .2rem .7rem}
+ .workspace-styling-card{scroll-snap-align:start}
+}
+.piece-colour-dialog{width:min(760px,calc(100% - 24px));max-height:calc(100dvh - 30px);padding:clamp(.9rem,3vw,1.5rem);background:var(--paper);color:var(--ink);border:1px solid var(--line-warm)}
+.piece-colour-dialog::backdrop{background:#191919b8;backdrop-filter:blur(5px)}
+.piece-colour-heading{display:flex;align-items:center;justify-content:space-between;gap:.65rem}
+.piece-colour-heading h2{margin:0;font-size:clamp(1.3rem,4vw,2rem)}
+.piece-colour-dialog p{color:var(--copy);margin:.4rem 0 1rem}
+.piece-colour-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
+.piece-colour-image{display:grid;place-items:center;background:radial-gradient(ellipse,#dadada,#8e8e8e);border-radius:var(--radius-media);padding:1rem}
+.piece-colour-image svg{position:absolute}
+.piece-colour-image img{width:100%;height:clamp(126px,25vw,240px);object-fit:contain;filter:url(#workspace-piece-tint)}
+.piece-colour-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem}
+.piece-colour-options button{display:inline-flex;align-items:center;gap:.35rem;justify-content:flex-start;padding-inline:.5rem;text-align:left}
+.piece-colour-options button::before{content:"";background:var(--piece-swatch);border:1px solid #4e4e4e55;border-radius:50%;width:14px;height:14px;flex:none}
+.piece-colour-shade{display:block;margin:.7rem 0}
+.piece-colour-shade output{float:right}
+.piece-colour-shade input{display:block;width:100%;accent-color:var(--bronze)}
+@media(max-width:560px){.piece-colour-layout{grid-template-columns:1fr}}
+/* Keep the home colour studio compact and close to the styling rail. */
+.studio-home #main #section-styling-edit{padding-block-end:clamp(.75rem,1.3vw,1.25rem)}
+.studio-home #main #section-colour-studio{padding-block:clamp(1rem,2vw,2rem)}
+.studio-home #section-colour-studio .section-head{margin-block-end:1rem}
+.studio-home #section-colour-studio .section-head h2{font-size:clamp(2rem,4vw,3.55rem)}
+.studio-home #section-colour-studio .colour-studio{gap:.75rem}
+.studio-home #section-colour-studio .finish-piece img{height:clamp(48px,6vw,76px)}
+.studio-home #section-colour-studio .colour-studio-preview{min-height:0;padding:.7rem}
+.studio-home #section-colour-studio .tinted-product{height:clamp(160px,22vw,300px)}
+.studio-home #section-colour-studio .colour-studio-controls{padding-block:.35rem}
+.studio-home #section-colour-studio .finish-colours{margin-block:.65rem}
+.studio-home #section-colour-studio .shade-control{margin-block-start:.65rem}
+/* Keep portfolio images as covers and identify each specialist below them. */
+.studio-home #section-designers .designer-spotlight-identity{display:flex;align-items:center;gap:.75rem;margin-bottom:.55rem}
+html body.site-experience.studio-home #main #section-designers .designer-spotlight-portrait{
+ width:58px;height:58px;flex:none;object-fit:cover;border-radius:50%!important;
+ border:2px solid #f8f8f8;box-shadow:0 0 0 1px #8e8e8e
+}
+.studio-home #section-designers .designer-spotlight-identity h3{margin:0}
+/* Compact furniture samples on the home page. */
+.studio-home #main #section-furniture{padding-block:clamp(1.4rem,3vw,3rem)}
+.studio-home #main #section-furniture>.wrap{max-width:1240px}
+.studio-home #main #section-furniture .section-head{margin-block-end:1rem}
+.studio-home #main #section-furniture .section-head h2{font-size:clamp(2rem,4vw,3.6rem)}
+.studio-home #main #section-furniture .product-cards{gap:.85rem}
+.studio-home #main #section-furniture .product-cards .card>img{
+ height:clamp(180px,18vw,265px);aspect-ratio:auto;object-fit:cover;object-position:center;background:transparent
+}
+.studio-home #main #section-furniture .product-cards .card-copy{padding:1rem}
+
+.colour-studio-preview {
+ width: min(100%, clamp(15rem, 34vw, 30rem));
+ aspect-ratio: 1;
+ min-height: 0;
+ align-self: center;
+ justify-self: center;
+ padding: 0;
+ border-radius: 50%;
+}
+.colour-studio-preview .tinted-product,
+.studio-home #section-colour-studio .colour-studio-preview .tinted-product {
+ width: 88%;
+ height: 78%;
+ min-width: 0;
+ min-height: 0;
+}
+
+html:root body.site-experience button.finish-piece[aria-pressed=true] {
+ box-shadow: inset 0 0 0 1px #868686, 0 2px 5px #30303020;
+}
+
+.notifications-dialog{width:min(92vw,34rem);max-height:80vh;overflow:auto}
+.notification-list{display:grid;gap:.65rem;margin-block:1rem}
+.notification-list article{padding:.7rem .9rem;border:1px solid #9b9b9b55;border-radius:.75rem}
+.notification-list article p{margin:.2rem 0}
+.notification-list article a{text-decoration:underline;text-underline-offset:.2em}
+.admin-header-actions{display:flex;align-items:center;gap:.75rem}
+
+.notification-shortcut{position:relative;display:inline-grid;place-items:center;min-width:2.35rem;min-height:2.35rem;padding:.35rem}
+.notification-shortcut[data-unread]::after{content:attr(data-unread);position:absolute;inset:-.25rem -.35rem auto auto;min-width:1.1rem;padding:.1rem .25rem;border-radius:1rem;background:#595959;color:#fff;font-size:.65rem;line-height:1.1}
+
+
+html:root body.site-experience.studio-home .studio-hero .row > .btn[href="#home/spaces"] {
+  background: #f5f5f51a !important;
+  border-color: #f2f2f296 !important;
+  color: #f9f9f9 !important;
+  box-shadow: none;
+}
+
+html:root body.site-experience.studio-home .studio-hero .row > .btn[href="#home/spaces"]:is(:hover,:focus-visible) {
+  background: #f5f5f533 !important;
+  border-color: #f2f2f2 !important;
+}
+
+.studio-home .studio-hero > .wrap > p { display: none; }
+
+@font-face {
+  font-family: "Dancing Script";
+  src: url("experience/assets/dancing-script-600.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+.site-experience.studio-home .studio-hero h1 {
+  font-family: "Dancing Script", "Segoe Script", cursive;
+  font-size: clamp(2.8rem, 7.1vw, 6.6rem);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: 0;
+  text-transform: none;
+}
