@@ -70,6 +70,30 @@ body{background:#171717;color:#eaeaea}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
+/* Static hero restored: keep the requested coastal room image and remove motion. */
+html:root body.site-experience #main .studio-hero{
+  position:relative;
+  isolation:isolate;
+  background-image:url('assets/myspace-hero-coastal.jpg') !important;
+  background-position:center 57%;
+  background-size:cover;
+}
+html:root body.site-experience #main .studio-hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:linear-gradient(90deg,rgba(8,29,38,.72) 0%,rgba(8,29,38,.48) 42%,rgba(8,29,38,.18) 76%,rgba(8,29,38,.3) 100%);
+}
+html:root body.site-experience #main .studio-hero > .wrap{position:relative;z-index:1}
+html:root body.site-experience #main .studio-hero :is(h1,.eyebrow,p){color:#fff !important;text-shadow:0 2px 12px rgba(0,0,0,.42)}
+/* Keep the single primary hero action centered after removing secondary controls. */
+html:root body.site-experience #main .studio-hero .wrap > .row{justify-content:center}
+html:root body.site-experience #main .studio-hero .wrap > .row .btn{margin-inline:auto}
+html:root body.site-experience #main .studio-hero .ice-light-switch,
+html:root body.site-experience #main .studio-hero .row > a[href*="furniture"]{display:none !important}
+
 .styling-section{background:radial-gradient(ellipse at 75% 40%,#2a2a2a,#1b1b1b 65%);border-bottom:1px solid #92929233}
 .styling-grid .card{border-color:#9e9e9e4d;background:#1a1a1a}.styling-grid .card img{aspect-ratio:1.57;object-fit:cover}.styling-grid .card:nth-child(1){box-shadow:inset 0 -2px #7e7e7e}.styling-grid .card:nth-child(2){box-shadow:inset 0 -2px #949494}.styling-grid .card:nth-child(3){box-shadow:inset 0 -2px #696969}
 .inline-palette{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.1rem}.inline-palette>span{display:flex;gap:.35rem;align-items:center;color:#d9d9d9;font-size:.76rem}.inline-palette .swatch{height:18px;width:18px;margin:0;border-color:#d1d1d18a}

@@ -118,46 +118,17 @@
   function mountHero() {
     const hero = document.querySelector('.studio-home .studio-hero');
     const wrap = hero?.querySelector('.wrap');
-    if (!wrap || wrap.querySelector('.ice-light-switch')) return;
-    const controls = document.createElement('div');
-    controls.className = 'ice-light-switch';
-    controls.setAttribute('role', 'group');
-    controls.innerHTML = '<button type="button" data-light="day"></button><button type="button" data-light="evening"></button>';
+    if (!wrap || hero.querySelector('.ice-furniture')) return;
     const furniture = document.createElement('details');
     furniture.className = 'ice-furniture';
     furniture.innerHTML = '<summary><span aria-hidden="true">●</span></summary><div class="ice-furniture-card">' +
       '<img src="/experience/assets/pearl-chair.png" alt=""><div><strong></strong><a href="/find-furniture.html"></a></div></div>';
-    const [day, evening] = controls.children;
-    const setLighting = mode => {
-      hero.dataset.light = mode;
-      day.setAttribute('aria-pressed', String(mode === 'day'));
-      evening.setAttribute('aria-pressed', String(mode === 'evening'));
-    };
     const labels = () => {
-      controls.setAttribute('aria-label', local('Room lighting', 'إضاءة الغرفة'));
-      day.textContent = local('☀ Day', '☀ نهار');
-      evening.textContent = local('☾ Evening', '☾ مساء');
       furniture.querySelector('summary').setAttribute('aria-label', local('Explore lounge chair', 'استكشاف كرسي الاسترخاء'));
       furniture.querySelector('strong').textContent = local('Arc Lounge Chair', 'كرسي آرك للاسترخاء');
       furniture.querySelector('a').textContent = local('Find similar furniture', 'ابحث عن أثاث مشابه');
     };
     labels();
-    day.onclick = () => setLighting('day');
-    evening.onclick = () => setLighting('evening');
-    setLighting('day');
-    let primaryActions = wrap.querySelector('.hero-primary-actions');
-    if (!primaryActions) {
-      primaryActions = document.createElement('div');
-      primaryActions.className = 'hero-primary-actions';
-      const primaryLink = wrap.querySelector('.row .btn:not(.outline)');
-      if (primaryLink) {
-        primaryLink.before(primaryActions);
-        primaryActions.append(primaryLink);
-      } else {
-        wrap.append(primaryActions);
-      }
-    }
-    primaryActions.append(controls);
     hero.append(furniture);
   }
 

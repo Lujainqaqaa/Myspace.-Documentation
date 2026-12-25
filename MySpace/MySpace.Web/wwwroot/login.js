@@ -57,6 +57,7 @@ authForm.addEventListener("submit", (event) => {
   formMessage.classList.remove("success");
   const email = document.getElementById("email").value.trim().toLowerCase();
   const password = passwordInput.value;
+  const selectedRole = document.getElementById('loginRole')?.value || '';
   if (!email || !password) {
     formMessage.textContent = "Please enter your email address and password.";
     return;
@@ -70,6 +71,10 @@ authForm.addEventListener("submit", (event) => {
   const found = users.find(user => (user.email || "").toLowerCase() === email && user.password === password);
   if(!found){formMessage.textContent='Incorrect email or password. Create an account first if you are new.';return;}
   if(found.status==='Suspended'){formMessage.textContent='This account is suspended. Contact the platform administrator.';return;}
+  if(selectedRole && selectedRole !== (found.role || 'Homeowner')){
+    formMessage.textContent='The selected account type does not match this account.';
+    return;
+  }
   if(window.MySpaceData.email()!==email)localStorage.removeItem('myspace_selected_project');
   localStorage.setItem('myspace_current_user',JSON.stringify({id:found.id,name:found.name,email:found.email,role:found.role||'Homeowner',phone:found.phone||'',location:found.location||'',providerId:found.providerId||null,preferences:found.preferences,notifications:found.notifications,privacy:found.privacy,bio:found.bio,avatar:found.avatar}));
   localStorage.removeItem('myspace_admin_session');

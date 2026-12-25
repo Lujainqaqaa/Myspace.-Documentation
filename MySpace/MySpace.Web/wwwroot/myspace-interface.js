@@ -411,6 +411,12 @@ Cancelled|ملغى
   }
   const normalizedPhrases = new Map([...phrases].map(([en, ar]) =>
     [en.trim().replace(/\s+/g, ' ').toLowerCase(), ar]));
+  // Use the same glossary for complete labels and for English phrases embedded
+  // in longer descriptions, so the language switch covers the whole page.
+  const replacementPhrases = [...normalizedPhrases.entries()]
+    .filter(([en]) => en.length > 2)
+    .sort((a, b) => b[0].length - a[0].length);
+  const escapeRegExp = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const patterns = [
     [/^Welcome back, (.+?)([.!])?$/i, (_, name, mark) => 'أهلًا بعودتك، ' + name + (mark || '')],
     [/^(\d+) new requests?$/i, (_, count) => 'طلبات جديدة: ' + count],
@@ -425,7 +431,12 @@ Cancelled|ملغى
     for (const [pattern, format] of patterns) {
       if (pattern.test(content)) return content.replace(pattern, format);
     }
-    return content;
+    let translated = content;
+    for (const [english, arabic] of replacementPhrases) {
+      const expression = new RegExp('(?<![A-Za-z0-9])' + escapeRegExp(english) + '(?![A-Za-z0-9])', 'gi');
+      translated = translated.replace(expression, arabic);
+    }
+    return translated;
   }
   const originals = new WeakMap();
   const attributes = ['placeholder','aria-label','title','alt'];
@@ -563,7 +574,7 @@ Cancelled|ملغى
 
 (() => {
   const assistant = document.createElement('script');
-  assistant.src = '/myspace-assistant.js?v=furniture-modal';
+  assistant.src = '/myspace-assistant.js?v=assistant-shortcut-scope-2';
   assistant.async = false;
   document.head.append(assistant);
 })();

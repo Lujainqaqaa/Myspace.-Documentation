@@ -24,6 +24,21 @@
   cursor: pointer;
   font: inherit;
 }
+/* Pages without the furniture shortcut keep one centered Assistant control. */
+html:root body .ms-interface:not(:has(.ms-furniture-trigger)) {
+  justify-content: center;
+  min-width: 9.5rem;
+}
+html:root body .ms-interface:not(:has(.ms-furniture-trigger)) > .ms-assistant-trigger {
+  justify-content: center;
+  padding-inline: .7rem;
+}
+/* Never show the floating furniture shortcut on auth or admin surfaces. */
+html:root body.walnut-auth .ms-furniture-trigger,
+html:root body:has(.admin-shell) .ms-furniture-trigger,
+html:root body:has(.admin-login) .ms-furniture-trigger {
+  display: none !important;
+}
 .ms-interface details[open] {
   max-width: min(19rem, 55vw);
   padding-inline: .3rem;
@@ -679,3 +694,47 @@ html:root body dialog.ms-interface-assistant[data-assistant-mode=room][open] .as
   .ms-interface-assistant[data-assistant-mode=room] .assistant-search-layout { grid-template-columns: 1fr; }
   .ms-interface-assistant[data-assistant-mode=room] .assistant-photo-frame img:not([hidden]) { max-height: 13rem; }
 }
+
+/* Final auth glass override (loaded after walnut-workspace.css). */
+html:root body.walnut-auth .auth-page {
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr) !important;
+  place-items:center !important;
+  height:100svh !important;
+  min-height:0 !important;
+  padding:.6rem !important;
+  overflow:hidden !important;
+  background:linear-gradient(120deg,rgba(7,25,32,.12),rgba(7,25,32,.28)),url('/experience/assets/curated-living.jpg') center/cover !important;
+}
+html:root body.walnut-auth .auth-page .visual-panel{display:none !important}
+html:root body.walnut-auth .auth-page .form-panel{
+  width:min(92vw,370px) !important;
+  max-width:370px !important;
+  max-height:calc(100svh - 1.2rem) !important;
+  min-height:0 !important;
+  overflow:hidden !important;
+  padding:.75rem 1rem !important;
+  border:1px solid rgba(255,255,255,.4) !important;
+  border-radius:1rem !important;
+  background:rgba(7,27,36,.38) !important;
+  backdrop-filter:blur(12px) !important;
+  -webkit-backdrop-filter:blur(12px) !important;
+  box-shadow:0 12px 30px rgba(5,22,30,.12) !important;
+  color:#fff !important;
+}
+html:root body.walnut-auth .auth-page .form-content{
+  width:100% !important;
+  max-width:none !important;
+  max-height:none !important;
+  overflow:hidden !important;
+  padding:0 !important;
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  zoom:.9;
+}
+html:root body.walnut-auth .auth-page .form-heading h1{font-size:1.85rem !important;color:#fff !important}
+html:root body.walnut-auth .auth-page :is(.field label,.remember-option,.switch-auth,.switch-auth a,.back-link){color:#fff !important;text-shadow:0 1px 5px rgba(0,0,0,.45)}
+html:root body.walnut-auth .auth-page .field :is(input,select){background:rgba(255,255,255,.14) !important;color:#fff !important;border-color:rgba(255,255,255,.48) !important}
+html:root body.walnut-auth .auth-page .field input::placeholder{color:rgba(255,255,255,.72) !important}
+html:root body.walnut-auth .auth-page .demo-account-form{background:rgba(255,255,255,.1) !important;border-color:rgba(255,255,255,.35) !important}

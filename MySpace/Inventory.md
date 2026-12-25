@@ -16,6 +16,7 @@ Source: `outputs/MySpace-Integrated`. The nested folder is a previous copy. The 
 ## Pages and assets
 
 - `(15).jpg`
+- `266042.mp4`
 - `admin-bookings.html`
 - `admin-complaints.html`
 - `admin-content.html`

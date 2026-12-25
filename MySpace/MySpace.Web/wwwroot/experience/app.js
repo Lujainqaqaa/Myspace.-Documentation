@@ -308,7 +308,7 @@ function studioOpening(){
   ['Workspace','collection-workspace','Space for focus.']
  ];
  const materials=materialStudies.map(([name,key])=>'<a class="material-tile" href="#materials/'+key+'">'+image(key)+'<span>'+esc(name)+'</span></a>').join('');
- return '<section class="hero studio-hero"><div class="wrap"><div class="eyebrow">The MySpace Room Collection</div><h1>Design the way<br>you live.</h1>'+row(link('Browse Furniture','furniture'),link('Start Planning','start','btn outline'))+'</div></section>'+ 
+ return '<section class="hero studio-hero"><div class="wrap"><div class="eyebrow">The MySpace Room Collection</div><h1>Design the way<br>you live.</h1>'+row(link('Start Planning','start','btn outline'))+'</div></section>'+ 
  section('steps',heading('How MySpace works','From room ideas to a plan you can use.')+steps()+row(link('Start Planning','start')),'tint')+
  section('furniture',heading('Find furniture','Find furniture that fits your plan.','Compare styles and check the retailer’s current dimensions and price.')+productGrid(products.slice(0,3)))+
  section('rooms','<div class="studio-heading"><div class="eyebrow">Room collections</div><h2>Designed for<br> modern living.</h2><div class="rooms-heading-action">'+link('View All Spaces','rooms','textlink')+'</div></div><div class="studio-collection"><div class="room-tiles" role="region" aria-label="Room collections" tabindex="0">'+collection.map(([label,key,desc])=>'<article class="room-tile">'+image(key)+'<span class="room-tile-copy"><strong>'+label+'</strong><small>'+desc+'</small></span></article>').join('')+'</div></div>','studio-rooms')+

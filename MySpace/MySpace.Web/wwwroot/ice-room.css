@@ -120,7 +120,7 @@ html:root body.site-experience.studio-home .studio-hero {
 }
 html:root body.site-experience.studio-home .studio-hero::before {
   content:""; position:absolute; inset:0; z-index:-2;
-  background:url("/experience/assets/myspace-hero-coastal-beige.png") center / cover;
+  background:url("/experience/assets/ice-living.png") center / cover;
   transition:filter .55s ease;
 }
 html:root body.site-experience.studio-home .studio-hero[data-light=evening]::before { filter:brightness(.62) sepia(.22) saturate(.82); }

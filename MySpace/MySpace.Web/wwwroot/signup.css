@@ -189,6 +189,21 @@ button, a { -webkit-tap-highlight-color: transparent; }
   transition: transform .2s, background .2s;
 }
 
+/* Glass account form: the room image remains visible behind the card. */
+html,body{height:100%;overflow:hidden}
+html:has(body.walnut-auth),body.walnut-auth{overflow:hidden !important}
+.auth-page{position:relative;display:block;height:100svh;min-height:100svh;overflow:hidden;background:transparent}
+.visual-panel{position:absolute;inset:0;min-height:100%;height:100%;background-position:center;background-size:cover}
+.visual-panel .photo-overlay{background:rgba(7,25,32,.16)}
+.visual-copy{display:none}
+.form-panel{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;min-height:100svh;height:100%;padding:1rem;background:transparent}
+.form-content{width:min(100%,500px);max-width:500px;max-height:calc(100svh - 2rem);overflow:auto;padding:1.15rem 1.35rem;border:1px solid rgba(255,255,255,.72);border-radius:1.25rem;background:rgba(255,255,255,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 18px 45px rgba(5,22,30,.18)}
+.form-heading{margin-bottom:1rem}
+.form-heading h1{font-size:clamp(1.8rem,4vw,2.35rem)}
+.field{margin-bottom:11px}
+.field input{height:47px;border-radius:12px;background:rgba(255,255,255,.68)}
+.submit-button{min-height:50px}
+
 .submit-button:hover { background: var(--ms-wine-700); transform: translateY(-1px); }
 .submit-button:active { transform: translateY(0); }
 
@@ -242,4 +257,107 @@ button, a { -webkit-tap-highlight-color: transparent; }
 @media (max-width: 380px) {
   .visual-copy h2 { font-size: 1.7rem; }
   .form-panel { padding: 0 16px; }
+}
+
+/* Final glass auth concept shared with the login screen. */
+body.walnut-auth {
+  background: #efe9df;
+  overflow: hidden;
+}
+body.walnut-auth .auth-page {
+  background-image: url("rattakarn-living-room-8557308.jpg");
+  background-size: cover;
+  background-position: center;
+}
+body.walnut-auth .visual-panel {
+  background-image: none;
+  background-color: transparent;
+}
+body.walnut-auth .visual-panel .photo-overlay { background: rgba(6,33,42,.08); }
+body.walnut-auth .form-panel {
+  padding: 1.1rem;
+  background: transparent;
+}
+body.walnut-auth .form-content {
+  width: min(92vw, 500px);
+  max-width: 500px;
+  max-height: calc(100svh - 2.2rem);
+  overflow: auto;
+  padding: 1.25rem 1.45rem 1.15rem;
+  border: 1px solid rgba(255,255,255,.75);
+  border-radius: 1.35rem;
+  background: rgba(255,255,255,.34);
+  backdrop-filter: blur(14px) saturate(115%);
+  -webkit-backdrop-filter: blur(14px) saturate(115%);
+  box-shadow: 0 20px 55px rgba(6,33,42,.16);
+}
+body.walnut-auth .back-link { color: var(--ms-ink); }
+body.walnut-auth .auth-brand {
+  color: var(--ms-wine);
+  font-family: var(--ms-font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.035em;
+}
+body.walnut-auth .form-heading { margin: .8rem 0 1rem; }
+body.walnut-auth .form-heading h1 {
+  font-family: var(--ms-font-body);
+  font-size: clamp(2rem, 4vw, 2.55rem);
+  font-weight: 700;
+  letter-spacing: -.035em;
+}
+body.walnut-auth .form-heading p { color: var(--ms-ink-2); }
+body.walnut-auth .field { margin-bottom: 10px; }
+body.walnut-auth .field input,
+body.walnut-auth .field select {
+  height: 46px;
+  border-radius: 12px;
+  border-color: rgba(126,151,164,.72);
+  background: rgba(255,255,255,.52);
+}
+body.walnut-auth .submit-button { min-height: 50px; }
+body.walnut-auth .terms-row {
+  display: flex;
+  align-items: flex-start;
+  gap: .55rem;
+  margin: .35rem 0 .3rem;
+  color: var(--ms-ink-2);
+  font-size: .88rem;
+  line-height: 1.35;
+}
+body.walnut-auth .terms-row input { margin-top: .15rem; accent-color: var(--ms-wine); }
+body.walnut-auth .switch-auth {
+  margin: 1rem 0 0;
+  text-align: center;
+  color: var(--ms-ink-2);
+  font-size: .9rem;
+}
+body.walnut-auth .switch-auth a { color: var(--ms-wine); }
+body.walnut-signup .form-content {
+  width: min(90vw, 470px);
+  max-width: 470px;
+  padding: .85rem 1.05rem .8rem !important;
+}
+body.walnut-signup .auth-brand { font-size: 1.25rem; }
+body.walnut-signup .form-heading { margin: .55rem 0 .75rem; }
+body.walnut-signup .form-heading h1 { font-size: clamp(1.8rem, 3.7vw, 2.35rem); }
+body.walnut-signup .form-heading p { font-size: .85rem; }
+body.walnut-signup .field { margin-bottom: 7px; }
+body.walnut-signup .field label { margin-bottom: 3px; font-size: .82rem; }
+body.walnut-signup .field input,
+body.walnut-signup .field select { height: 40px; font-size: .88rem; }
+body.walnut-signup .submit-button { min-height: 43px; font-size: .9rem; }
+body.walnut-signup .terms-row { margin: .25rem 0; font-size: .78rem; }
+body.walnut-signup .switch-auth { margin-top: .6rem; font-size: .78rem; }
+
+@media (max-width: 700px) {
+  body.walnut-auth .form-panel { padding: .5rem; }
+  body.walnut-auth .form-content {
+    width: min(94vw, 440px);
+    max-height: calc(100svh - 1rem);
+    padding: 1rem 1.05rem .9rem;
+    border-radius: 1.15rem;
+    background: rgba(255,255,255,.31);
+  }
 }

@@ -770,7 +770,11 @@
     const furnitureButton = document.createElement('button');
     furnitureButton.type = 'button';
     furnitureButton.className = 'ms-furniture-trigger';
-    controls.insertBefore(furnitureButton, trigger);
+    // The floating furniture shortcut is intentionally available only on the
+    // public home page and the AI Design workspace. Other pages keep the
+    // Assistant robot, without duplicating a Find Furniture action.
+    const furnitureShortcutAllowed = page === '' || page === 'index.html' || page === 'ai.html';
+    if (furnitureShortcutAllowed) controls.insertBefore(furnitureButton, trigger);
     furnitureButton.onclick = () => openMode('furniture',page === 'find-furniture.html'
       ? document.querySelector('#featureLead')?.textContent.split(' / ')[0] || '' : '');
     const designToolbar = page === 'ai.html' ? document.querySelector('#designRoomSelect')?.closest('.workspace-toolbar') : null;

@@ -5,6 +5,7 @@
   <title>Login | MySpace</title>
   <link rel="stylesheet" href="login.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:ital,wght@@0,500;0,600;0,700;1,500&family=Tajawal:wght@@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="navigation-cycle.css?v=clean-workspace"><link rel="stylesheet" href="workflow.css"><link rel="stylesheet" href="subscriptions.css"><link rel="stylesheet" href="studio-workspace.css"><link rel="stylesheet" href="reference-palette.css"><link rel="stylesheet" href="/walnut-workspace.css?v=3"><link rel="stylesheet" href="/myspace-interface.css"><script src="/myspace-interface.js"></script><link rel="stylesheet" href="/ice-room.css?v=1"><script defer src="/ice-room.js?v=owner-links-2"></script>
+<link rel="stylesheet" href="/auth-final.css?v=compact-glass-5">
 }
 <body class="walnut-ui walnut-auth walnut-login">
   <main class="auth-page">
@@ -19,6 +20,7 @@
     <!-- Right side: login and sign-up forms -->
     <section class="form-panel">
       <div class="form-content">
+        <div class="auth-brand" aria-label="MySpace">MySpace</div>
         <a class="back-link" href="index.html" aria-label="Back to Home">←</a>
 
         <header class="form-heading">
@@ -32,7 +34,7 @@
               <option value="">Choose an account</option>
             </select>
           </div>
-          <button class="submit-button" type="submit">Continue with demo account</button>
+          <button class="submit-button" style="background:#536873!important;color:#fff!important" type="submit">Continue with demo account</button>
         </form>
         <form id="authForm" novalidate>
           <div class="field">
@@ -48,6 +50,16 @@
             </div>
           </div>
 
+          <div class="field">
+            <label for="loginRole">Account Type</label>
+            <select id="loginRole" name="role">
+              <option value="">Choose your role (optional)</option>
+              <option value="Homeowner">Homeowner / Owner</option>
+              <option value="Interior Designer">Interior Designer</option>
+              <option value="Service Provider">Service Provider</option>
+            </select>
+          </div>
+
           <div class="form-options">
             <label class="remember-option" id="rememberOption">
               <input type="checkbox" id="remember">
@@ -56,7 +68,7 @@
             <button class="text-link" type="button" id="forgotPassword">Forgot password?</button>
           </div>
 
-          <button class="submit-button" id="submitButton" type="submit">Login</button>
+          <button class="submit-button" style="background:#536873!important;color:#fff!important" id="submitButton" type="submit">Login</button>
           <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
         </form><p class="switch-auth">New to MySpace? <a href="signup.html">Create account</a></p><p class="switch-auth"><a href="admin-login.html">Administrator sign in</a> · <a href="demo.html">Explore demo workspace</a></p>
       </div>

@@ -8,8 +8,30 @@
     <link rel="stylesheet" href="/css/tokens.css?v=1">
     <link rel="stylesheet" href="/css/site.css?v=workspace-qa-1">
     <link rel="stylesheet" href="/css/motion.css?v=1">
+    <style id="myspace-assistant-scope-fallback">
+      body.walnut-auth .ms-furniture-trigger,
+      body:has(.admin-shell) .ms-furniture-trigger,
+      body:has(.admin-login) .ms-furniture-trigger { display:none !important; }
+      body .ms-interface:not(:has(.ms-furniture-trigger)) { justify-content:center; min-width:9.5rem; }
+      /* Auth pages own the glass card styling in login.css/signup.css. */
+      html:root body.walnut-auth .auth-page .form-panel { background:transparent !important; color:var(--ms-ink) !important; backdrop-filter:none; -webkit-backdrop-filter:none; }
+      html:root body.walnut-auth .auth-page .form-content { background:rgba(255,255,255,.34) !important; border:1px solid rgba(255,255,255,.75) !important; box-shadow:0 20px 55px rgba(6,33,42,.16) !important; max-width:470px !important; padding:1.15rem 1.25rem 1rem !important; }
+      html:root body.walnut-auth .auth-page { overflow:hidden !important; }
+    </style>
     <script defer src="/listing-motion.js?v=1"></script>
 </head>
 @RenderBody()
+<script>
+(() => {
+  const page = location.pathname.split('/').pop().toLowerCase();
+  const restricted = page !== '' && page !== 'index.html' && page !== 'ai.html';
+  if (!restricted) return;
+  const removeFurnitureShortcut = () => {
+    document.querySelectorAll('.ms-furniture-trigger').forEach(button => button.remove());
+  };
+  removeFurnitureShortcut();
+  new MutationObserver(removeFurnitureShortcut).observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
 </html>
 
