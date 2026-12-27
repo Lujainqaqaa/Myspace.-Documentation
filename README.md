@@ -1,7 +1,5 @@
 # MySpace Furniture
 
-[View the MySpace project presentation (PDF, 7 slides)](./MySpace-Presentation.pdf)
-
 MySpace is an interior-design workspace for homeowners, designers, service providers, and administrators.
 
 The latest project source is in `MySpace/`.
@@ -17,6 +15,7 @@ The latest project source is in `MySpace/`.
 ## Documentation
 
 - [MySpace Project Documentation](MySpace-Documentation.docx)
+- [MySpace Project Presentation (PDF, 7 slides)](MySpace-Presentation.pdf)
 
 ## Run locally
 
